@@ -1,4 +1,4 @@
---[[ Generated @ dsc.gg/6vms ]]
+-- تم فك التشفير بواسطه حسنين تيك wlv27
 
 local Players, RE, Len_Descendants, WaitForChild, Vehicles, R1255_Result, _1RPNam1eTex1t, FollowCharacter, R23285_Result, WaitForChild_2, _1RPNam1eTex1t_2, R1255_Result_2, RPBio, Value, Value_2_Is_MiDe7moZ, Changed, Value_3_Is_MiDe7moZ_2, Array, R23285_Result_2, RPBio_2, R23388_Value, R23388_Value_2_Is_MiDe7moZ_3, Changed_2, R23388_Value_3_Is_MiDe7moZ_4, R23291_Result, FindFirstChild, R23_RE, Workspace, Sound, HumanoidRootPart, FindFirstChild_2, R1327_Result, Sound_2, Character, FindFirstChild_3, _1Gu1nSound1s, Audio_All_Client, Sound_3, _1Gu1nSound1s_2, Audio_All_Client_2, Sound_4, _1Gu1nSound1s_3, Audio_All_Client_3, Sound_5, _1Gu1nSound1s_4, Audio_All_Client_4, Sound_6, _1Gu1nSound1s_5, Audio_All_Client_5, Sound_7, _1Gu1nSound1s_6, Audio_All_Client_6, Sound_8, _1Gu1nSound1s_7, Audio_All_Client_7, Sound_9, _1Gu1nSound1s_8, Audio_All_Client_8, Sound_10, _1Gu1nSound1s_9, Audio_All_Client_9, Sound_11, _1Gu1nSound1s_10, Audio_All_Client_10, Sound_12, _1Gu1nSound1s_11, Audio_All_Client_11, Sound_13, _1Gu1nSound1s_12, Audio_All_Client_12, Sound_14, _1Gu1nSound1s_13, Audio_All_Client_13, Sound_15, _1Gu1nSound1s_14, Audio_All_Client_14, Sound_16, _1Gu1nSound1s_15, Audio_All_Client_15, Sound_17, _1Gu1nSound1s_16, Audio_All_Client_16, Sound_18, _1Gu1nSound1s_17, Audio_All_Client_17, Sound_19, _1Gu1nSound1s_18, Audio_All_Client_18, Sound_20, _1Gu1nSound1s_19, Audio_All_Client_19, Sound_21, _1Gu1nSound1s_20, Audio_All_Client_20, Sound_22, _1Gu1nSound1s_21, Audio_All_Client_21, Sound_23, _1Gu1nSound1s_22, Audio_All_Client_22, Sound_24, _1Gu1nSound1s_23, Audio_All_Client_23, Sound_25, _1Gu1nSound1s_24, Audio_All_Client_24, Sound_26, _1Gu1nSound1s_25, Audio_All_Client_25, Sound_27, _1Gu1nSound1s_26, Audio_All_Client_26, Sound_28, _1Gu1nSound1s_27, Audio_All_Client_27, Sound_29, _1Gu1nSound1s_28, Audio_All_Client_28, Sound_30, _1Gu1nSound1s_29, Audio_All_Client_29, Sound_31, _1Gu1nSound1s_30, Audio_All_Client_30, Sound_32, _1Gu1nSound1s_31, Audio_All_Client_31, Sound_33, _1Gu1nSound1s_32, Audio_All_Client_32, Sound_34, _1Gu1nSound1s_33, Audio_All_Client_33, Sound_35, _1Gu1nSound1s_34, Audio_All_Client_34, Sound_36, _1Gu1nSound1s_35, Audio_All_Client_35, Sound_37, _1Gu1nSound1s_36, Audio_All_Client_36, Sound_38, _1Gu1nSound1s_37, Audio_All_Client_37, Sound_39, _1Gu1nSound1s_38, Audio_All_Client_38, Sound_40, _1Gu1nSound1s_39, Audio_All_Client_39, Sound_41, _1Gu1nSound1s_40, Audio_All_Client_40, Sound_42, _1Gu1nSound1s_41, Audio_All_Client_41, Sound_43, _1Gu1nSound1s_42, Audio_All_Client_42, Sound_44, _1Gu1nSound1s_43, Audio_All_Client_43, Sound_45, _1Gu1nSound1s_44, Audio_All_Client_44, Sound_46, _1Gu1nSound1s_45, Audio_All_Client_45, Sound_47, _1Gu1nSound1s_46, Audio_All_Client_46, Sound_48, _1Gu1nSound1s_47, Audio_All_Client_47, Sound_49, _1Gu1nSound1s_48, Audio_All_Client_48, Sound_50, _1Gu1nSound1s_49, Audio_All_Client_49, Sound_51, _1Gu1nSound1s_50, Audio_All_Client_50, Sound_52, _1Gu1nSound1s_51, Audio_All_Client_51, Sound_53, _1Gu1nSound1s_52, Audio_All_Client_52, Sound_54, _1Gu1nSound1s_53, Audio_All_Client_53, Sound_55, _1Gu1nSound1s_54, Audio_All_Client_54, Sound_56, _1Gu1nSound1s_55, Audio_All_Client_55, Sound_57, _1Gu1nSound1s_56, Audio_All_Client_56, Sound_58, _1Gu1nSound1s_57, Audio_All_Client_57, Sound_59, _1Gu1nSound1s_58, Audio_All_Client_58, Sound_60, _1Gu1nSound1s_59, Audio_All_Client_59, Sound_61, _1Gu1nSound1s_60, Audio_All_Client_60, Sound_62, _1Gu1nSound1s_61, Audio_All_Client_61, Sound_63, _1Gu1nSound1s_62, Audio_All_Client_62, Sound_64, _1Gu1nSound1s_63, Audio_All_Client_63, Sound_65, _1Gu1nSound1s_64, Audio_All_Client_64, Sound_66, _1Gu1nSound1s_65, Audio_All_Client_65, Sound_67, _1Gu1nSound1s_66, Audio_All_Client_66, Sound_68, _1Gu1nSound1s_67, Audio_All_Client_67, Sound_69, _1Gu1nSound1s_68, Audio_All_Client_68, Sound_70, _1Gu1nSound1s_69, Audio_All_Client_69, Sound_71, _1Gu1nSound1s_70, Audio_All_Client_70, Sound_72, _1Gu1nSound1s_71, Audio_All_Client_71, Sound_73, _1Gu1nSound1s_72, Audio_All_Client_72, Sound_74, _1Gu1nSound1s_73, Audio_All_Client_73, Sound_75, _1Gu1nSound1s_74, Audio_All_Client_74, Sound_76, _1Gu1nSound1s_75, Audio_All_Client_75, Sound_77, _1Gu1nSound1s_76, Audio_All_Client_76, Sound_78, _1Gu1nSound1s_77, Audio_All_Client_77, Sound_79, _1Gu1nSound1s_78, Audio_All_Client_78, Sound_80, _1Gu1nSound1s_79, Audio_All_Client_79, Sound_81, _1Gu1nSound1s_80, Audio_All_Client_80, Sound_82, _1Gu1nSound1s_81, Audio_All_Client_81, Sound_83, _1Gu1nSound1s_82, Audio_All_Client_82, Sound_84, _1Gu1nSound1s_83, Audio_All_Client_83, Sound_85, _1Gu1nSound1s_84, Audio_All_Client_84, Sound_86, _1Gu1nSound1s_85, Audio_All_Client_85, Sound_87, _1Gu1nSound1s_86, Audio_All_Client_86, Sound_88, _1Gu1nSound1s_87, Audio_All_Client_87, Sound_89, _1Gu1nSound1s_88, Audio_All_Client_88, Sound_90, _1Gu1nSound1s_89, Audio_All_Client_89, Sound_91, _1Gu1nSound1s_90, Audio_All_Client_90, Sound_92, _1Gu1nSound1s_91, Audio_All_Client_91, Sound_93, _1Gu1nSound1s_92, Audio_All_Client_92, Sound_94, _1Gu1nSound1s_93, Audio_All_Client_93, Sound_95, _1Gu1nSound1s_94, Audio_All_Client_94, Sound_96, _1Gu1nSound1s_95, Audio_All_Client_95, Sound_97, _1Gu1nSound1s_96, Audio_All_Client_96, Sound_98, _1Gu1nSound1s_97, Audio_All_Client_97, Sound_99, _1Gu1nSound1s_98, Audio_All_Client_98, Sound_100, _1Gu1nSound1s_99, Audio_All_Client_99, Sound_101, _1Gu1nSound1s_100, Audio_All_Client_100, Sound_102, _1Gu1nSound1s_101, Audio_All_Client_101, Sound_103, _1Gu1nSound1s_102, Audio_All_Client_102, Sound_104, _1Gu1nSound1s_103, Audio_All_Client_103, Sound_105, _1Gu1nSound1s_104, Audio_All_Client_104, Sound_106, _1Gu1nSound1s_105, Audio_All_Client_105, Sound_107, _1Gu1nSound1s_106, Audio_All_Client_106, Sound_108, _1Gu1nSound1s_107, Audio_All_Client_107, Sound_109, _1Gu1nSound1s_108, Audio_All_Client_108, Sound_110, _1Gu1nSound1s_109, Audio_All_Client_109, Sound_111, _1Gu1nSound1s_110, Audio_All_Client_110, Sound_112, _1Gu1nSound1s_111, Audio_All_Client_111, Sound_113, _1Gu1nSound1s_112, Audio_All_Client_112, Sound_114, _1Gu1nSound1s_113, Audio_All_Client_113, Sound_115, _1Gu1nSound1s_114, Audio_All_Client_114, Sound_116, _1Gu1nSound1s_115, Audio_All_Client_115, Sound_117, _1Gu1nSound1s_116, Audio_All_Client_116, Sound_118, _1Gu1nSound1s_117, Audio_All_Client_117, Sound_119, _1Gu1nSound1s_118, Audio_All_Client_118, Sound_120, _1Gu1nSound1s_119, Audio_All_Client_119, Sound_121, _1Gu1nSound1s_120, Audio_All_Client_120, Sound_122, _1Gu1nSound1s_121, Audio_All_Client_121, Sound_123, _1Gu1nSound1s_122, Audio_All_Client_122, Sound_124, _1Gu1nSound1s_123, Audio_All_Client_123, Sound_125, _1Gu1nSound1s_124, Audio_All_Client_124, Sound_126, _1Gu1nSound1s_125, Audio_All_Client_125, Sound_127, _1Gu1nSound1s_126, Audio_All_Client_126, Sound_128, _1Gu1nSound1s_127, Audio_All_Client_127, Sound_129, _1Gu1nSound1s_128, Audio_All_Client_128, Sound_130, _1Gu1nSound1s_129, Audio_All_Client_129, Sound_131, _1Gu1nSound1s_130, Audio_All_Client_130, Sound_132, _1Gu1nSound1s_131, Audio_All_Client_131, Sound_133, _1Gu1nSound1s_132, Audio_All_Client_132, Sound_134, _1Gu1nSound1s_133, Audio_All_Client_133, Sound_135, _1Gu1nSound1s_134, Audio_All_Client_134, Sound_136, _1Gu1nSound1s_135, Audio_All_Client_135, Sound_137, _1Gu1nSound1s_136, Audio_All_Client_136, Sound_138, _1Gu1nSound1s_137, Audio_All_Client_137, Sound_139, _1Gu1nSound1s_138, Audio_All_Client_138, Sound_140, _1Gu1nSound1s_139, Audio_All_Client_139, Sound_141, _1Gu1nSound1s_140, Audio_All_Client_140, Sound_142, _1Gu1nSound1s_141, Audio_All_Client_141, Sound_143, _1Gu1nSound1s_142, Audio_All_Client_142, Sound_144, _1Gu1nSound1s_143, Audio_All_Client_143, Sound_145, _1Gu1nSound1s_144, Audio_All_Client_144, Sound_146, _1Gu1nSound1s_145, Audio_All_Client_145, Sound_147, _1Gu1nSound1s_146, Audio_All_Client_146, Sound_148, _1Gu1nSound1s_147, Audio_All_Client_147, Sound_149, _1Gu1nSound1s_148, Audio_All_Client_148, Sound_150, _1Gu1nSound1s_149, Audio_All_Client_149, Sound_151, _1Gu1nSound1s_150, Audio_All_Client_150, Sound_152, _1Gu1nSound1s_151, Audio_All_Client_151, Sound_153, _1Gu1nSound1s_152, Audio_All_Client_152, Sound_154, _1Gu1nSound1s_153, Audio_All_Client_153, Sound_155, _1Gu1nSound1s_154, Audio_All_Client_154, Sound_156, _1Gu1nSound1s_155, Audio_All_Client_155, Sound_157, _1Gu1nSound1s_156, Audio_All_Client_156, Sound_158, _1Gu1nSound1s_157, Audio_All_Client_157, Sound_159, _1Gu1nSound1s_158, Audio_All_Client_158, Sound_160, _1Gu1nSound1s_159, Audio_All_Client_159, Sound_161, _1Gu1nSound1s_160, Audio_All_Client_160, Sound_162, _1Gu1nSound1s_161, Audio_All_Client_161, Sound_163, _1Gu1nSound1s_162, Audio_All_Client_162, Sound_164, _1Gu1nSound1s_163, Audio_All_Client_163, Sound_165, _1Gu1nSound1s_164, Audio_All_Client_164, Sound_166, _1Gu1nSound1s_165, Audio_All_Client_165, Sound_167, _1Gu1nSound1s_166, Audio_All_Client_166, Sound_168, _1Gu1nSound1s_167, Audio_All_Client_167, Sound_169, _1Gu1nSound1s_168, Audio_All_Client_168, Sound_170, _1Gu1nSound1s_169, Audio_All_Client_169, Sound_171, _1Gu1nSound1s_170, Audio_All_Client_170, Sound_172, _1Gu1nSound1s_171, Audio_All_Client_171, Sound_173, _1Gu1nSound1s_172, Audio_All_Client_172, Sound_174, _1Gu1nSound1s_173, Audio_All_Client_173, Sound_175, _1Gu1nSound1s_174, Audio_All_Client_174, Sound_176, _1Gu1nSound1s_175, Audio_All_Client_175, Sound_177, _1Gu1nSound1s_176, Audio_All_Client_176, Sound_178, _1Gu1nSound1s_177, Audio_All_Client_177, Sound_179, _1Gu1nSound1s_178, Audio_All_Client_178, Sound_180, _1Gu1nSound1s_179, Audio_All_Client_179, Sound_181, _1Gu1nSound1s_180, Audio_All_Client_180, Sound_182, _1Gu1nSound1s_181, Audio_All_Client_181, Sound_183, _1Gu1nSound1s_182, Audio_All_Client_182, Sound_184, _1Gu1nSound1s_183, Audio_All_Client_183, Sound_185, _1Gu1nSound1s_184, Audio_All_Client_184, Sound_186, _1Gu1nSound1s_185, Audio_All_Client_185, Sound_187, _1Gu1nSound1s_186, Audio_All_Client_186, Sound_188, _1Gu1nSound1s_187, Audio_All_Client_187, Sound_189, _1Gu1nSound1s_188, Audio_All_Client_188, Sound_190, _1Gu1nSound1s_189, Audio_All_Client_189, Sound_191, _1Gu1nSound1s_190, Audio_All_Client_190, Sound_192, _1Gu1nSound1s_191, Audio_All_Client_191, Sound_193, _1Gu1nSound1s_192, Audio_All_Client_192, Sound_194, _1Gu1nSound1s_193, Audio_All_Client_193, Sound_195, _1Gu1nSound1s_194, Audio_All_Client_194, Sound_196, _1Gu1nSound1s_195, Audio_All_Client_195, Sound_197, _1Gu1nSound1s_196, Audio_All_Client_196, Sound_198, _1Gu1nSound1s_197, Audio_All_Client_197, Sound_199, _1Gu1nSound1s_198, Audio_All_Client_198, Sound_200, _1Gu1nSound1s_199, Audio_All_Client_199, Sound_201, _1Gu1nSound1s_200, Audio_All_Client_200, Sound_202, _1Gu1nSound1s_201, Audio_All_Client_201, Sound_203, _1Gu1nSound1s_202, Audio_All_Client_202, Sound_204, _1Gu1nSound1s_203, Audio_All_Client_203, Sound_205, _1Gu1nSound1s_204, Audio_All_Client_204, Sound_206, _1Gu1nSound1s_205, Audio_All_Client_205, Sound_207, _1Gu1nSound1s_206, Audio_All_Client_206, Sound_208, _1Gu1nSound1s_207, Audio_All_Client_207, Sound_209, _1Gu1nSound1s_208, Audio_All_Client_208, Sound_210, _1Gu1nSound1s_209, Audio_All_Client_209, Sound_211, _1Gu1nSound1s_210, Audio_All_Client_210, Sound_212, _1Gu1nSound1s_211, Audio_All_Client_211, Sound_213, _1Gu1nSound1s_212, Audio_All_Client_212, Sound_214, _1Gu1nSound1s_213, Audio_All_Client_213, Sound_215, _1Gu1nSound1s_214, Audio_All_Client_214, Sound_216, _1Gu1nSound1s_215, Audio_All_Client_215, Sound_217, _1Gu1nSound1s_216, Audio_All_Client_216, Sound_218, _1Gu1nSound1s_217, Audio_All_Client_217, Sound_219, _1Gu1nSound1s_218, Audio_All_Client_218, Sound_220, _1Gu1nSound1s_219, Audio_All_Client_219, Sound_221, _1Gu1nSound1s_220, Audio_All_Client_220, Sound_222, _1Gu1nSound1s_221, Audio_All_Client_221, Sound_223, _1Gu1nSound1s_222, Audio_All_Client_222, Sound_224, _1Gu1nSound1s_223, Audio_All_Client_223, Sound_225, _1Gu1nSound1s_224, Audio_All_Client_224, Sound_226, _1Gu1nSound1s_225, Audio_All_Client_225, Sound_227, _1Gu1nSound1s_226, Audio_All_Client_226, Sound_228, _1Gu1nSound1s_227, Audio_All_Client_227, Sound_229, _1Gu1nSound1s_228, Audio_All_Client_228, Sound_230, _1Gu1nSound1s_229, Audio_All_Client_229, Sound_231, _1Gu1nSound1s_230, Audio_All_Client_230, Sound_232, _1Gu1nSound1s_231, Audio_All_Client_231, Sound_233, _1Gu1nSound1s_232, Audio_All_Client_232, Sound_234, _1Gu1nSound1s_233, Audio_All_Client_233, Sound_235, _1Gu1nSound1s_234, Audio_All_Client_234, Sound_236, _1Gu1nSound1s_235, Audio_All_Client_235, Sound_237, _1Gu1nSound1s_236, Audio_All_Client_236, Sound_238, _1Gu1nSound1s_237, Audio_All_Client_237, Sound_239, _1Gu1nSound1s_238, Audio_All_Client_238, Sound_240, _1Gu1nSound1s_239, Audio_All_Client_239, Sound_241, _1Gu1nSound1s_240, Audio_All_Client_240, Sound_242, _1Gu1nSound1s_241, Audio_All_Client_241, Sound_243, _1Gu1nSound1s_242, Audio_All_Client_242, Sound_244, _1Gu1nSound1s_243, Audio_All_Client_243, Sound_245, _1Gu1nSound1s_244, Audio_All_Client_244, Sound_246, _1Gu1nSound1s_245, Audio_All_Client_245, Sound_247, _1Gu1nSound1s_246, Audio_All_Client_246, Sound_248, _1Gu1nSound1s_247, Audio_All_Client_247, Sound_249, _1Gu1nSound1s_248, Audio_All_Client_248, Sound_250, _1Gu1nSound1s_249, Audio_All_Client_249, Sound_251, _1Gu1nSound1s_250, Audio_All_Client_250, Sound_252, _1Gu1nSound1s_251, Audio_All_Client_251, Sound_253, _1Gu1nSound1s_252, Audio_All_Client_252, Sound_254, _1Gu1nSound1s_253, Audio_All_Client_253, Sound_255, _1Gu1nSound1s_254, Audio_All_Client_254, Sound_256, _1Gu1nSound1s_255, Audio_All_Client_255, Sound_257, _1Gu1nSound1s_256, Audio_All_Client_256, Sound_258, _1Gu1nSound1s_257, Audio_All_Client_257, Sound_259, _1Gu1nSound1s_258, Audio_All_Client_258, Sound_260, _1Gu1nSound1s_259, Audio_All_Client_259, Sound_261, _1Gu1nSound1s_260, Audio_All_Client_260, Sound_262, _1Gu1nSound1s_261, Audio_All_Client_261, Sound_263, _1Gu1nSound1s_262, Audio_All_Client_262, Sound_264, _1Gu1nSound1s_263, Audio_All_Client_263, Sound_265, _1Gu1nSound1s_264, Audio_All_Client_264, Sound_266, _1Gu1nSound1s_265, Audio_All_Client_265, Sound_267, _1Gu1nSound1s_266, Audio_All_Client_266, Sound_268, _1Gu1nSound1s_267, Audio_All_Client_267, Sound_269, _1Gu1nSound1s_268, Audio_All_Client_268, Sound_270, _1Gu1nSound1s_269, Audio_All_Client_269, Sound_271, _1Gu1nSound1s_270, Audio_All_Client_270, Sound_272, _1Gu1nSound1s_271, Audio_All_Client_271, Sound_273, _1Gu1nSound1s_272, Audio_All_Client_272, Sound_274, _1Gu1nSound1s_273, Audio_All_Client_273, Sound_275, _1Gu1nSound1s_274, Audio_All_Client_274, Sound_276, _1Gu1nSound1s_275, Audio_All_Client_275, Sound_277, _1Gu1nSound1s_276, Audio_All_Client_276, Sound_278, _1Gu1nSound1s_277, Audio_All_Client_277, Sound_279, _1Gu1nSound1s_278, Audio_All_Client_278, Sound_280, _1Gu1nSound1s_279, Audio_All_Client_279, Sound_281, _1Gu1nSound1s_280, Audio_All_Client_280, Sound_282, _1Gu1nSound1s_281, Audio_All_Client_281, Sound_283, _1Gu1nSound1s_282, Audio_All_Client_282, Sound_284, _1Gu1nSound1s_283, Audio_All_Client_283, Sound_285, _1Gu1nSound1s_284, Audio_All_Client_284, Sound_286, _1Gu1nSound1s_285, Audio_All_Client_285, Sound_287, _1Gu1nSound1s_286, Audio_All_Client_286, Sound_288, _1Gu1nSound1s_287, Audio_All_Client_287, Sound_289, _1Gu1nSound1s_288, Audio_All_Client_288, Sound_290, _1Gu1nSound1s_289, Audio_All_Client_289, Sound_291, _1Gu1nSound1s_290, Audio_All_Client_290, Sound_292, _1Gu1nSound1s_291, Audio_All_Client_291, Sound_293, _1Gu1nSound1s_292, Audio_All_Client_292, Sound_294, _1Gu1nSound1s_293, Audio_All_Client_293, Sound_295, _1Gu1nSound1s_294, Audio_All_Client_294, Sound_296, _1Gu1nSound1s_295, Audio_All_Client_295, Sound_297, _1Gu1nSound1s_296, Audio_All_Client_296, Sound_298, _1Gu1nSound1s_297, Audio_All_Client_297, Sound_299, _1Gu1nSound1s_298, Audio_All_Client_298, Sound_300, _1Gu1nSound1s_299, Audio_All_Client_299, Sound_301, _1Gu1nSound1s_300, Audio_All_Client_300, Sound_302, _1Gu1nSound1s_301, Audio_All_Client_301, Sound_303, _1Gu1nSound1s_302, Audio_All_Client_302, Sound_304, _1Gu1nSound1s_303, Audio_All_Client_303, Sound_305, _1Gu1nSound1s_304, Audio_All_Client_304, Sound_306, _1Gu1nSound1s_305, Audio_All_Client_305, Sound_307, _1Gu1nSound1s_306, Audio_All_Client_306, Sound_308, _1Gu1nSound1s_307, Audio_All_Client_307, Sound_309, _1Gu1nSound1s_308, Audio_All_Client_308, Sound_310, _1Gu1nSound1s_309, Audio_All_Client_309, Sound_311, _1Gu1nSound1s_310, Audio_All_Client_310, Sound_312, _1Gu1nSound1s_311, Audio_All_Client_311, Sound_313, _1Gu1nSound1s_312, Audio_All_Client_312, Sound_314, _1Gu1nSound1s_313, Audio_All_Client_313, Sound_315, _1Gu1nSound1s_314, Audio_All_Client_314, Sound_316, _1Gu1nSound1s_315, Audio_All_Client_315, Sound_317, _1Gu1nSound1s_316, Audio_All_Client_316, Sound_318, _1Gu1nSound1s_317, Audio_All_Client_317, Sound_319, _1Gu1nSound1s_318, Audio_All_Client_318, Sound_320, _1Gu1nSound1s_319, Audio_All_Client_319, Sound_321, _1Gu1nSound1s_320, Audio_All_Client_320, Sound_322, _1Gu1nSound1s_321, Audio_All_Client_321, Sound_323, _1Gu1nSound1s_322, Audio_All_Client_322, Sound_324, _1Gu1nSound1s_323, Audio_All_Client_323, Sound_325, _1Gu1nSound1s_324, Audio_All_Client_324, Sound_326, _1Gu1nSound1s_325, Audio_All_Client_325, Sound_327, _1Gu1nSound1s_326, Audio_All_Client_326, Sound_328, _1Gu1nSound1s_327, Audio_All_Client_327, Sound_329, _1Gu1nSound1s_328, Audio_All_Client_328, Sound_330, _1Gu1nSound1s_329, Audio_All_Client_329, Sound_331, _1Gu1nSound1s_330, Audio_All_Client_330, Sound_332, _1Gu1nSound1s_331, Audio_All_Client_331, Sound_333, _1Gu1nSound1s_332, Audio_All_Client_332, Sound_334, _1Gu1nSound1s_333, Audio_All_Client_333, Sound_335, _1Gu1nSound1s_334, Audio_All_Client_334, Sound_336, _1Gu1nSound1s_335, Audio_All_Client_335, Sound_337, _1Gu1nSound1s_336, Audio_All_Client_336, Sound_338, _1Gu1nSound1s_337, Audio_All_Client_337, Sound_339, _1Gu1nSound1s_338, Audio_All_Client_338, Sound_340, _1Gu1nSound1s_339, Audio_All_Client_339, Sound_341, _1Gu1nSound1s_340, Audio_All_Client_340, Sound_342, _1Gu1nSound1s_341, Audio_All_Client_341, Sound_343, _1Gu1nSound1s_342, Audio_All_Client_342, Sound_344, _1Gu1nSound1s_343, Audio_All_Client_343, Sound_345, _1Gu1nSound1s_344, Audio_All_Client_344, Sound_346, _1Gu1nSound1s_345, Audio_All_Client_345, Sound_347, _1Gu1nSound1s_346, Audio_All_Client_346, Sound_348, _1Gu1nSound1s_347, Audio_All_Client_347, Sound_349, _1Gu1nSound1s_348, Audio_All_Client_348, Sound_350, _1Gu1nSound1s_349, Audio_All_Client_349, Sound_351, _1Gu1nSound1s_350, Audio_All_Client_350, Sound_352, _1Gu1nSound1s_351, Audio_All_Client_351, Sound_353, _1Gu1nSound1s_352, Audio_All_Client_352, Sound_354, _1Gu1nSound1s_353, Audio_All_Client_353, Sound_355, _1Gu1nSound1s_354, Audio_All_Client_354, Sound_356, _1Gu1nSound1s_355, Audio_All_Client_355, Sound_357, _1Gu1nSound1s_356, Audio_All_Client_356, Sound_358, _1Gu1nSound1s_357, Audio_All_Client_357, Sound_359, _1Gu1nSound1s_358, Audio_All_Client_358, Sound_360, _1Gu1nSound1s_359, Audio_All_Client_359, Sound_361, _1Gu1nSound1s_360, Audio_All_Client_360, Sound_362, _1Gu1nSound1s_361, Audio_All_Client_361, Sound_363, _1Gu1nSound1s_362, Audio_All_Client_362, Sound_364, _1Gu1nSound1s_363, Audio_All_Client_363, Sound_365, _1Gu1nSound1s_364, Audio_All_Client_364, Sound_366, _1Gu1nSound1s_365, Audio_All_Client_365, Sound_367, _1Gu1nSound1s_366, Audio_All_Client_366, Sound_368, _1Gu1nSound1s_367, Audio_All_Client_367, Sound_369, _1Gu1nSound1s_368, Audio_All_Client_368, Sound_370, _1Gu1nSound1s_369, Audio_All_Client_369, Sound_371, _1Gu1nSound1s_370, Audio_All_Client_370, Sound_372, _1Gu1nSound1s_371, Audio_All_Client_371, Sound_373, _1Gu1nSound1s_372, Audio_All_Client_372, Sound_374, _1Gu1nSound1s_373, Audio_All_Client_373, Sound_375, _1Gu1nSound1s_374, Audio_All_Client_374, Sound_376, _1Gu1nSound1s_375, Audio_All_Client_375, Sound_377, _1Gu1nSound1s_376, Audio_All_Client_376, Sound_378, _1Gu1nSound1s_377, Audio_All_Client_377, Sound_379, _1Gu1nSound1s_378, Audio_All_Client_378, Sound_380, _1Gu1nSound1s_379, Audio_All_Client_379, Sound_381, _1Gu1nSound1s_380, Audio_All_Client_380, Sound_382, _1Gu1nSound1s_381, Audio_All_Client_381, Sound_383, _1Gu1nSound1s_382, Audio_All_Client_382, Sound_384, _1Gu1nSound1s_383, Audio_All_Client_383, Sound_385, _1Gu1nSound1s_384, Audio_All_Client_384, Sound_386, _1Gu1nSound1s_385, Audio_All_Client_385, Sound_387, _1Gu1nSound1s_386, Audio_All_Client_386, Sound_388, _1Gu1nSound1s_387, Audio_All_Client_387, Sound_389, _1Gu1nSound1s_388, Audio_All_Client_388, Sound_390, _1Gu1nSound1s_389, Audio_All_Client_389, Sound_391, _1Gu1nSound1s_390, Audio_All_Client_390, Sound_392, _1Gu1nSound1s_391, Audio_All_Client_391, Sound_393, _1Gu1nSound1s_392, Audio_All_Client_392, Sound_394, _1Gu1nSound1s_393, Audio_All_Client_393, Sound_395, _1Gu1nSound1s_394, Audio_All_Client_394, Sound_396, _1Gu1nSound1s_395, Audio_All_Client_395, Sound_397, _1Gu1nSound1s_396, Audio_All_Client_396, Sound_398, _1Gu1nSound1s_397, Audio_All_Client_397, Sound_399, _1Gu1nSound1s_398, Audio_All_Client_398, Sound_400, _1Gu1nSound1s_399, Audio_All_Client_399, Sound_401, _1Gu1nSound1s_400, Audio_All_Client_400, Sound_402, _1Gu1nSound1s_401, Audio_All_Client_401, Sound_403, _1Gu1nSound1s_402, Audio_All_Client_402, Sound_404, _1Gu1nSound1s_403, Audio_All_Client_403, Sound_405, _1Gu1nSound1s_404, Audio_All_Client_404, Sound_406, _1Gu1nSound1s_405, Audio_All_Client_405, Sound_407, _1Gu1nSound1s_406, Audio_All_Client_406, Sound_408, _1Gu1nSound1s_407, Audio_All_Client_407, Sound_409, _1Gu1nSound1s_408, Audio_All_Client_408, Sound_410, _1Gu1nSound1s_409, Audio_All_Client_409, Sound_411, _1Gu1nSound1s_410, Audio_All_Client_410, Sound_412, _1Gu1nSound1s_411, Audio_All_Client_411, Sound_413, _1Gu1nSound1s_412, Audio_All_Client_412, Sound_414, _1Gu1nSound1s_413, Audio_All_Client_413, Sound_415, _1Gu1nSound1s_414, Audio_All_Client_414, Sound_416, _1Gu1nSound1s_415, Audio_All_Client_415, Sound_417, _1Gu1nSound1s_416, Audio_All_Client_416, Sound_418, _1Gu1nSound1s_417, Audio_All_Client_417, Sound_419, _1Gu1nSound1s_418, Audio_All_Client_418, Sound_420, _1Gu1nSound1s_419, Audio_All_Client_419, Sound_421, _1Gu1nSound1s_420, Audio_All_Client_420, Sound_422, _1Gu1nSound1s_421, Audio_All_Client_421, Sound_423, _1Gu1nSound1s_422, Audio_All_Client_422, Sound_424, _1Gu1nSound1s_423, Audio_All_Client_423, Sound_425, _1Gu1nSound1s_424, Audio_All_Client_424, Sound_426, _1Gu1nSound1s_425, Audio_All_Client_425, Sound_427, _1Gu1nSound1s_426, Audio_All_Client_426, Sound_428, _1Gu1nSound1s_427, Audio_All_Client_427, Sound_429, _1Gu1nSound1s_428, Audio_All_Client_428, Sound_430, _1Gu1nSound1s_429, Audio_All_Client_429, Sound_431, _1Gu1nSound1s_430, Audio_All_Client_430, Sound_432, _1Gu1nSound1s_431, Audio_All_Client_431, Sound_433, _1Gu1nSound1s_432, Audio_All_Client_432, Sound_434, _1Gu1nSound1s_433, Audio_All_Client_433, Sound_435, _1Gu1nSound1s_434, Audio_All_Client_434, Sound_436, _1Gu1nSound1s_435, Audio_All_Client_435, Sound_437, _1Gu1nSound1s_436, Audio_All_Client_436, Sound_438, _1Gu1nSound1s_437, Audio_All_Client_437, Sound_439, _1Gu1nSound1s_438, Audio_All_Client_438, Sound_440, _1Gu1nSound1s_439, Audio_All_Client_439, Sound_441, _1Gu1nSound1s_440, Audio_All_Client_440, Sound_442, _1Gu1nSound1s_441, Audio_All_Client_441, Sound_443, _1Gu1nSound1s_442, Audio_All_Client_442, Sound_444, _1Gu1nSound1s_443, Audio_All_Client_443, Sound_445, _1Gu1nSound1s_444, Audio_All_Client_444, Sound_446, _1Gu1nSound1s_445, Audio_All_Client_445, Sound_447, _1Gu1nSound1s_446, Audio_All_Client_446, Sound_448, _1Gu1nSound1s_447, Audio_All_Client_447, Sound_449, _1Gu1nSound1s_448, Audio_All_Client_448, Sound_450, _1Gu1nSound1s_449, Audio_All_Client_449, Sound_451, _1Gu1nSound1s_450, Audio_All_Client_450, Sound_452, _1Gu1nSound1s_451, Audio_All_Client_451, Sound_453, _1Gu1nSound1s_452, Audio_All_Client_452, Sound_454, _1Gu1nSound1s_453, Audio_All_Client_453, Sound_455, _1Gu1nSound1s_454, Audio_All_Client_454, Sound_456, _1Gu1nSound1s_455, Audio_All_Client_455, Sound_457, _1Gu1nSound1s_456, Audio_All_Client_456, Sound_458, _1Gu1nSound1s_457, Audio_All_Client_457, Sound_459, _1Gu1nSound1s_458, Audio_All_Client_458, Sound_460, _1Gu1nSound1s_459, Audio_All_Client_459, Sound_461, _1Gu1nSound1s_460, Audio_All_Client_460, Sound_462, _1Gu1nSound1s_461, Audio_All_Client_461, Sound_463, _1Gu1nSound1s_462, Audio_All_Client_462, Sound_464, _1Gu1nSound1s_463, Audio_All_Client_463, Sound_465, _1Gu1nSound1s_464, Audio_All_Client_464, Sound_466, _1Gu1nSound1s_465, Audio_All_Client_465, Sound_467, _1Gu1nSound1s_466, Audio_All_Client_466, Sound_468, _1Gu1nSound1s_467, Audio_All_Client_467, Sound_469, _1Gu1nSound1s_468, Audio_All_Client_468, Sound_470, _1Gu1nSound1s_469, Audio_All_Client_469, Sound_471, _1Gu1nSound1s_470, Audio_All_Client_470, Sound_472, _1Gu1nSound1s_471, Audio_All_Client_471, Sound_473, _1Gu1nSound1s_472, Audio_All_Client_472, Sound_474, _1Gu1nSound1s_473, Audio_All_Client_473, Sound_475, _1Gu1nSound1s_474, Audio_All_Client_474, Sound_476, _1Gu1nSound1s_475, Audio_All_Client_475, Sound_477, _1Gu1nSound1s_476, Audio_All_Client_476, Sound_478, _1Gu1nSound1s_477, Audio_All_Client_477, Sound_479, _1Gu1nSound1s_478, Audio_All_Client_478, Sound_480, _1Gu1nSound1s_479, Audio_All_Client_479, Sound_481, _1Gu1nSound1s_480, Audio_All_Client_480, Sound_482, _1Gu1nSound1s_481, Audio_All_Client_481, Sound_483, _1Gu1nSound1s_482, Audio_All_Client_482, Sound_484, _1Gu1nSound1s_483, Audio_All_Client_483, Sound_485, _1Gu1nSound1s_484, Audio_All_Client_484, Sound_486, _1Gu1nSound1s_485, Audio_All_Client_485, Sound_487, _1Gu1nSound1s_486, Audio_All_Client_486, Sound_488, _1Gu1nSound1s_487, Audio_All_Client_487, Sound_489, _1Gu1nSound1s_488, Audio_All_Client_488, Sound_490, _1Gu1nSound1s_489, Audio_All_Client_489, Sound_491, _1Gu1nSound1s_490, Audio_All_Client_490, Sound_492, _1Gu1nSound1s_491, Audio_All_Client_491, Sound_493, _1Gu1nSound1s_492, Audio_All_Client_492, Sound_494, _1Gu1nSound1s_493, Audio_All_Client_493, Sound_495, _1Gu1nSound1s_494, Audio_All_Client_494, Sound_496, _1Gu1nSound1s_495, Audio_All_Client_495, Sound_497, _1Gu1nSound1s_496, Audio_All_Client_496, Sound_498, _1Gu1nSound1s_497, Audio_All_Client_497, Sound_499, _1Gu1nSound1s_498, Audio_All_Client_498, Sound_500, _1Gu1nSound1s_499, Audio_All_Client_499, Sound_501, _1Gu1nSound1s_500, Audio_All_Client_500, Sound_502, _1Gu1nSound1s_501, Audio_All_Client_501, Sound_503, _1Gu1nSound1s_502, Audio_All_Client_502, Sound_504, _1Gu1nSound1s_503, Audio_All_Client_503, Sound_505, _1Gu1nSound1s_504, Audio_All_Client_504, Sound_506, _1Gu1nSound1s_505, Audio_All_Client_505, Sound_507, _1Gu1nSound1s_506, Audio_All_Client_506, Sound_508, _1Gu1nSound1s_507, Audio_All_Client_507, Sound_509, _1Gu1nSound1s_508, Audio_All_Client_508, Sound_510, _1Gu1nSound1s_509, Audio_All_Client_509, Sound_511, _1Gu1nSound1s_510, Audio_All_Client_510, Sound_512, _1Gu1nSound1s_511, Audio_All_Client_511, Sound_513, _1Gu1nSound1s_512, Audio_All_Client_512, Sound_514, _1Gu1nSound1s_513, Audio_All_Client_513, Sound_515, _1Gu1nSound1s_514, Audio_All_Client_514, Sound_516, _1Gu1nSound1s_515, Audio_All_Client_515, Sound_517, _1Gu1nSound1s_516, Audio_All_Client_516, Sound_518, _1Gu1nSound1s_517, Audio_All_Client_517, Sound_519, _1Gu1nSound1s_518, Audio_All_Client_518, Sound_520, _1Gu1nSound1s_519, Audio_All_Client_519, Sound_521, _1Gu1nSound1s_520, Audio_All_Client_520, Sound_522, _1Gu1nSound1s_521, Audio_All_Client_521, Sound_523, _1Gu1nSound1s_522, Audio_All_Client_522, Sound_524, _1Gu1nSound1s_523, Audio_All_Client_523, Sound_525, _1Gu1nSound1s_524, Audio_All_Client_524, Sound_526, _1Gu1nSound1s_525, Audio_All_Client_525, Sound_527, _1Gu1nSound1s_526, Audio_All_Client_526, Sound_528, _1Gu1nSound1s_527, Audio_All_Client_527, Sound_529, _1Gu1nSound1s_528, Audio_All_Client_528, Sound_530, _1Gu1nSound1s_529, Audio_All_Client_529, Sound_531, _1Gu1nSound1s_530, Audio_All_Client_530, Sound_532, _1Gu1nSound1s_531, Audio_All_Client_531, Sound_533, _1Gu1nSound1s_532, Audio_All_Client_532, Sound_534, _1Gu1nSound1s_533, Audio_All_Client_533, Sound_535, _1Gu1nSound1s_534, Audio_All_Client_534, Sound_536, _1Gu1nSound1s_535, Audio_All_Client_535, Sound_537, _1Gu1nSound1s_536, Audio_All_Client_536, Sound_538, _1Gu1nSound1s_537, Audio_All_Client_537, Sound_539, _1Gu1nSound1s_538, Audio_All_Client_538, Sound_540, _1Gu1nSound1s_539, Audio_All_Client_539, Sound_541, _1Gu1nSound1s_540, Audio_All_Client_540, Sound_542, _1Gu1nSound1s_541, Audio_All_Client_541, Sound_543, _1Gu1nSound1s_542, Audio_All_Client_542, Sound_544, _1Gu1nSound1s_543, Audio_All_Client_543, Sound_545, _1Gu1nSound1s_544, Audio_All_Client_544, Sound_546, _1Gu1nSound1s_545, Audio_All_Client_545, Sound_547, _1Gu1nSound1s_546, Audio_All_Client_546, Sound_548, _1Gu1nSound1s_547, Audio_All_Client_547, Sound_549, _1Gu1nSound1s_548, Audio_All_Client_548, Sound_550, _1Gu1nSound1s_549, Audio_All_Client_549, Sound_551, _1Gu1nSound1s_550, Audio_All_Client_550, Sound_552, _1Gu1nSound1s_551, Audio_All_Client_551, Sound_553, _1Gu1nSound1s_552, Audio_All_Client_552, Sound_554, _1Gu1nSound1s_553, Audio_All_Client_553, Sound_555, _1Gu1nSound1s_554, Audio_All_Client_554, Sound_556, _1Gu1nSound1s_555, Audio_All_Client_555, Sound_557, _1Gu1nSound1s_556, Audio_All_Client_556, Sound_558, _1Gu1nSound1s_557, Audio_All_Client_557, Sound_559, _1Gu1nSound1s_558, Audio_All_Client_558, Sound_560, _1Gu1nSound1s_559, Audio_All_Client_559, Sound_561, _1Gu1nSound1s_560, Audio_All_Client_560, Sound_562, _1Gu1nSound1s_561, Audio_All_Client_561, Sound_563, _1Gu1nSound1s_562, Audio_All_Client_562, Sound_564, _1Gu1nSound1s_563, Audio_All_Client_563, Sound_565, _1Gu1nSound1s_564, Audio_All_Client_564, Sound_566, _1Gu1nSound1s_565, Audio_All_Client_565, Sound_567, _1Gu1nSound1s_566, Audio_All_Client_566, Sound_568, _1Gu1nSound1s_567, Audio_All_Client_567, Sound_569, _1Gu1nSound1s_568, Audio_All_Client_568, Sound_570, _1Gu1nSound1s_569, Audio_All_Client_569, Sound_571, _1Gu1nSound1s_570, Audio_All_Client_570, Sound_572, _1Gu1nSound1s_571, Audio_All_Client_571, Sound_573, _1Gu1nSound1s_572, Audio_All_Client_572, Sound_574, _1Gu1nSound1s_573, Audio_All_Client_573, Sound_575, _1Gu1nSound1s_574, Audio_All_Client_574, Sound_576, _1Gu1nSound1s_575, Audio_All_Client_575, Sound_577, _1Gu1nSound1s_576, Audio_All_Client_576, Sound_578, _1Gu1nSound1s_577, Audio_All_Client_577, Sound_579, _1Gu1nSound1s_578, Audio_All_Client_578, Sound_580, _1Gu1nSound1s_579, Audio_All_Client_579, Sound_581, _1Gu1nSound1s_580, Audio_All_Client_580, Sound_582, _1Gu1nSound1s_581, Audio_All_Client_581, Sound_583, _1Gu1nSound1s_582, Audio_All_Client_582, Sound_584, _1Gu1nSound1s_583, Audio_All_Client_583, Sound_585, _1Gu1nSound1s_584, Audio_All_Client_584, Sound_586, _1Gu1nSound1s_585, Audio_All_Client_585, Sound_587, _1Gu1nSound1s_586, Audio_All_Client_586, Sound_588, _1Gu1nSound1s_587, Audio_All_Client_587, Sound_589, _1Gu1nSound1s_588, Audio_All_Client_588, Sound_590, _1Gu1nSound1s_589, Audio_All_Client_589, Sound_591, _1Gu1nSound1s_590, Audio_All_Client_590, Sound_592, _1Gu1nSound1s_591, Audio_All_Client_591, Sound_593, _1Gu1nSound1s_592, Audio_All_Client_592, Sound_594, _1Gu1nSound1s_593, Audio_All_Client_593, Sound_595, _1Gu1nSound1s_594, Audio_All_Client_594, Sound_596, _1Gu1nSound1s_595, Audio_All_Client_595, Sound_597, _1Gu1nSound1s_596, Audio_All_Client_596, Sound_598, _1Gu1nSound1s_597, Audio_All_Client_597, Sound_599, _1Gu1nSound1s_598, Audio_All_Client_598, Sound_600, _1Gu1nSound1s_599, Audio_All_Client_599, Sound_601, _1Gu1nSound1s_600, Audio_All_Client_600, Sound_602, _1Gu1nSound1s_601, Audio_All_Client_601, Sound_603, _1Gu1nSound1s_602, Audio_All_Client_602, Sound_604, _1Gu1nSound1s_603, Audio_All_Client_603, Sound_605, _1Gu1nSound1s_604, Audio_All_Client_604, Sound_606, _1Gu1nSound1s_605, Audio_All_Client_605, Sound_607, _1Gu1nSound1s_606, Audio_All_Client_606, Sound_608, _1Gu1nSound1s_607, Audio_All_Client_607, Sound_609, _1Gu1nSound1s_608, Audio_All_Client_608, Sound_610, _1Gu1nSound1s_609, Audio_All_Client_609, Sound_611, _1Gu1nSound1s_610, Audio_All_Client_610, Sound_612, _1Gu1nSound1s_611, Audio_All_Client_611, Sound_613, _1Gu1nSound1s_612, Audio_All_Client_612, Sound_614, _1Gu1nSound1s_613, Audio_All_Client_613, Sound_615, _1Gu1nSound1s_614, Audio_All_Client_614, Sound_616, _1Gu1nSound1s_615, Audio_All_Client_615, Sound_617, _1Gu1nSound1s_616, Audio_All_Client_616, Sound_618, _1Gu1nSound1s_617, Audio_All_Client_617, Sound_619, _1Gu1nSound1s_618, Audio_All_Client_618, Sound_620, _1Gu1nSound1s_619, Audio_All_Client_619, Sound_621, _1Gu1nSound1s_620, Audio_All_Client_620, Sound_622, _1Gu1nSound1s_621, Audio_All_Client_621, Sound_623, _1Gu1nSound1s_622, Audio_All_Client_622, Sound_624, _1Gu1nSound1s_623, Audio_All_Client_623, Sound_625, _1Gu1nSound1s_624, Audio_All_Client_624, Sound_626, _1Gu1nSound1s_625, Audio_All_Client_625, Sound_627, _1Gu1nSound1s_626, Audio_All_Client_626, Sound_628, _1Gu1nSound1s_627, Audio_All_Client_627, Sound_629, _1Gu1nSound1s_628, Audio_All_Client_628, Sound_630, _1Gu1nSound1s_629, Audio_All_Client_629, Sound_631, _1Gu1nSound1s_630, Audio_All_Client_630, Sound_632, _1Gu1nSound1s_631, Audio_All_Client_631, Sound_633, _1Gu1nSound1s_632, Audio_All_Client_632, Sound_634, _1Gu1nSound1s_633, Audio_All_Client_633, Sound_635, _1Gu1nSound1s_634, Audio_All_Client_634, Sound_636, _1Gu1nSound1s_635, Audio_All_Client_635, Sound_637, _1Gu1nSound1s_636, Audio_All_Client_636, Sound_638, _1Gu1nSound1s_637, Audio_All_Client_637, Sound_639, _1Gu1nSound1s_638, Audio_All_Client_638, Sound_640, _1Gu1nSound1s_639, Audio_All_Client_639, Sound_641, _1Gu1nSound1s_640, Audio_All_Client_640, Sound_642, _1Gu1nSound1s_641, Audio_All_Client_641, Sound_643, _1Gu1nSound1s_642, Audio_All_Client_642, Sound_644, _1Gu1nSound1s_643, Audio_All_Client_643, Sound_645, _1Gu1nSound1s_644, Audio_All_Client_644, Sound_646, _1Gu1nSound1s_645, Audio_All_Client_645, Sound_647, _1Gu1nSound1s_646, Audio_All_Client_646, Sound_648, _1Gu1nSound1s_647, Audio_All_Client_647, Sound_649, _1Gu1nSound1s_648, Audio_All_Client_648, Sound_650, _1Gu1nSound1s_649, Audio_All_Client_649, Sound_651, _1Gu1nSound1s_650, Audio_All_Client_650, Sound_652, _1Gu1nSound1s_651, Audio_All_Client_651, Sound_653, _1Gu1nSound1s_652, Audio_All_Client_652, Sound_654, _1Gu1nSound1s_653, Audio_All_Client_653, Sound_655, _1Gu1nSound1s_654, Audio_All_Client_654, Sound_656, _1Gu1nSound1s_655, Audio_All_Client_655, Sound_657, _1Gu1nSound1s_656, Audio_All_Client_656, Sound_658, _1Gu1nSound1s_657, Audio_All_Client_657, Sound_659, _1Gu1nSound1s_658, Audio_All_Client_658, Sound_660, _1Gu1nSound1s_659, Audio_All_Client_659, Sound_661, _1Gu1nSound1s_660, Audio_All_Client_660, Sound_662, _1Gu1nSound1s_661, Audio_All_Client_661, Sound_663, _1Gu1nSound1s_662, Audio_All_Client_662, Sound_664, _1Gu1nSound1s_663, Audio_All_Client_663, Sound_665, _1Gu1nSound1s_664, Audio_All_Client_664, Sound_666, _1Gu1nSound1s_665, Audio_All_Client_665, Sound_667, _1Gu1nSound1s_666, Audio_All_Client_666, Sound_668, _1Gu1nSound1s_667, Audio_All_Client_667, Sound_669, _1Gu1nSound1s_668, Audio_All_Client_668, Sound_670, _1Gu1nSound1s_669, Audio_All_Client_669, Sound_671, _1Gu1nSound1s_670, Audio_All_Client_670, Sound_672, _1Gu1nSound1s_671, Audio_All_Client_671, Sound_673, _1Gu1nSound1s_672, Audio_All_Client_672, Sound_674, _1Gu1nSound1s_673, Audio_All_Client_673, Sound_675, _1Gu1nSound1s_674, Audio_All_Client_674, Sound_676, _1Gu1nSound1s_675, Audio_All_Client_675, Sound_677, _1Gu1nSound1s_676, Audio_All_Client_676, Sound_678, _1Gu1nSound1s_677, Audio_All_Client_677, Sound_679, _1Gu1nSound1s_678, Audio_All_Client_678, Sound_680, _1Gu1nSound1s_679, Audio_All_Client_679, Sound_681, _1Gu1nSound1s_680, Audio_All_Client_680, Sound_682, _1Gu1nSound1s_681, Audio_All_Client_681, Sound_683, _1Gu1nSound1s_682, Audio_All_Client_682, Sound_684, _1Gu1nSound1s_683, Audio_All_Client_683, Sound_685, _1Gu1nSound1s_684, Audio_All_Client_684, Sound_686, _1Gu1nSound1s_685, Audio_All_Client_685, Sound_687, _1Gu1nSound1s_686, Audio_All_Client_686, Sound_688, _1Gu1nSound1s_687, Audio_All_Client_687, Sound_689, _1Gu1nSound1s_688, Audio_All_Client_688, Sound_690, _1Gu1nSound1s_689, Audio_All_Client_689, Sound_691, _1Gu1nSound1s_690, Audio_All_Client_690, Sound_692, _1Gu1nSound1s_691, Audio_All_Client_691, Sound_693, _1Gu1nSound1s_692, Audio_All_Client_692, Sound_694, _1Gu1nSound1s_693, Audio_All_Client_693, Sound_695, _1Gu1nSound1s_694, Audio_All_Client_694, Sound_696, _1Gu1nSound1s_695, Audio_All_Client_695, Sound_697, _1Gu1nSound1s_696, Audio_All_Client_696, Sound_698, _1Gu1nSound1s_697, Audio_All_Client_697, Sound_699, _1Gu1nSound1s_698, Audio_All_Client_698, Sound_700, _1Gu1nSound1s_699, Audio_All_Client_699, Sound_701, _1Gu1nSound1s_700, Audio_All_Client_700, Sound_702, _1Gu1nSound1s_701, Audio_All_Client_701, Sound_703, _1Gu1nSound1s_702, Audio_All_Client_702, Sound_704, _1Gu1nSound1s_703, Audio_All_Client_703, Sound_705, _1Gu1nSound1s_704, Audio_All_Client_704, Sound_706, _1Gu1nSound1s_705, Audio_All_Client_705, Sound_707, _1Gu1nSound1s_706, Audio_All_Client_706, Sound_708, _1Gu1nSound1s_707, Audio_All_Client_707, Sound_709, _1Gu1nSound1s_708, Audio_All_Client_708, Sound_710, _1Gu1nSound1s_709, Audio_All_Client_709, Sound_711, _1Gu1nSound1s_710, Audio_All_Client_710, Sound_712, _1Gu1nSound1s_711, Audio_All_Client_711, Sound_713, _1Gu1nSound1s_712, Audio_All_Client_712, Sound_714, _1Gu1nSound1s_713, Audio_All_Client_713, Sound_715, _1Gu1nSound1s_714, Audio_All_Client_714, Sound_716, _1Gu1nSound1s_715, Audio_All_Client_715, Sound_717, _1Gu1nSound1s_716, Audio_All_Client_716, Sound_718, _1Gu1nSound1s_717, Audio_All_Client_717, Sound_719, _1Gu1nSound1s_718, Audio_All_Client_718, Sound_720, _1Gu1nSound1s_719, Audio_All_Client_719, Sound_721, _1Gu1nSound1s_720, Audio_All_Client_720, Sound_722, _1Gu1nSound1s_721, Audio_All_Client_721, Sound_723, _1Gu1nSound1s_722, Audio_All_Client_722, Sound_724, _1Gu1nSound1s_723, Audio_All_Client_723, Sound_725, _1Gu1nSound1s_724, Audio_All_Client_724, Sound_726, _1Gu1nSound1s_725, Audio_All_Client_725, Sound_727, _1Gu1nSound1s_726, Audio_All_Client_726, Sound_728, _1Gu1nSound1s_727, Audio_All_Client_727, Sound_729, _1Gu1nSound1s_728, Audio_All_Client_728, Sound_730, _1Gu1nSound1s_729, Audio_All_Client_729, Sound_731, _1Gu1nSound1s_730, Audio_All_Client_730, Sound_732, _1Gu1nSound1s_731, Audio_All_Client_731, Sound_733, _1Gu1nSound1s_732, Audio_All_Client_732, Sound_734, _1Gu1nSound1s_733, Audio_All_Client_733, Sound_735, _1Gu1nSound1s_734, Audio_All_Client_734, Sound_736, _1Gu1nSound1s_735, Audio_All_Client_735, Sound_737, _1Gu1nSound1s_736, Audio_All_Client_736, Sound_738, _1Gu1nSound1s_737, Audio_All_Client_737, Sound_739, _1Gu1nSound1s_738, Audio_All_Client_738, Sound_740, _1Gu1nSound1s_739, Audio_All_Client_739, Sound_741, _1Gu1nSound1s_740, Audio_All_Client_740, Sound_742, _1Gu1nSound1s_741, Audio_All_Client_741, Sound_743, _1Gu1nSound1s_742, Audio_All_Client_742, Sound_744, _1Gu1nSound1s_743, Audio_All_Client_743, Sound_745, _1Gu1nSound1s_744, Audio_All_Client_744, Sound_746, _1Gu1nSound1s_745, Audio_All_Client_745, Sound_747, _1Gu1nSound1s_746, Audio_All_Client_746, Sound_748, _1Gu1nSound1s_747, Audio_All_Client_747, Sound_749, _1Gu1nSound1s_748, Audio_All_Client_748, Sound_750, _1Gu1nSound1s_749, Audio_All_Client_749, Sound_751, _1Gu1nSound1s_750, Audio_All_Client_750, Sound_752, _1Gu1nSound1s_751, Audio_All_Client_751, Sound_753, _1Gu1nSound1s_752, Audio_All_Client_752, Sound_754, _1Gu1nSound1s_753, Audio_All_Client_753, Sound_755, _1Gu1nSound1s_754, Audio_All_Client_754, Sound_756, _1Gu1nSound1s_755, Audio_All_Client_755, Sound_757, _1Gu1nSound1s_756, Audio_All_Client_756, Sound_758, _1Gu1nSound1s_757, Audio_All_Client_757, Sound_759, _1Gu1nSound1s_758, Audio_All_Client_758, Sound_760, _1Gu1nSound1s_759, Audio_All_Client_759, Sound_761, _1Gu1nSound1s_760, Audio_All_Client_760, Sound_762, _1Gu1nSound1s_761, Audio_All_Client_761, Sound_763, _1Gu1nSound1s_762, Audio_All_Client_762, Sound_764, _1Gu1nSound1s_763, Audio_All_Client_763, Sound_765, _1Gu1nSound1s_764, Audio_All_Client_764, Sound_766, _1Gu1nSound1s_765, Audio_All_Client_765, Sound_767, _1Gu1nSound1s_766, Audio_All_Client_766, Sound_768, _1Gu1nSound1s_767, Audio_All_Client_767, Sound_769, _1Gu1nSound1s_768, Audio_All_Client_768, Sound_770, _1Gu1nSound1s_769, Audio_All_Client_769, Sound_771, _1Gu1nSound1s_770, Audio_All_Client_770, Sound_772, _1Gu1nSound1s_771, Audio_All_Client_771, Sound_773, _1Gu1nSound1s_772, Audio_All_Client_772, Sound_774, _1Gu1nSound1s_773, Audio_All_Client_773, Sound_775, _1Gu1nSound1s_774, Audio_All_Client_774, Sound_776, _1Gu1nSound1s_775, Audio_All_Client_775, Sound_777, _1Gu1nSound1s_776, Audio_All_Client_776, Sound_778, _1Gu1nSound1s_777, Audio_All_Client_777, Sound_779, _1Gu1nSound1s_778, Audio_All_Client_778, Sound_780, _1Gu1nSound1s_779, Audio_All_Client_779, Sound_781, _1Gu1nSound1s_780, Audio_All_Client_780, Sound_782, _1Gu1nSound1s_781, Audio_All_Client_781, Sound_783, _1Gu1nSound1s_782, Audio_All_Client_782, Sound_784, _1Gu1nSound1s_783, Audio_All_Client_783, Sound_785, _1Gu1nSound1s_784, Audio_All_Client_784, Sound_786, _1Gu1nSound1s_785, Audio_All_Client_785, Sound_787, _1Gu1nSound1s_786, Audio_All_Client_786, Sound_788, _1Gu1nSound1s_787, Audio_All_Client_787, Sound_789, _1Gu1nSound1s_788, Audio_All_Client_788, Sound_790, _1Gu1nSound1s_789, Audio_All_Client_789, Sound_791, _1Gu1nSound1s_790, Audio_All_Client_790, Sound_792, _1Gu1nSound1s_791, Audio_All_Client_791, Sound_793, _1Gu1nSound1s_792, Audio_All_Client_792, Sound_794, _1Gu1nSound1s_793, Audio_All_Client_793, Sound_795, _1Gu1nSound1s_794, Audio_All_Client_794, Sound_796, _1Gu1nSound1s_795, Audio_All_Client_795, Sound_797, _1Gu1nSound1s_796, Audio_All_Client_796, Sound_798, _1Gu1nSound1s_797, Audio_All_Client_797, Sound_799, _1Gu1nSound1s_798, Audio_All_Client_798, Sound_800, _1Gu1nSound1s_799, Audio_All_Client_799, Sound_801, _1Gu1nSound1s_800, Audio_All_Client_800, Sound_802, _1Gu1nSound1s_801, Audio_All_Client_801, Sound_803, _1Gu1nSound1s_802, Audio_All_Client_802, Sound_804, _1Gu1nSound1s_803, Audio_All_Client_803, Sound_805, _1Gu1nSound1s_804, Audio_All_Client_804, Sound_806, _1Gu1nSound1s_805, Audio_All_Client_805, Sound_807, _1Gu1nSound1s_806, Audio_All_Client_806, Sound_808, _1Gu1nSound1s_807, Audio_All_Client_807, Sound_809, _1Gu1nSound1s_808, Audio_All_Client_808, Sound_810, _1Gu1nSound1s_809, Audio_All_Client_809, Sound_811, _1Gu1nSound1s_810, Audio_All_Client_810, Sound_812, _1Gu1nSound1s_811, Audio_All_Client_811, Sound_813, _1Gu1nSound1s_812, Audio_All_Client_812, Sound_814, _1Gu1nSound1s_813, Audio_All_Client_813, Sound_815, _1Gu1nSound1s_814, Audio_All_Client_814, Sound_816, _1Gu1nSound1s_815, Audio_All_Client_815, Sound_817, _1Gu1nSound1s_816, Audio_All_Client_816, Sound_818, _1Gu1nSound1s_817, Audio_All_Client_817, Sound_819, _1Gu1nSound1s_818, Audio_All_Client_818, Sound_820, _1Gu1nSound1s_819, Audio_All_Client_819, Sound_821, _1Gu1nSound1s_820, Audio_All_Client_820, Sound_822, _1Gu1nSound1s_821, Audio_All_Client_821, Sound_823, _1Gu1nSound1s_822, Audio_All_Client_822, Sound_824, _1Gu1nSound1s_823, Audio_All_Client_823, Sound_825, _1Gu1nSound1s_824, Audio_All_Client_824, Sound_826, _1Gu1nSound1s_825, Audio_All_Client_825, Sound_827, _1Gu1nSound1s_826, Audio_All_Client_826, Sound_828, _1Gu1nSound1s_827, Audio_All_Client_827, Sound_829, _1Gu1nSound1s_828, Audio_All_Client_828, Sound_830, _1Gu1nSound1s_829, Audio_All_Client_829, Sound_831, _1Gu1nSound1s_830, Audio_All_Client_830, Sound_832, _1Gu1nSound1s_831, Audio_All_Client_831, Sound_833, _1Gu1nSound1s_832, Audio_All_Client_832, Sound_834, _1Gu1nSound1s_833, Audio_All_Client_833, Sound_835, _1Gu1nSound1s_834, Audio_All_Client_834, Sound_836, _1Gu1nSound1s_835, Audio_All_Client_835, Sound_837, _1Gu1nSound1s_836, Audio_All_Client_836, Sound_838, _1Gu1nSound1s_837, Audio_All_Client_837, Sound_839, _1Gu1nSound1s_838, Audio_All_Client_838, Sound_840, _1Gu1nSound1s_839, Audio_All_Client_839, Sound_841, _1Gu1nSound1s_840, Audio_All_Client_840, Sound_842, _1Gu1nSound1s_841, Audio_All_Client_841, Sound_843, _1Gu1nSound1s_842, Audio_All_Client_842, Sound_844, _1Gu1nSound1s_843, Audio_All_Client_843, Sound_845, _1Gu1nSound1s_844, Audio_All_Client_844, Sound_846, _1Gu1nSound1s_845, Audio_All_Client_845, Sound_847, _1Gu1nSound1s_846, Audio_All_Client_846, Sound_848, _1Gu1nSound1s_847, Audio_All_Client_847, Sound_849, _1Gu1nSound1s_848, Audio_All_Client_848, Sound_850, _1Gu1nSound1s_849, Audio_All_Client_849, Sound_851, _1Gu1nSound1s_850, Audio_All_Client_850, Sound_852, _1Gu1nSound1s_851, Audio_All_Client_851, Sound_853, _1Gu1nSound1s_852, Audio_All_Client_852, Sound_854, _1Gu1nSound1s_853, Audio_All_Client_853, Sound_855, _1Gu1nSound1s_854, Audio_All_Client_854, Sound_856, _1Gu1nSound1s_855, Audio_All_Client_855, Sound_857, _1Gu1nSound1s_856, Audio_All_Client_856, Sound_858, _1Gu1nSound1s_857, Audio_All_Client_857, Sound_859, _1Gu1nSound1s_858, Audio_All_Client_858, Sound_860, _1Gu1nSound1s_859, Audio_All_Client_859, Sound_861, _1Gu1nSound1s_860, Audio_All_Client_860, Sound_862, _1Gu1nSound1s_861, Audio_All_Client_861, Sound_863, _1Gu1nSound1s_862, Audio_All_Client_862, Sound_864, _1Gu1nSound1s_863, Audio_All_Client_863, Sound_865, _1Gu1nSound1s_864, Audio_All_Client_864, Sound_866, _1Gu1nSound1s_865, Audio_All_Client_865, Sound_867, _1Gu1nSound1s_866, Audio_All_Client_866, Sound_868, _1Gu1nSound1s_867, Audio_All_Client_867, Sound_869, _1Gu1nSound1s_868, Audio_All_Client_868, Sound_870, _1Gu1nSound1s_869, Audio_All_Client_869, Sound_871, _1Gu1nSound1s_870, Audio_All_Client_870, Sound_872, _1Gu1nSound1s_871, Audio_All_Client_871, Sound_873, _1Gu1nSound1s_872, Audio_All_Client_872, Sound_874, _1Gu1nSound1s_873, Audio_All_Client_873, Sound_875, _1Gu1nSound1s_874, Audio_All_Client_874, Sound_876, _1Gu1nSound1s_875, Audio_All_Client_875, Sound_877, _1Gu1nSound1s_876, Audio_All_Client_876, Sound_878, _1Gu1nSound1s_877, Audio_All_Client_877, Sound_879, _1Gu1nSound1s_878, Audio_All_Client_878, Sound_880, _1Gu1nSound1s_879, Audio_All_Client_879, Sound_881, _1Gu1nSound1s_880, Audio_All_Client_880, Sound_882, _1Gu1nSound1s_881, Audio_All_Client_881, Sound_883, _1Gu1nSound1s_882, Audio_All_Client_882, Sound_884, _1Gu1nSound1s_883, Audio_All_Client_883, Sound_885, _1Gu1nSound1s_884, Audio_All_Client_884, Sound_886, _1Gu1nSound1s_885, Audio_All_Client_885, Sound_887, _1Gu1nSound1s_886, Audio_All_Client_886, Sound_888, _1Gu1nSound1s_887, Audio_All_Client_887, Sound_889, _1Gu1nSound1s_888, Audio_All_Client_888, Sound_890, _1Gu1nSound1s_889, Audio_All_Client_889, Sound_891, _1Gu1nSound1s_890, Audio_All_Client_890, Sound_892, _1Gu1nSound1s_891, Audio_All_Client_891, Sound_893, _1Gu1nSound1s_892, Audio_All_Client_892, Sound_894, _1Gu1nSound1s_893, Audio_All_Client_893, Sound_895, _1Gu1nSound1s_894, Audio_All_Client_894, Sound_896, _1Gu1nSound1s_895, Audio_All_Client_895, Sound_897, _1Gu1nSound1s_896, Audio_All_Client_896, Sound_898, _1Gu1nSound1s_897, Audio_All_Client_897, Sound_899, _1Gu1nSound1s_898, Audio_All_Client_898, Sound_900, _1Gu1nSound1s_899, Audio_All_Client_899, Sound_901, _1Gu1nSound1s_900, Audio_All_Client_900, Sound_902, _1Gu1nSound1s_901, Audio_All_Client_901, Sound_903, _1Gu1nSound1s_902, Audio_All_Client_902, Sound_904, _1Gu1nSound1s_903, Audio_All_Client_903, Sound_905, _1Gu1nSound1s_904, Audio_All_Client_904, Sound_906, _1Gu1nSound1s_905, Audio_All_Client_905, Sound_907, _1Gu1nSound1s_906, Audio_All_Client_906, Sound_908, _1Gu1nSound1s_907, Audio_All_Client_907, Sound_909, _1Gu1nSound1s_908, Audio_All_Client_908, Sound_910, _1Gu1nSound1s_909, Audio_All_Client_909, Sound_911, _1Gu1nSound1s_910, Audio_All_Client_910, Sound_912, _1Gu1nSound1s_911, Audio_All_Client_911, Sound_913, _1Gu1nSound1s_912, Audio_All_Client_912, Sound_914, _1Gu1nSound1s_913, Audio_All_Client_913, Sound_915, _1Gu1nSound1s_914, Audio_All_Client_914, Sound_916, _1Gu1nSound1s_915, Audio_All_Client_915, Sound_917, _1Gu1nSound1s_916, Audio_All_Client_916, Sound_918, _1Gu1nSound1s_917, Audio_All_Client_917, Sound_919, _1Gu1nSound1s_918, Audio_All_Client_918, Sound_920, _1Gu1nSound1s_919, Audio_All_Client_919, Sound_921, _1Gu1nSound1s_920, Audio_All_Client_920, Sound_922, _1Gu1nSound1s_921, Audio_All_Client_921, Sound_923, _1Gu1nSound1s_922, Audio_All_Client_922, Sound_924, _1Gu1nSound1s_923, Audio_All_Client_923, Sound_925, _1Gu1nSound1s_924, Audio_All_Client_924, Sound_926, _1Gu1nSound1s_925, Audio_All_Client_925, Sound_927, _1Gu1nSound1s_926, Audio_All_Client_926, Sound_928, _1Gu1nSound1s_927, Audio_All_Client_927, Sound_929, _1Gu1nSound1s_928, Audio_All_Client_928, Sound_930, _1Gu1nSound1s_929, Audio_All_Client_929, Sound_931, _1Gu1nSound1s_930, Audio_All_Client_930, Sound_932, _1Gu1nSound1s_931, Audio_All_Client_931, Sound_933, _1Gu1nSound1s_932, Audio_All_Client_932, Sound_934, _1Gu1nSound1s_933, Audio_All_Client_933, Sound_935, _1Gu1nSound1s_934, Audio_All_Client_934, Sound_936, _1Gu1nSound1s_935, Audio_All_Client_935, Sound_937, _1Gu1nSound1s_936, Audio_All_Client_936, Sound_938, _1Gu1nSound1s_937, Audio_All_Client_937, Sound_939, _1Gu1nSound1s_938, Audio_All_Client_938, Sound_940, _1Gu1nSound1s_939, Audio_All_Client_939, Sound_941, _1Gu1nSound1s_940, Audio_All_Client_940, Sound_942, _1Gu1nSound1s_941, Audio_All_Client_941, Sound_943, _1Gu1nSound1s_942, Audio_All_Client_942, Sound_944, _1Gu1nSound1s_943, Audio_All_Client_943, Sound_945, _1Gu1nSound1s_944, Audio_All_Client_944, Sound_946, _1Gu1nSound1s_945, Audio_All_Client_945, Sound_947, _1Gu1nSound1s_946, Audio_All_Client_946, Sound_948, _1Gu1nSound1s_947, Audio_All_Client_947, Sound_949, _1Gu1nSound1s_948, Audio_All_Client_948, Sound_950, _1Gu1nSound1s_949, Audio_All_Client_949, Sound_951, _1Gu1nSound1s_950, Audio_All_Client_950, Sound_952, _1Gu1nSound1s_951, Audio_All_Client_951, Sound_953, _1Gu1nSound1s_952, Audio_All_Client_952, Sound_954, _1Gu1nSound1s_953, Audio_All_Client_953, Sound_955, _1Gu1nSound1s_954, Audio_All_Client_954, Sound_956, _1Gu1nSound1s_955, Audio_All_Client_955, Sound_957, _1Gu1nSound1s_956, Audio_All_Client_956, Sound_958, _1Gu1nSound1s_957, Audio_All_Client_957, Sound_959, _1Gu1nSound1s_958, Audio_All_Client_958, Sound_960, _1Gu1nSound1s_959, Audio_All_Client_959, Sound_961, _1Gu1nSound1s_960, Audio_All_Client_960, Sound_962, _1Gu1nSound1s_961, Audio_All_Client_961, Sound_963, _1Gu1nSound1s_962, Audio_All_Client_962, Sound_964, _1Gu1nSound1s_963, Audio_All_Client_963, Sound_965, _1Gu1nSound1s_964, Audio_All_Client_964, Sound_966, _1Gu1nSound1s_965, Audio_All_Client_965, Sound_967, _1Gu1nSound1s_966, Audio_All_Client_966, Sound_968, _1Gu1nSound1s_967, Audio_All_Client_967, Sound_969, _1Gu1nSound1s_968, Audio_All_Client_968, Sound_970, _1Gu1nSound1s_969, Audio_All_Client_969, Sound_971, _1Gu1nSound1s_970, Audio_All_Client_970, Sound_972, _1Gu1nSound1s_971, Audio_All_Client_971, Sound_973, _1Gu1nSound1s_972, Audio_All_Client_972, Sound_974, _1Gu1nSound1s_973, Audio_All_Client_973, Sound_975, _1Gu1nSound1s_974, Audio_All_Client_974, Sound_976, _1Gu1nSound1s_975, Audio_All_Client_975, Sound_977, _1Gu1nSound1s_976, Audio_All_Client_976, Sound_978, _1Gu1nSound1s_977, Audio_All_Client_977, Sound_979, _1Gu1nSound1s_978, Audio_All_Client_978, Sound_980, _1Gu1nSound1s_979, Audio_All_Client_979, Sound_981, _1Gu1nSound1s_980, Audio_All_Client_980, Sound_982, _1Gu1nSound1s_981, Audio_All_Client_981, Sound_983, _1Gu1nSound1s_982, Audio_All_Client_982, Sound_984, _1Gu1nSound1s_983, Audio_All_Client_983, Sound_985, _1Gu1nSound1s_984, Audio_All_Client_984, Sound_986, _1Gu1nSound1s_985, Audio_All_Client_985, Sound_987, _1Gu1nSound1s_986, Audio_All_Client_986, Sound_988, _1Gu1nSound1s_987, Audio_All_Client_987, Sound_989, _1Gu1nSound1s_988, Audio_All_Client_988, Sound_990, _1Gu1nSound1s_989, Audio_All_Client_989, Sound_991, _1Gu1nSound1s_990, Audio_All_Client_990, Sound_992, _1Gu1nSound1s_991, Audio_All_Client_991, Sound_993, _1Gu1nSound1s_992, Audio_All_Client_992, Sound_994, _1Gu1nSound1s_993, Audio_All_Client_993, Sound_995, _1Gu1nSound1s_994, Audio_All_Client_994, Sound_996, _1Gu1nSound1s_995, Audio_All_Client_995, Sound_997, _1Gu1nSound1s_996, Audio_All_Client_996, Sound_998, _1Gu1nSound1s_997, Audio_All_Client_997, Sound_999, _1Gu1nSound1s_998, Audio_All_Client_998, Sound_1000, _1Gu1nSound1s_999, Audio_All_Client_999, Sound_1001, _1Gu1nSound1s_1000, Audio_All_Client_1000, Sound_1002, _1Gu1nSound1s_1001, Audio_All_Client_1001, Sound_1003, _1Gu1nSound1s_1002, Audio_All_Client_1002, Sound_1004, _1Gu1nSound1s_1003, Audio_All_Client_1003, Sound_1005, _1Gu1nSound1s_1004, Audio_All_Client_1004, Sound_1006, _1Gu1nSound1s_1005, Audio_All_Client_1005, Sound_1007, _1Gu1nSound1s_1006, Audio_All_Client_1006, Sound_1008, _1Gu1nSound1s_1007, Audio_All_Client_1007, Sound_1009, _1Gu1nSound1s_1008, Audio_All_Client_1008, Sound_1010, _1Gu1nSound1s_1009, Audio_All_Client_1009, Sound_1011, _1Gu1nSound1s_1010, Audio_All_Client_1010, Sound_1012, _1Gu1nSound1s_1011, Audio_All_Client_1011, Sound_1013, _1Gu1nSound1s_1012, Audio_All_Client_1012, Sound_1014, _1Gu1nSound1s_1013, Audio_All_Client_1013, Sound_1015, _1Gu1nSound1s_1014, Audio_All_Client_1014, Sound_1016, _1Gu1nSound1s_1015, Audio_All_Client_1015, Sound_1017, _1Gu1nSound1s_1016, Audio_All_Client_1016, Sound_1018, _1Gu1nSound1s_1017, Audio_All_Client_1017, Sound_1019, _1Gu1nSound1s_1018, Audio_All_Client_1018, Sound_1020, _1Gu1nSound1s_1019, Audio_All_Client_1019, Sound_1021, _1Gu1nSound1s_1020, Audio_All_Client_1020, Sound_1022, _1Gu1nSound1s_1021, Audio_All_Client_1021, Sound_1023, HumanoidRootPart_2, CFrame, WorkspaceCom, _001_CriminalWeapons, GiveTools, Bomb, CFrame_New, HumanoidRootPart_3, Humanoid, ChangeCharacterBody, InvokeServer, Animation, r10584, R1327_Result_2, Character_2, Animation_2, R10556_Result, Remotes, ChangeCharacterBody_2, Humanoid_Result, Animation_3, InvokeServer_2, R10636_Name, Refresh, R10636_Set, R23063_Name, R21422_Name, HumanoidRootPart_4, FindFirstChild_4, HumanoidRootPart_5, _001_Lots, Name, FindFirstChild_5, Backpack, WorkspaceCom_2, R10907_Result, R10909_Result, FindFirstChild_6, FindFirstChild_7, Character_3, FindFirstChild_8, R10939_Result, FindFirstChild_9, HumanoidRootPart_6, R10939_Result_2, Button, ClickDetector, R10939_Result_3, Canoe, HumanoidRootPart_7, Humanoid_2, Vehicles_2, R10939_Result_4, FindFirstChild_10, R10939_Result_5, HumanoidRootPart_8, Humanoid_3, Vehicles_3, R10939_Result_6, FindFirstChild_11, R10939_Result_7, HumanoidRootPart_9, Humanoid_4, Vehicles_4, RE_2, _1Ca1r, FindFirstChild_12, R10939_Result_8, HumanoidRootPart_10, Humanoid_5, Vehicles_5, RE_3, _1Ca1r_2, FindFirstChild_13, R10939_Result_9, FindFirstChild_14, Character_4, FindFirstChild_15, R1342_Result, Vector3_New, CurrentCamera, FindFirstChild_16, Character_5, R19060_Result, Array_2, Array_3, Array_4, R10911_Set, R1045_Result, CurrentCamera_2, R23285_Result_3, R36901_Result, Humanoid_6, Array_5, Humanoid_7, Array_6, CharacterAdded, R19103_IsA, Not_Nil, Humanoid_8, Array_7, R23285_Result_4, R23063_IsA, Not_Nil_2, Workspace_2, Not_Nil_3, Not_Nil_4, Humanoid_9, Array_8, R23285_Result_5, Array_9, Not_Nil_5, Humanoid_10, R23285_Result_6, Array_10, Array_11, Set, Array_12, FindFirstChild_17, Character_6, Humanoid_11, R19299_Result, AssetId, Wear, InvokeServer_3, R19103_Shirt, R19103_Pants, R19103_Face, R19103_Shirt_2, R19103_Pants_2, R19103_Face_2, AssetId_2, FindFirstChild_18, R19376_Result, PlayersBag, R19103_Value, RPNameText, FireServer, R19103_Value_2, RPNameColor, FireServer_2, Character_7, Array_13, RE_4, _1Max1y, RE_5, _1Max1y_2, RE_6, _1Max1y_3, RE_7, _1Max1y_4, RE_8, _1Max1y_5, RE_9, _1Max1y_6, RE_10, _1Max1y_7, RE_11, _1Max1y_8, RE_12, _1Max1y_9, RE_13, _1Max1y_10, RE_14, _1Max1y_11, RE_15, _1Max1y_12, RE_16, _1Max1y_13, RE_17, _1Max1y_14, RE_18, _1Max1y_15, RE_19, _1Max1y_16, RE_20, _1Max1y_17, RE_21, _1Max1y_18, RE_22, _1Max1y_19, Remotes_3, ChangeBodyColor, Remotes_4, ChangeBodyColor_2, Remotes_5, ChangeBodyColor_3, Remotes_6, ChangeBodyColor_4, Remotes_7, ChangeBodyColor_5, Remotes_8, ChangeBodyColor_6, Remotes_9, ChangeBodyColor_7, Remotes_10, ChangeBodyColor_8, Remotes_11, ChangeBodyColor_9, Remotes_12, ChangeBodyColor_10, Remotes_13, ChangeBodyColor_11, Remotes_14, ChangeBodyColor_12, Remotes_15, ChangeBodyColor_13, Remotes_16, ChangeBodyColor_14, Remotes_17, ChangeBodyColor_15, Remotes_18, ChangeBodyColor_16, Remotes_19, ChangeBodyColor_17, Remotes_20, ChangeBodyColor_18, Remotes_21, ChangeBodyColor_19, Remotes_22, ChangeBodyColor_20, Remotes_23, ChangeBodyColor_21, Remotes_24, ChangeBodyColor_22, Remotes_25, ChangeBodyColor_23, Remotes_26, ChangeBodyColor_24, Remotes_27, ChangeBodyColor_25, Remotes_28, ChangeBodyColor_26, Remotes_29, ChangeBodyColor_27, Remotes_30, ChangeBodyColor_28, Remotes_31, ChangeBodyColor_29, Remotes_32, ChangeBodyColor_30, Remotes_33, ChangeBodyColor_31, Remotes_34, ChangeBodyColor_32, Remotes_35, ChangeBodyColor_33, Remotes_36, ChangeBodyColor_34, Remotes_37, ChangeBodyColor_35, Remotes_38, ChangeBodyColor_36, Remotes_39, ChangeBodyColor_37, Remotes_40, ChangeBodyColor_38, Remotes_41, ChangeBodyColor_39, Remotes_42, ChangeBodyColor_40, Remotes_43, ChangeBodyColor_41, Remotes_44, ChangeBodyColor_42, Remotes_45, ChangeBodyColor_43, Remotes_46, ChangeBodyColor_44, Remotes_47, ChangeBodyColor_45, Remotes_48, ChangeBodyColor_46, Remotes_49, ChangeBodyColor_47, Remotes_50, ChangeBodyColor_48, Remotes_51, ChangeBodyColor_49, Remotes_52, ChangeBodyColor_50, Remotes_53, ChangeBodyColor_51, Remotes_54, ChangeBodyColor_52, Remotes_55, ChangeBodyColor_53, Remotes_56, ChangeBodyColor_54, Remotes_57, ChangeBodyColor_55, Remotes_58, ChangeBodyColor_56, Remotes_59, ChangeBodyColor_57, Remotes_60, ChangeBodyColor_58, Remotes_61, ChangeBodyColor_59, Remotes_62, ChangeBodyColor_60, Remotes_63, ChangeBodyColor_61, Remotes_64, ChangeBodyColor_62, Remotes_65, ChangeBodyColor_63, Remotes_66, ChangeBodyColor_64, Remotes_67, ChangeBodyColor_65, Remotes_68, ChangeBodyColor_66, Remotes_69, ChangeBodyColor_67, Remotes_70, ChangeBodyColor_68, Remotes_71, ChangeBodyColor_69, Remotes_72, ChangeBodyColor_70, Remotes_73, ChangeBodyColor_71, Remotes_74, ChangeBodyColor_72, Remotes_75, ChangeBodyColor_73, Remotes_76, ChangeBodyColor_74, Remotes_77, ChangeBodyColor_75, Remotes_78, ChangeBodyColor_76, Remotes_79, ChangeBodyColor_77, Remotes_80, ChangeBodyColor_78, Remotes_81, ChangeBodyColor_79, Remotes_82, ChangeBodyColor_80, Remotes_83, ChangeBodyColor_81, Remotes_84, ChangeBodyColor_82, Remotes_85, ChangeBodyColor_83, Remotes_86, ChangeBodyColor_84, Remotes_87, ChangeBodyColor_85, Remotes_88, ChangeBodyColor_86, Remotes_89, ChangeBodyColor_87, Remotes_90, ChangeBodyColor_88, Remotes_91, ChangeBodyColor_89, Remotes_92, ChangeBodyColor_90, Remotes_93, ChangeBodyColor_91, Remotes_94, ChangeBodyColor_92, Remotes_95, ChangeBodyColor_93, Remotes_96, ChangeBodyColor_94, Remotes_97, ChangeBodyColor_95, Remotes_98, ChangeBodyColor_96, Remotes_99, ChangeBodyColor_97, Remotes_100, ChangeBodyColor_98, Remotes_101, ChangeBodyColor_99, Remotes_102, ChangeBodyColor_100, Remotes_103, ChangeBodyColor_101, Remotes_104, ChangeBodyColor_102, Remotes_105, ChangeBodyColor_103, Remotes_106, ChangeBodyColor_104, Remotes_107, ChangeBodyColor_105, Remotes_108, ChangeBodyColor_106, Remotes_109, ChangeBodyColor_107, Remotes_110, ChangeBodyColor_108, Remotes_111, ChangeBodyColor_109, Remotes_112, ChangeBodyColor_110, Remotes_113, ChangeBodyColor_111, Remotes_114, ChangeBodyColor_112, Remotes_115, ChangeBodyColor_113, Remotes_116, ChangeBodyColor_114, Remotes_117, ChangeBodyColor_115, Remotes_118, ChangeBodyColor_116, Remotes_119, ChangeBodyColor_117, Remotes_120, ChangeBodyColor_118, Remotes_121, ChangeBodyColor_119, Remotes_122, ChangeBodyColor_120, Remotes_123, ChangeBodyColor_121, Remotes_124, ChangeBodyColor_122, Remotes_125, ChangeBodyColor_123, Remotes_126, ChangeBodyColor_124, Remotes_127, ChangeBodyColor_125, Remotes_128, ChangeBodyColor_126, _001_Lots_2, R19376_Result_2, R21408_Result, R21411_Result, _001_Lots_3, FindFirstChild_19, R21439_Result, HouseModel, _001_BBQ, CatchFire, HumanoidRootPart_11, _001_Lots_4, R21439_Result_2, HouseModel_2, _001_BBQ_2, CatchFire_2, HumanoidRootPart_12, _001_Lots_5, R21439_Result_3, HouseModel_3, _001_BBQ_3, CatchFire_3, HumanoidRootPart_13, _001_Lots_6, R21439_Result_4, HouseModel_4, _001_BBQ_4, CatchFire_4, HumanoidRootPart_14, _001_Lots_7, R21439_Result_5, HouseModel_5, _001_BBQ_5, CatchFire_5, HumanoidRootPart_15, _001_Lots_8, R21439_Result_6, HouseModel_6, _001_BBQ_6, CatchFire_6, HumanoidRootPart_16, _001_Lots_9, R21439_Result_7, HouseModel_7, _001_BBQ_7, R21439_Result_8, R21439_Result_9, R21439_Result_10, R21439_Result_11, R21439_Result_12, R21439_Result_13, R21439_Result_14, R21439_Result_15, R21439_Result_16, R21439_Result_17, R21439_Result_18, R21439_Result_19, R21439_Result_20, R21439_Result_21, R21439_Result_22, R21439_Result_23, R21439_Result_24, R21439_Result_25, R21439_Result_26, Backpack_2, GetChildren, R21422_IsA, R21439_Result_27, R21439_Result_28, R21439_Result_29, R21439_Result_30, R21439_Result_31, R21439_Result_32, R21439_Result_33, R21439_Result_34, R21439_Result_35, R21439_Result_36, R21439_Result_37, R21439_Result_38, R21439_Result_39, R21439_Result_40, R21439_Result_41, R21439_Result_42, R410_Result, FindFirstChild_20, FindFirstChild_21, RE_23, _1Blo1wBomb1sServe1r, _001_Lots_10, R21422_Name_2_Isnt_For_Sale, Name_2_Isnt_For_Sale_2, R21422_Set, _001_Lots_12, R21422_Name_3_Isnt_For_Sale_3, SetValue, _001_Lots_13, R21422_Name_4_Isnt_For_Sale_4, Workspace_001_Lots, R546_Result_9, R546_Result_10, R546_Result_11, R546_Result_12, R546_Result_13, R546_Result_14, FireServer_3, FireServer_4, Workspace_Vehicles, GetChildren_2, Array_14, Tonumber_Result, R22202_Name, Array_15, Name_3, R22202_Name_2, Vehicles_7, Array_16, AddButton_11, Array_17, RE_25, _1Bab1yFollo1w, FindFirstChild_22, WaitForChild_3, Heartbeat, Name_4, FindFirstChild_23, WaitForChild_4, FindFirstChild_24, WaitForChild_5, FindFirstChild_25, WaitForChild_6, Camera, CFrame_2, Camera_2, Camera_3, R36908_IsA, R37088_Result, R36912_Result, R23285_Result_7, R23291_Result_2, Character_8, Array_18, R37128_Result, R36912_Result_2, Tonumber_Result_2, Tonumber_Result_3, JumpRequest, Stepped;
 local fenv = getfenv();
@@ -124,11 +124,11 @@ fenv.Admins = {
 local MakeTab = LogService.MakeTab;
 LogService.AddButton(
     MakeTab(R90_Result, {
-        ["Title"] = "هالات!(يبين للكل!)",
+        ["Title"] = "ÙØ§ÙØ§Øª!(ÙØ¨ÙÙ ÙÙÙÙ!)",
         ["Icon"] = "rbxassetid://10723415903"
     }),
     {
-        "هاله تخلي الادوات بمدار دائري حوالينك!",
+        "ÙØ§ÙÙ ØªØ®ÙÙ Ø§ÙØ§Ø¯ÙØ§Øª Ø¨ÙØ¯Ø§Ø± Ø¯Ø§Ø¦Ø±Ù Ø­ÙØ§ÙÙÙÙ!",
         function(p1_8, p2_8, p3_8, p4_8, a_8, b_8, c_8)
             game:GetService("ReplicatedStorage");
             ReplicatedStorage:WaitForChild("RE"):WaitForChild("1Too1l");
@@ -145,12 +145,12 @@ LogService.AddButton(
     }
 );
 local R102_Result = MakeTab(R90_Result, {
-    ["Title"] = "الـمـطـوريـن",
+    ["Title"] = "Ø§ÙÙÙÙØ·ÙÙØ±ÙÙÙ",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection = LogService.AddSection;
 AddSection(R102_Result, {
-    "الرتب"
+    "Ø§ÙØ±ØªØ¨"
 });
 fenv.SavedPlayers = {};
 LogService.AddToggle(R102_Result, {
@@ -268,7 +268,7 @@ LogService.AddToggle(R102_Result, {
             end)
         );
     end,
-    ["Name"] = "كشف المستخدمين",
+    ["Name"] = "ÙØ´Ù Ø§ÙÙØ³ØªØ®Ø¯ÙÙÙ",
     ["Default"] = true
 });
 AddSection(R102_Result, {
@@ -291,52 +291,52 @@ AddSection(R102_Result, {
     "- Roblox Account -"
 });
 AddParagraph(R102_Result, {
-    "- M7D Dev || روب : Te998Te  & M7D_Devloper-"
+    "- M7D Dev || Ø±ÙØ¨ : Te998Te  & M7D_Devloper-"
 });
 AddParagraph(R102_Result, {
     "- @DemonHub_Dev -"
 });
 local R102_Result_2 = MakeTab(R90_Result, {
-    ["Title"] = "انفايت",
+    ["Title"] = "Ø§ÙÙØ§ÙØª",
     ["Icon"] = "camera"
 });
 local AddDiscordInvite = LogService.AddDiscordInvite;
 AddDiscordInvite(R102_Result_2, {
-    ["Invite"] = "M7D_Devloper او Te998Te",
+    ["Invite"] = "M7D_Devloper Ø§Ù Te998Te",
     ["Logo"] = "rbxassetid://10747374131",
     ["Title"] = "Roblox",
-    ["Desc"] = "يوزري روب"
+    ["Desc"] = "ÙÙØ²Ø±Ù Ø±ÙØ¨"
 });
 AddDiscordInvite(R102_Result_2, {
-    ["Invite"] = "m7dyura او if.not.true.then.returnn",
+    ["Invite"] = "m7dyura Ø§Ù if.not.true.then.returnn",
     ["Logo"] = "rbxassetid://10747374131",
     ["Title"] = "Tiktok",
-    ["Desc"] = "حسابي تيك"
+    ["Desc"] = "Ø­Ø³Ø§Ø¨Ù ØªÙÙ"
 });
 local R102_Result_3 = MakeTab(R90_Result, {
-    ["Title"] = "اغاني الكل يسمعه",
+    ["Title"] = "Ø§ØºØ§ÙÙ Ø§ÙÙÙ ÙØ³ÙØ¹Ù",
     ["Icon"] = "music"
 });
 local AddSection_2 = LogService.AddSection;
 AddSection_2(R102_Result_3, {
-    "اختر اغنيه"
+    "Ø§Ø®ØªØ± Ø§ØºÙÙÙ"
 });
 LogService.AddTextBox(R102_Result_3, {
     ["Callback"] = function(p1_10, a_10, b_10, c_10)
         tonumber(p1_10);
     end,
-    ["PlaceholderText"] = "ضع الايدي",
-    ["Name"] = "حط كود الاغنيه",
-    ["Description"] = "حط كود اغنيتك "
+    ["PlaceholderText"] = "Ø¶Ø¹ Ø§ÙØ§ÙØ¯Ù",
+    ["Name"] = "Ø­Ø· ÙÙØ¯ Ø§ÙØ§ØºÙÙÙ",
+    ["Description"] = "Ø­Ø· ÙÙØ¯ Ø§ØºÙÙØªÙ "
 });
 LogService.AddDropdown(R102_Result_3, {
-    ["Name"] = "اختر الاغنيه",
+    ["Name"] = "Ø§Ø®ØªØ± Ø§ÙØ§ØºÙÙÙ",
     ["Options"] = {
         "Yamete Kudasai",
         "Gritinho",
         "Jumpscare Horroroso",
-        "Áudio Alto",
-        "Ruído",
+        "Ãudio Alto",
+        "RuÃ­do",
         "Jumpscare 2",
         "Risada Da Bruxa Minecraft",
         "The Boiled One",
@@ -362,7 +362,7 @@ LogService.AddDropdown(R102_Result_3, {
         "Nuclear Siren",
         "Sem ideia de nome KK",
         "Grito 2",
-        "Estora tímpano",
+        "Estora tÃ­mpano",
         "[ Content Deleted ]",
         "Toma Jack",
         "Pede ifood pede",
@@ -374,7 +374,7 @@ LogService.AddDropdown(R102_Result_3, {
         "(NEW) Chimpanzini Bananini Funk",
         "(NEW) Candyland - Tobu",
         "(NEW) Meme do Dom pollo What the hell",
-        "(NEW) não to entendendo nd meme estourado"
+        "(NEW) nÃ£o to entendendo nd meme estourado"
     },
     ["Flag"] = "selected_audio",
     ["Default"] = "Yamete Kudasai",
@@ -383,14 +383,14 @@ LogService.AddDropdown(R102_Result_3, {
 
         end;
     end,
-    ["Description"] = "اغاني جاهزه"
+    ["Description"] = "Ø§ØºØ§ÙÙ Ø¬Ø§ÙØ²Ù"
 });
 AddSection_2(R102_Result_3, {
-    "سبام صوت"
+    "Ø³Ø¨Ø§Ù ØµÙØª"
 });
 local AddToggle = LogService.AddToggle;
 AddToggle(R102_Result_3, {
-    ["Name"] = "سبام للصوت",
+    ["Name"] = "Ø³Ø¨Ø§Ù ÙÙØµÙØª",
     ["Flag"] = "audio_loop",
     ["Default"] = false,
     ["Callback"] = function(p1_12, p2_12, p3_12, p4_12, a_12, b_12, c_12)
@@ -413,18 +413,18 @@ AddToggle(R102_Result_3, {
             end);
         end;
     end,
-    ["Description"] = "يسوي لوب"
+    ["Description"] = "ÙØ³ÙÙ ÙÙØ¨"
 });
 local AddParagraph_2 = LogService.AddParagraph;
 AddParagraph_2(R102_Result_3, {
     "Info",
-    "بيسوي ازعاج"
+    "Ø¨ÙØ³ÙÙ Ø§Ø²Ø¹Ø§Ø¬"
 });
 AddSection_2(R102_Result_3, {
-    "تشغيل الاغنيه"
+    "ØªØ´ØºÙÙ Ø§ÙØ§ØºÙÙÙ"
 });
 LogService.AddButton(R102_Result_3, {
-    "تشغيل الاغنيه",
+    "ØªØ´ØºÙÙ Ø§ÙØ§ØºÙÙÙ",
     function(p1_13, a_13, b_13, c_13)
         game:GetService("Workspace");
         game:GetService("ReplicatedStorage");
@@ -440,7 +440,7 @@ LogService.AddButton(R102_Result_3, {
 });
 game:GetService("ReplicatedStorage");
 AddToggle(R102_Result_3, {
-    ["Name"] = "صوت قويي ازعااج",
+    ["Name"] = "ØµÙØª ÙÙÙÙ Ø§Ø²Ø¹Ø§Ø§Ø¬",
     ["Flag"] = "audio_spam",
     ["Default"] = false,
     ["Callback"] = function(p1_14, a_14, b_14, c_14)
@@ -25971,21 +25971,21 @@ AddToggle(R102_Result_3, {
             end;
         end);
     end,
-    ["Description"] = "صوت يشك الاذان "
+    ["Description"] = "ØµÙØª ÙØ´Ù Ø§ÙØ§Ø°Ø§Ù "
 });
 AddParagraph_2(R102_Result_3, {
     "Info",
-    "- الاغنيه كلهم يسمعونهن  -"
+    "- Ø§ÙØ§ØºÙÙÙ ÙÙÙÙ ÙØ³ÙØ¹ÙÙÙÙ  -"
 });
 local R102_Result_4 = MakeTab(R90_Result, {
-    ["Title"] = "FE متعه",
+    ["Title"] = "FE ÙØªØ¹Ù",
     ["Icon"] = "rbxassetid://10723426595"
 });
 game:GetService("Workspace");
 game:GetService("ReplicatedStorage");
 local AddSection_3 = LogService.AddSection;
 AddSection_3(R102_Result_4, {
-    " تجميع القنابل"
+    " ØªØ¬ÙÙØ¹ Ø§ÙÙÙØ§Ø¨Ù"
 });
 local AddToggle_2 = LogService.AddToggle;
 AddToggle_2(R102_Result_4, {
@@ -26035,11 +26035,11 @@ AddToggle_2(R102_Result_4, {
         end);
     end,
     ["Default"] = false,
-    ["Name"] = "تجميع القنابل",
-    ["Desc"] = "لما تبي توقف تجميع طفيه"
+    ["Name"] = "ØªØ¬ÙÙØ¹ Ø§ÙÙÙØ§Ø¨Ù",
+    ["Desc"] = "ÙÙØ§ ØªØ¨Ù ØªÙÙÙ ØªØ¬ÙÙØ¹ Ø·ÙÙÙ"
 });
 AddSection_3(R102_Result_4, {
-    " تفجير القنابل"
+    " ØªÙØ¬ÙØ± Ø§ÙÙÙØ§Ø¨Ù"
 });
 AddToggle_2(R102_Result_4, {
     ["Callback"] = function(p1_16, p2_16, p3_16, p4_16, p5_16, p6_16, a_16, b_16, c_16)
@@ -26058,19 +26058,19 @@ AddToggle_2(R102_Result_4, {
         end;
     end,
     ["Default"] = false,
-    ["Name"] = "تفجير القنابل",
-    ["Desc"] = "يفجر القنابل كلها(يبين)"
+    ["Name"] = "ØªÙØ¬ÙØ± Ø§ÙÙÙØ§Ø¨Ù",
+    ["Desc"] = "ÙÙØ¬Ø± Ø§ÙÙÙØ§Ø¨Ù ÙÙÙØ§(ÙØ¨ÙÙ)"
 });
 AddSection_3(R102_Result_4, {
-    "لما تجي تفعل تفجير قنابل بعدها لازم تدوس على الارض عشان يفجر واذا فجر و بعدها وقف تفجير الغي القنبله(لاتشيلها من ال حقيبه) وارجع امسكها ودوس على الارض"
+    "ÙÙØ§ ØªØ¬Ù ØªÙØ¹Ù ØªÙØ¬ÙØ± ÙÙØ§Ø¨Ù Ø¨Ø¹Ø¯ÙØ§ ÙØ§Ø²Ù ØªØ¯ÙØ³ Ø¹ÙÙ Ø§ÙØ§Ø±Ø¶ Ø¹Ø´Ø§Ù ÙÙØ¬Ø± ÙØ§Ø°Ø§ ÙØ¬Ø± Ù Ø¨Ø¹Ø¯ÙØ§ ÙÙÙ ØªÙØ¬ÙØ± Ø§ÙØºÙ Ø§ÙÙÙØ¨ÙÙ(ÙØ§ØªØ´ÙÙÙØ§ ÙÙ Ø§Ù Ø­ÙÙØ¨Ù) ÙØ§Ø±Ø¬Ø¹ Ø§ÙØ³ÙÙØ§ ÙØ¯ÙØ³ Ø¹ÙÙ Ø§ÙØ§Ø±Ø¶"
 });
 local R102_Result_5 = MakeTab(R90_Result, {
-    ["Title"] = "سكاي بوكس",
+    ["Title"] = "Ø³ÙØ§Ù Ø¨ÙÙØ³",
     ["Icon"] = "rbxassetid://10709782845"
 });
 local AddSection_4 = LogService.AddSection;
 AddSection_4(R102_Result_5, {
-    "سكاي بوكس V1"
+    "Ø³ÙØ§Ù Ø¨ÙÙØ³ V1"
 });
 local AddToggle_3 = LogService.AddToggle;
 AddToggle_3(R102_Result_5, {
@@ -26104,13 +26104,13 @@ AddToggle_3(R102_Result_5, {
         Humanoid:LoadAnimation(Animation);
         r974.Priority = r974.Action4;
     end,
-    ["Name"] = "سكاي بوكس V1",
+    ["Name"] = "Ø³ÙØ§Ù Ø¨ÙÙØ³ V1",
     ["Default"] = false
 });
 LogService.AddDropdown(R102_Result_5, {
-    ["Name"] = "اختر التيشرت",
+    ["Name"] = "Ø§Ø®ØªØ± Ø§ÙØªÙØ´Ø±Øª",
     ["Options"] = {
-        "الافتراضي",
+        "Ø§ÙØ§ÙØªØ±Ø§Ø¶Ù",
         "colkid",
         "T-Shirt 3",
         "T-Shirt 4",
@@ -26121,7 +26121,7 @@ LogService.AddDropdown(R102_Result_5, {
         "T-Shirt 9",
         "T-Shirt 10"
     },
-    ["Default"] = "الافتراضي",
+    ["Default"] = "Ø§ÙØ§ÙØªØ±Ø§Ø¶Ù",
     ["Callback"] = function(p1_19, p2_19, p3_19, p4_19, p5_19, a_19, b_19, c_19)
         r10584 = ({
             ["T-Shirt 10"] = 100000000000010,
@@ -26134,7 +26134,7 @@ LogService.AddDropdown(R102_Result_5, {
             ["T-Shirt 6"] = 100000000000006,
             ["T-Shirt 5"] = 100000000000005
         })[p1_19];
-        local _ = "تم اختيار: " .. p1_19;
+        local _ = "ØªÙ Ø§Ø®ØªÙØ§Ø±: " .. p1_19;
     end,
     ["Description"] = "Skybox FE"
 });
@@ -26143,7 +26143,7 @@ fenv.CurrentTrack = nil;
 fenv.RigidTrack = nil;
 local AddButton = LogService.AddButton;
 AddButton(R102_Result_5, {
-    ["Name"] = "سكاي بوكس V2",
+    ["Name"] = "Ø³ÙØ§Ù Ø¨ÙÙØ³ V2",
     ["Callback"] = function(p1_20, p2_20, p3_20, a_20, b_20, c_20)
         R1327_Result_2 = FindFirstChild_2(ReplicatedStorage.Remotes, "WearShirt");
         fenv.WearShirt = R1327_Result_2;
@@ -26176,7 +26176,7 @@ AddButton(R102_Result_5, {
     end
 });
 AddButton(R102_Result_5, {
-    ["Name"] = "اطفاء السكاي بوكس",
+    ["Name"] = "Ø§Ø·ÙØ§Ø¡ Ø§ÙØ³ÙØ§Ù Ø¨ÙÙØ³",
     ["Callback"] = function(p1_23, p2_23, a_23, b_23, c_23)
         if not fenv.CurrentTrack then 
             if fenv.RigidTrack then 
@@ -26201,7 +26201,7 @@ AddButton(R102_Result_5, {
 local AddSlider = LogService.AddSlider;
 AddSlider(R102_Result_5, {
     ["Min"] = 1,
-    ["Name"] = "اختار سرعة دوران",
+    ["Name"] = "Ø§Ø®ØªØ§Ø± Ø³Ø±Ø¹Ø© Ø¯ÙØ±Ø§Ù",
     ["ValueName"] = "Speed",
     ["Max"] = 100,
     ["Increment"] = 1,
@@ -26226,11 +26226,11 @@ AddToggle_3(R102_Result_5, {
             end);
         end;
     end,
-    ["Name"] = "تشغيل الدوران",
+    ["Name"] = "ØªØ´ØºÙÙ Ø§ÙØ¯ÙØ±Ø§Ù",
     ["Default"] = false
 });
 AddSection_4(R102_Result_5, {
-    "سكاي بوكس فلاش"
+    "Ø³ÙØ§Ù Ø¨ÙÙØ³ ÙÙØ§Ø´"
 });
 AddToggle_3(R102_Result_5, {
     ["Callback"] = function(p1_26, a_26, b_26, c_26)
@@ -26283,13 +26283,13 @@ AddToggle_3(R102_Result_5, {
         ChangeCharacterBody_2.LoadAnimation(Humanoid_Result, Animation_3);
         ChangeCharacterBody_2.Priority = ChangeCharacterBody_2.Action4;
     end,
-    ["Name"] = "سكاي بوكس فلاش[V3]",
+    ["Name"] = "Ø³ÙØ§Ù Ø¨ÙÙØ³ ÙÙØ§Ø´[V3]",
     ["Default"] = false
 });
 _G.NukeAnimSpeed = 0.01;
 AddSlider(R102_Result_5, {
     ["Min"] = 1,
-    ["Name"] = "سرعة الفلاش",
+    ["Name"] = "Ø³Ø±Ø¹Ø© Ø§ÙÙÙØ§Ø´",
     ["ValueName"] = "Speed",
     ["Max"] = 2000,
     ["Increment"] = 1,
@@ -26302,122 +26302,122 @@ AddSection_4(R102_Result_5, {
     " "
 });
 local R102_Result_6 = MakeTab(R90_Result, {
-    "التحولات",
+    "Ø§ÙØªØ­ÙÙØ§Øª",
     "rbxassetid://121106070017957"
 });
 fenv.Buttons = {
     {
-        "ناروتو",
+        "ÙØ§Ø±ÙØªÙ",
         "",
         "https://raw.githubusercontent.com/mxskf/Legal/refs/heads/main/Dboas"
     },
     {
-        "باتمان",
+        "Ø¨Ø§ØªÙØ§Ù",
         "",
         "https://raw.githubusercontent.com/mxskf/Legal/refs/heads/main/Dboas89"
     },
     {
-        "سونيك",
+        "Ø³ÙÙÙÙ",
         "",
         "https://raw.githubusercontent.com/mxskf/Legal/refs/heads/main/Dboas86"
     },
     {
-        "بانيسو",
+        "Ø¨Ø§ÙÙØ³Ù",
         "",
         "https://raw.githubusercontent.com/BRENOPOOF/yyyyyyyface/refs/heads/main/Main.txt"
     },
     {
-        "مورتي",
+        "ÙÙØ±ØªÙ",
         "",
         "https://raw.githubusercontent.com/repositoryredzlib/Mortyyyyyy/refs/heads/main/Main.txt"
     },
     {
-        "ريك سانشيز",
+        "Ø±ÙÙ Ø³Ø§ÙØ´ÙØ²",
         "",
         "https://raw.githubusercontent.com/BRENOPOOF/rick-Sanchez-/refs/heads/main/Main.txt"
     },
     {
-        "راعي البقر",
+        "Ø±Ø§Ø¹Ù Ø§ÙØ¨ÙØ±",
         "",
         "https://raw.githubusercontent.com/BRENOPOOF/wjsj/refs/heads/main/Main.txt"
     },
     {
-        "قيست 666",
+        "ÙÙØ³Øª 666",
         "",
         "https://raw.githubusercontent.com/lyrarepositorio-afk/swsw/refs/heads/main/Main.txt"
     },
     {
-        "اوبيتو",
+        "Ø§ÙØ¨ÙØªÙ",
         "",
         "https://cdn.authguard.org/virtual-file/c47b8a12ca6c4cef840280dafd893e7d"
     },
     {
-        "شادو",
+        "Ø´Ø§Ø¯Ù",
         "",
         "https://raw.githubusercontent.com/267266273ffsfs/Shadow/refs/heads/main/Main.txt"
     },
     {
-        "قونر",
-        "يظهر للناس",
+        "ÙÙÙØ±",
+        "ÙØ¸ÙØ± ÙÙÙØ§Ø³",
         "https://raw.githubusercontent.com/lyrarepositorio-afk/GONER/refs/heads/main/Main.txt"
     },
     {
-        "نولي",
-        "يظهر للناس",
+        "ÙÙÙÙ",
+        "ÙØ¸ÙØ± ÙÙÙØ§Ø³",
         "https://raw.githubusercontent.com/lyrarepositorio-afk/gubby/refs/heads/main/Main.txt"
     },
     {
-        "تيوبرس",
-        "يظهر للناس",
+        "ØªÙÙØ¨Ø±Ø³",
+        "ÙØ¸ÙØ± ÙÙÙØ§Ø³",
         "https://raw.githubusercontent.com/BRENOPOOF/1222/refs/heads/main/Main.txt"
     },
     {
-        "يد مقطوعة",
-        "في مسلسل وينزداي",
+        "ÙØ¯ ÙÙØ·ÙØ¹Ø©",
+        "ÙÙ ÙØ³ÙØ³Ù ÙÙÙØ²Ø¯Ø§Ù",
         "https://raw.githubusercontent.com/BRENOPOOF/slafiznotedio/refs/heads/main/Main.txt"
     },
     {
         "C00LKIDD",
-        "كولكيد",
+        "ÙÙÙÙÙØ¯",
         "https://raw.githubusercontent.com/repositoryredzlib/xzzxsx/refs/heads/main/Main.txt"
     },
     {
-        "سكربت الرقصات المشهور",
+        "Ø³ÙØ±Ø¨Øª Ø§ÙØ±ÙØµØ§Øª Ø§ÙÙØ´ÙÙØ±",
         "",
         "https://raw.githubusercontent.com/Gazer-Ha/Free-emote/refs/heads/main/Delta%20mad%20stuffs"
     },
     {
-        "هيروبراين",
-        "يظهر للناس",
+        "ÙÙØ±ÙØ¨Ø±Ø§ÙÙ",
+        "ÙØ¸ÙØ± ÙÙÙØ§Ø³",
         "https://raw.githubusercontent.com/lyrarepositorio-afk/hEROBRINE/refs/heads/main/Main.txt"
     },
     {
-        "قطة الكرتون",
+        "ÙØ·Ø© Ø§ÙÙØ±ØªÙÙ",
         "",
         "https://raw.githubusercontent.com/lyrarepositorio-afk/cartoon-cat/refs/heads/main/Main.txt"
     },
     {
-        "الاومنيتريكس",
+        "Ø§ÙØ§ÙÙÙÙØªØ±ÙÙØ³",
         "",
         "https://raw.githubusercontent.com/267266273ffsfs/Ominitrix/refs/heads/main/Main.txt"
     },
     {
-        "كاموي * ترونو",
+        "ÙØ§ÙÙÙ * ØªØ±ÙÙÙ",
         "",
         "https://raw.githubusercontent.com/267266273ffsfs/kamui/refs/heads/main/Main.txt"
     },
     {
-        "ضرب*18",
+        "Ø¶Ø±Ø¨*18",
         "",
         "https://raw.githubusercontent.com/yeahblxr/Scripts/refs/heads/main/Edge.lua"
     },
     {
-        "سكربت مشيات ورقصات",
+        "Ø³ÙØ±Ø¨Øª ÙØ´ÙØ§Øª ÙØ±ÙØµØ§Øª",
         "",
         "https://rawscripts.net/raw/Universal-Script-AFEM-Max-Open-Alpha-50210"
     },
     {
-        "القاتل",
+        "Ø§ÙÙØ§ØªÙ",
         "",
         "https://raw.githubusercontent.com/267266273ffsfs/Jeff/refs/heads/main/Main.txt"
     }
@@ -26431,7 +26431,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "ناروتو",
+    ["Name"] = "ÙØ§Ø±ÙØªÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26442,7 +26442,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "باتمان",
+    ["Name"] = "Ø¨Ø§ØªÙØ§Ù",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26453,7 +26453,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "سونيك",
+    ["Name"] = "Ø³ÙÙÙÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26464,7 +26464,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "بانيسو",
+    ["Name"] = "Ø¨Ø§ÙÙØ³Ù",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26475,7 +26475,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "مورتي",
+    ["Name"] = "ÙÙØ±ØªÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26486,7 +26486,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "ريك سانشيز",
+    ["Name"] = "Ø±ÙÙ Ø³Ø§ÙØ´ÙØ²",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26497,7 +26497,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "راعي البقر",
+    ["Name"] = "Ø±Ø§Ø¹Ù Ø§ÙØ¨ÙØ±",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26508,7 +26508,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "قيست 666",
+    ["Name"] = "ÙÙØ³Øª 666",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26519,7 +26519,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "اوبيتو",
+    ["Name"] = "Ø§ÙØ¨ÙØªÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26530,7 +26530,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "شادو",
+    ["Name"] = "Ø´Ø§Ø¯Ù",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26541,8 +26541,8 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "قونر",
-    ["Desc"] = "يظهر للناس"
+    ["Name"] = "ÙÙÙØ±",
+    ["Desc"] = "ÙØ¸ÙØ± ÙÙÙØ§Ø³"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_52, p2_52, p3_52, a_52, b_52, c_52)
@@ -26552,8 +26552,8 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "نولي",
-    ["Desc"] = "يظهر للناس"
+    ["Name"] = "ÙÙÙÙ",
+    ["Desc"] = "ÙØ¸ÙØ± ÙÙÙØ§Ø³"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_54, p2_54, p3_54, a_54, b_54, c_54)
@@ -26563,8 +26563,8 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "تيوبرس",
-    ["Desc"] = "يظهر للناس"
+    ["Name"] = "ØªÙÙØ¨Ø±Ø³",
+    ["Desc"] = "ÙØ¸ÙØ± ÙÙÙØ§Ø³"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_56, p2_56, p3_56, a_56, b_56, c_56)
@@ -26574,8 +26574,8 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "يد مقطوعة",
-    ["Desc"] = "في مسلسل وينزداي"
+    ["Name"] = "ÙØ¯ ÙÙØ·ÙØ¹Ø©",
+    ["Desc"] = "ÙÙ ÙØ³ÙØ³Ù ÙÙÙØ²Ø¯Ø§Ù"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_58, p2_58, p3_58, a_58, b_58, c_58)
@@ -26586,7 +26586,7 @@ AddButton_2(R102_Result_6, {
         end);
     end,
     ["Name"] = "C00LKIDD",
-    ["Desc"] = "كولكيد"
+    ["Desc"] = "ÙÙÙÙÙØ¯"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_60, p2_60, p3_60, a_60, b_60, c_60)
@@ -26596,7 +26596,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "سكربت الرقصات المشهور",
+    ["Name"] = "Ø³ÙØ±Ø¨Øª Ø§ÙØ±ÙØµØ§Øª Ø§ÙÙØ´ÙÙØ±",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26607,8 +26607,8 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "هيروبراين",
-    ["Desc"] = "يظهر للناس"
+    ["Name"] = "ÙÙØ±ÙØ¨Ø±Ø§ÙÙ",
+    ["Desc"] = "ÙØ¸ÙØ± ÙÙÙØ§Ø³"
 });
 AddButton_2(R102_Result_6, {
     ["Callback"] = function(p1_64, p2_64, p3_64, a_64, b_64, c_64)
@@ -26618,7 +26618,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "قطة الكرتون",
+    ["Name"] = "ÙØ·Ø© Ø§ÙÙØ±ØªÙÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26629,7 +26629,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "الاومنيتريكس",
+    ["Name"] = "Ø§ÙØ§ÙÙÙÙØªØ±ÙÙØ³",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26640,7 +26640,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "كاموي * ترونو",
+    ["Name"] = "ÙØ§ÙÙÙ * ØªØ±ÙÙÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26651,7 +26651,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "ضرب*18",
+    ["Name"] = "Ø¶Ø±Ø¨*18",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26662,7 +26662,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "سكربت مشيات ورقصات",
+    ["Name"] = "Ø³ÙØ±Ø¨Øª ÙØ´ÙØ§Øª ÙØ±ÙØµØ§Øª",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26673,7 +26673,7 @@ AddButton_2(R102_Result_6, {
             )();
         end);
     end,
-    ["Name"] = "القاتل",
+    ["Name"] = "Ø§ÙÙØ§ØªÙ",
     ["Desc"] = ""
 });
 AddButton_2(R102_Result_6, {
@@ -26701,22 +26701,22 @@ AddButton_2(R102_Result_6, {
             InvokeServer_2(fenv.Wear, 5319922112);
         end);
     end,
-    ["Name"] = "جون دي",
+    ["Name"] = "Ø¬ÙÙ Ø¯Ù",
     ["Description"] = ""
 });
 local R102_Result_7 = MakeTab(R90_Result, {
-    ["Title"] = " تخريب",
+    ["Title"] = " ØªØ®Ø±ÙØ¨",
     ["Icon"] = "rbxassetid://13364900349"
 });
 local AddSection_5 = LogService.AddSection;
 AddSection_5(R102_Result_7, {
-    "تخريب بالسفينه"
+    "ØªØ®Ø±ÙØ¨ Ø¨Ø§ÙØ³ÙÙÙÙ"
 });
 game:GetService("ReplicatedStorage");
 game:GetService("Players");
 game:GetService("StarterGui");
 AddSection_5(R102_Result_7, {
-    "اعصار سفينه"
+    "Ø§Ø¹ØµØ§Ø± Ø³ÙÙÙÙ"
 });
 LogService.AddToggle(R102_Result_7, {
     ["Callback"] = function(p1_78, a_78, b_78, c_78)
@@ -26726,7 +26726,7 @@ LogService.AddToggle(R102_Result_7, {
             )();
         end;
     end,
-    ["Name"] = "تخريب بالسفينه",
+    ["Name"] = "ØªØ®Ø±ÙØ¨ Ø¨Ø§ÙØ³ÙÙÙÙ",
     ["Default"] = false
 });
 game:GetService("Players");
@@ -26743,12 +26743,12 @@ game:GetService("Lighting");
 game:GetService("HttpService");
 game:GetService("TeleportService");
 local R102_Result_8 = MakeTab(R90_Result, {
-    "التخريب على اللاعبين ",
+    "Ø§ÙØªØ®Ø±ÙØ¨ Ø¹ÙÙ Ø§ÙÙØ§Ø¹Ø¨ÙÙ ",
     "rbxassetid://10734985040"
 });
 local AddSection_6 = LogService.AddSection;
 AddSection_6(R102_Result_8, {
-    "تخريب قوي "
+    "ØªØ®Ø±ÙØ¨ ÙÙÙ "
 });
 tick();
 local AddDropdown = LogService.AddDropdown;
@@ -26761,15 +26761,15 @@ local R348_Result = AddDropdown(R102_Result_8, {
             fenv.selectedPlayerName = p1_79;
         end;
         getgenv().Target = p1_79;
-        local _ = p1_79 .. " está selecionado!";
+        local _ = p1_79 .. " estÃ¡ selecionado!";
     end,
     ["Default"] = "",
-    ["Name"] = "اختر لاعب لاستهدافه",
+    ["Name"] = "Ø§Ø®ØªØ± ÙØ§Ø¹Ø¨ ÙØ§Ø³ØªÙØ¯Ø§ÙÙ",
     ["Options"] = {}
 });
 local AddButton_3 = LogService.AddButton;
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تحديث قائمة اللاعبين",
+    ["Name"] = "ØªØ­Ø¯ÙØ« ÙØ§Ø¦ÙØ© Ø§ÙÙØ§Ø¹Ø¨ÙÙ",
     ["Callback"] = function(p1_80, a_80, b_80, c_80)
         if not R348_Result then
         else 
@@ -26889,19 +26889,19 @@ AddDropdown(R102_Result_8, {
     ["Callback"] = function(p1_83, p2_83, p3_83, a_83, b_83, c_83)
 
     end,
-    ["Default"] = "كرة قدم",
-    ["Name"] = "طريقة القتل",
+    ["Default"] = "ÙØ±Ø© ÙØ¯Ù",
+    ["Name"] = "Ø·Ø±ÙÙØ© Ø§ÙÙØªÙ",
     ["Options"] = {
-        "كرة قدم",
-        "كنبة",
-        "قارب",
-        "قارب شرطة",
-        "باص",
-        "جرارة"
+        "ÙØ±Ø© ÙØ¯Ù",
+        "ÙÙØ¨Ø©",
+        "ÙØ§Ø±Ø¨",
+        "ÙØ§Ø±Ø¨ Ø´Ø±Ø·Ø©",
+        "Ø¨Ø§Øµ",
+        "Ø¬Ø±Ø§Ø±Ø©"
     }
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "قتل باند بيت",
+    ["Name"] = "ÙØªÙ Ø¨Ø§ÙØ¯ Ø¨ÙØª",
     ["Callback"] = function(a_84, b_84, c_84)
         if p1_79 then 
 
@@ -26965,7 +26965,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "قتل",
+    ["Name"] = "ÙØªÙ",
     ["Callback"] = function(p1_87, a_87, b_87, c_87)
         if p1_79 then 
 
@@ -26978,7 +26978,7 @@ AddButton_3(R102_Result_8, {
         else 
 
         end;
-        if (p1_83 == "كرة قدم") then 
+        if (p1_83 == "ÙØ±Ø© ÙØ¯Ù") then 
             if r408 then 
                 r408:WaitForChild("Humanoid");
             end;
@@ -27010,7 +27010,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "سحب",
+    ["Name"] = "Ø³Ø­Ø¨",
     ["Callback"] = function(p1_88, a_88, b_88, c_88)
         if not p1_79 then
         else 
@@ -27026,7 +27026,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "انتقال",
+    ["Name"] = "Ø§ÙØªÙØ§Ù",
     ["Callback"] = function(p1_89, p2_89, a_89, b_89, c_89)
         if not p1_79 then
         else 
@@ -27066,7 +27066,7 @@ AddToggle_4(R102_Result_8, {
             local _ = "Ativado em " .. p1_79;
         end;
     end,
-    ["Name"] = "مشاهدة",
+    ["Name"] = "ÙØ´Ø§ÙØ¯Ø©",
     ["Default"] = false
 });
 AddToggle_4(R102_Result_8, {
@@ -27085,11 +27085,11 @@ AddToggle_4(R102_Result_8, {
             local _ = "ATIVADO - Alvo: " .. p1_79;
         end;
     end,
-    ["Name"] = "تطيير تلقائي ",
+    ["Name"] = "ØªØ·ÙÙØ± ØªÙÙØ§Ø¦Ù ",
     ["Default"] = false
 });
 AddSection_6(R102_Result_8, {
-    "الفلنق ب نقرة"
+    "Ø§ÙÙÙÙÙ Ø¨ ÙÙØ±Ø©"
 });
 AddToggle_4(R102_Result_8, {
     ["Callback"] = function(p1_92, p2_92, p3_92, a_92, b_92, c_92)
@@ -27101,11 +27101,11 @@ AddToggle_4(R102_Result_8, {
         end;
     end,
     ["Default"] = false,
-    ["Name"] = "تطيير ابواب ب ضغطة",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§Ø¨ÙØ§Ø¨ Ø¨ Ø¶ØºØ·Ø©",
     ["Description"] = ""
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير كرة ب ضغطة",
+    ["Name"] = "ØªØ·ÙÙØ± ÙØ±Ø© Ø¨ Ø¶ØºØ·Ø©",
     ["Callback"] = function(p1_93, p2_93, p3_93, a_93, b_93, c_93)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom78")
@@ -27113,7 +27113,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير كنبة ب ضغطة",
+    ["Name"] = "ØªØ·ÙÙØ± ÙÙØ¨Ø© Ø¨ Ø¶ØºØ·Ø©",
     ["Callback"] = function(p1_94, p2_94, p3_94, p4_94, p5_94, a_94, b_94, c_94)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom79")
@@ -27121,7 +27121,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "قتل ب ضغطة باص",
+    ["Name"] = "ÙØªÙ Ø¨ Ø¶ØºØ·Ø© Ø¨Ø§Øµ",
     ["Callback"] = function(p1_95, a_95, b_95, c_95)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom80")
@@ -27129,7 +27129,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "قتل ب ضغطة قارب شرطة",
+    ["Name"] = "ÙØªÙ Ø¨ Ø¶ØºØ·Ø© ÙØ§Ø±Ø¨ Ø´Ø±Ø·Ø©",
     ["Callback"] = function(p1_96, p2_96, a_96, b_96, c_96)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom81")
@@ -27137,10 +27137,10 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddSection_6(R102_Result_8, {
-    "تطيير بالقارب"
+    "ØªØ·ÙÙØ± Ø¨Ø§ÙÙØ§Ø±Ø¨"
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "طيره بقارب",
+    ["Name"] = "Ø·ÙØ±Ù Ø¨ÙØ§Ø±Ø¨",
     ["Callback"] = function(p1_97, p2_97, a_97, b_97, c_97)
         if p1_79 then 
 
@@ -27218,7 +27218,7 @@ AddSection_6(R102_Result_8, {
     "Flings All"
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - كرة",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - ÙØ±Ø©",
     ["Callback"] = function(p1_100, p2_100, p3_100, a_100, b_100, c_100)
         pcall(function(p1_101, p2_101, p3_101, p4_101, a_101, b_101, c_101)
             game:GetService("StarterGui");
@@ -27261,7 +27261,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - كنبة",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - ÙÙØ¨Ø©",
     ["Callback"] = function(p1_103, p2_103, a_103, b_103, c_103)
         pcall(function(p1_104, p2_104, p3_104, p4_104, a_104, b_104, c_104)
             game:GetService("StarterGui");
@@ -27304,7 +27304,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - قارب",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - ÙØ§Ø±Ø¨",
     ["Callback"] = function(p1_106, p2_106, p3_106, p4_106, p5_106, a_106, b_106, c_106)
         pcall(function(p1_107, p2_107, p3_107, p4_107, a_107, b_107, c_107)
             game:GetService("StarterGui");
@@ -27364,7 +27364,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - قارب شرطة",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - ÙØ§Ø±Ø¨ Ø´Ø±Ø·Ø©",
     ["Callback"] = function(p1_110, p2_110, p3_110, a_110, b_110, c_110)
         pcall(function(p1_111, p2_111, p3_111, p4_111, a_111, b_111, c_111)
             game:GetService("StarterGui");
@@ -27424,7 +27424,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - باص",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - Ø¨Ø§Øµ",
     ["Callback"] = function(p1_114, p2_114, a_114, b_114, c_114)
         pcall(function(p1_115, p2_115, p3_115, p4_115, a_115, b_115, c_115)
             game:GetService("StarterGui");
@@ -27486,7 +27486,7 @@ AddButton_3(R102_Result_8, {
     end
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تطيير الكل - جرارة",
+    ["Name"] = "ØªØ·ÙÙØ± Ø§ÙÙÙ - Ø¬Ø±Ø§Ø±Ø©",
     ["Callback"] = function(p1_118, p2_118, a_118, b_118, c_118)
         pcall(function(p1_119, p2_119, p3_119, p4_119, a_119, b_119, c_119)
             game:GetService("StarterGui");
@@ -27599,11 +27599,11 @@ local R348_Result_2 = AddDropdown(R102_Result_8, {
         getgenv().Target = p1_122;
     end,
     ["Default"] = "",
-    ["Name"] = "اختيار لاعب",
+    ["Name"] = "Ø§Ø®ØªÙØ§Ø± ÙØ§Ø¹Ø¨",
     ["Options"] = {}
 });
 AddButton_3(R102_Result_8, {
-    ["Name"] = "تحديث قائمة اللاعبين",
+    ["Name"] = "ØªØ­Ø¯ÙØ« ÙØ§Ø¦ÙØ© Ø§ÙÙØ§Ø¹Ø¨ÙÙ",
     ["Callback"] = function(p1_124, p2_124, p3_124, a_124, b_124, c_124)
         for for_key_16, for_val_16 in ipairs(Players:GetPlayers()) do
             if not for_key_16 then
@@ -27627,7 +27627,7 @@ AddToggle_4(R102_Result_8, {
     ["Callback"] = function(p1_125, a_125, b_125, c_125)
 
     end,
-    ["Name"] = "تخريب بالسيارة او القارب",
+    ["Name"] = "ØªØ®Ø±ÙØ¨ Ø¨Ø§ÙØ³ÙØ§Ø±Ø© Ø§Ù Ø§ÙÙØ§Ø±Ø¨",
     ["Default"] = false
 });
 AddDropdown(R102_Result_8, {
@@ -27635,13 +27635,13 @@ AddDropdown(R102_Result_8, {
 
     end,
     ["Default"] = "",
-    ["Name"] = "اختيار سيارة",
+    ["Name"] = "Ø§Ø®ØªÙØ§Ø± Ø³ÙØ§Ø±Ø©",
     ["Options"] = {
-        "باص",
+        "Ø¨Ø§Øµ",
         "Snowplow",
         "RV",
         "Semi",
-        "شاحنة"
+        "Ø´Ø§Ø­ÙØ©"
     }
 });
 AddToggle_4(R102_Result_8, {
@@ -27650,7 +27650,7 @@ AddToggle_4(R102_Result_8, {
             local _ = p1_127;
             local _ = p1_126;
             if ({
-                ["باص"] = {
+                ["Ø¨Ø§Øµ"] = {
                     "1Ca1r",
                     {
                         "PickingCar",
@@ -27678,7 +27678,7 @@ AddToggle_4(R102_Result_8, {
                         "Semi"
                     }
                 },
-                ["شاحنة"] = {
+                ["Ø´Ø§Ø­ÙØ©"] = {
                     "1Ca1r",
                     {
                         "PickingCar",
@@ -27689,7 +27689,7 @@ AddToggle_4(R102_Result_8, {
             end;
         end);
     end,
-    ["Name"] = "رسبون السيارة",
+    ["Name"] = "Ø±Ø³Ø¨ÙÙ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Default"] = false
 });
 r440 = Vector3.new;
@@ -27698,10 +27698,10 @@ AddDropdown(R102_Result_8, {
 
     end,
     ["Default"] = "",
-    ["Name"] = "اختيار قارب",
+    ["Name"] = "Ø§Ø®ØªÙØ§Ø± ÙØ§Ø±Ø¨",
     ["Options"] = {
-        "سفينة قراصنة",
-        "قارب عسكري"
+        "Ø³ÙÙÙØ© ÙØ±Ø§ØµÙØ©",
+        "ÙØ§Ø±Ø¨ Ø¹Ø³ÙØ±Ù"
     }
 });
 AddToggle_4(R102_Result_8, {
@@ -27722,14 +27722,14 @@ AddToggle_4(R102_Result_8, {
                 );
             end;
             if not ({
-                ["سفينة قراصنة"] = {
+                ["Ø³ÙÙÙØ© ÙØ±Ø§ØµÙØ©"] = {
                     "1Ca1r",
                     {
                         "PickingBoat",
                         "PirateFree"
                     }
                 },
-                ["قارب عسكري"] = {
+                ["ÙØ§Ø±Ø¨ Ø¹Ø³ÙØ±Ù"] = {
                     "1Ca1r",
                     {
                         "PickingBoat",
@@ -27741,7 +27741,7 @@ AddToggle_4(R102_Result_8, {
             end;
         end);
     end,
-    ["Name"] = "رسبون القارب",
+    ["Name"] = "Ø±Ø³Ø¨ÙÙ Ø§ÙÙØ§Ø±Ø¨",
     ["Default"] = false
 });
 local _ = workspace.CurrentCamera.CameraSubject;
@@ -27766,11 +27766,11 @@ AddToggle_4(R102_Result_8, {
             CurrentCamera.CameraSubject = R19060_Result;
         end;
     end,
-    ["Name"] = "مراقبة اللاعب",
+    ["Name"] = "ÙØ±Ø§ÙØ¨Ø© Ø§ÙÙØ§Ø¹Ø¨",
     ["Default"] = false
 });
 local R102_Result_9 = MakeTab(R90_Result, {
-    ["Title"] = "الرحمة & صملة",
+    ["Title"] = "Ø§ÙØ±Ø­ÙØ© & ØµÙÙØ©",
     ["Icon"] = "rbxassetid://10723415903"
 });
 game:GetService("Players");
@@ -27808,16 +27808,16 @@ if #Array_3 ~= 0 then
 end;
 fenv.PlayerDropdown = LogService.AddDropdown(R102_Result_9, {
     ["Callback"] = function(p1_132, p2_132, p3_132, p4_132, p5_132, a_132, b_132, c_132)
-        if (p1_132 == "لا يوجد لاعبين") then 
+        if (p1_132 == "ÙØ§ ÙÙØ¬Ø¯ ÙØ§Ø¹Ø¨ÙÙ") then 
             getgenv().Selec9tedPlayerNOme = nil;
         end;
     end,
-    ["Default"] = "لا يوجد لاعبين",
-    ["Name"] = "اختيار اللاعب",
+    ["Default"] = "ÙØ§ ÙÙØ¬Ø¯ ÙØ§Ø¹Ø¨ÙÙ",
+    ["Name"] = "Ø§Ø®ØªÙØ§Ø± Ø§ÙÙØ§Ø¹Ø¨",
     ["Options"] = GetPlayersList()
 });
 LogService.AddButton(R102_Result_9, {
-    ["Name"] = "تحديث قائمه لاعبين",
+    ["Name"] = "ØªØ­Ø¯ÙØ« ÙØ§Ø¦ÙÙ ÙØ§Ø¹Ø¨ÙÙ",
     ["Callback"] = function(p1_133, p2_133, p3_133, p4_133, p5_133, a_133, b_133, c_133)
         for for_key_18, for_val_18 in ipairs(Players:GetPlayers()) do
             if not for_key_18 then
@@ -27898,7 +27898,7 @@ AddToggle_5(R102_Result_9, {
             end;
         end;
     end,
-    ["Name"] = "[V4]فلنق",
+    ["Name"] = "[V4]ÙÙÙÙ",
     ["Default"] = false
 });
 fenv.orbitConnection = nil;
@@ -27908,7 +27908,7 @@ fenv.stopAll = function(p1_136, a_136, b_136, c_136)
     end;
 end;
 AddToggle_5(R102_Result_9, {
-    ["Name"] = "دوران حول الضحية",
+    ["Name"] = "Ø¯ÙØ±Ø§Ù Ø­ÙÙ Ø§ÙØ¶Ø­ÙØ©",
     ["Callback"] = function(p1_137, a_137, b_137, c_137)
         if not p1_137 then
         else 
@@ -27927,7 +27927,7 @@ game:GetService("Players");
 game:GetService("RunService");
 LogService.AddSlider(R102_Result_9, {
     ["Min"] = 1,
-    ["Name"] = "سرعة الرحمة",
+    ["Name"] = "Ø³Ø±Ø¹Ø© Ø§ÙØ±Ø­ÙØ©",
     ["Max"] = 5,
     ["Default"] = 1,
     ["Callback"] = function(p1_138, p2_138, a_138, b_138, c_138)
@@ -28100,7 +28100,7 @@ AddToggle_5(R102_Result_9, {
             end;
         end;
     end,
-    ["Name"] = "رحمة",
+    ["Name"] = "Ø±Ø­ÙØ©",
     ["Default"] = false
 });
 AddToggle_5(R102_Result_9, {
@@ -28162,15 +28162,15 @@ AddToggle_5(R102_Result_9, {
             end;
         end;
     end,
-    ["Name"] = "رحمة وجه",
+    ["Name"] = "Ø±Ø­ÙØ© ÙØ¬Ù",
     ["Default"] = false
 });
 local R102_Result_10 = MakeTab(R90_Result, {
-    ["Title"] = "السكن",
+    ["Title"] = "Ø§ÙØ³ÙÙ",
     ["Icon"] = "rbxassetid://10734952036"
 });
 LogService.AddSection(R102_Result_10, {
-    ["Name"] = "نسخ السكن"
+    ["Name"] = "ÙØ³Ø® Ø§ÙØ³ÙÙ"
 });
 game:GetService("Players");
 game:GetService("ReplicatedStorage");
@@ -28187,7 +28187,7 @@ local R520_Result = LogService.AddDropdown(R102_Result_10, {
 
     end,
     ["Default"] = "",
-    ["Name"] = "اختار لاعب",
+    ["Name"] = "Ø§Ø®ØªØ§Ø± ÙØ§Ø¹Ø¨",
     ["Options"] = Array_10
 });
 local PlayerAdded = Players.PlayerAdded;
@@ -28214,7 +28214,7 @@ Players.PlayerRemoving:Connect(do
 end);
 local AddButton_4 = LogService.AddButton;
 AddButton_4(R102_Result_10, {
-    ["Name"] = "نسخ السكن",
+    ["Name"] = "ÙØ³Ø® Ø§ÙØ³ÙÙ",
     ["Callback"] = function(p1_149, p2_149, p3_149, a_149, b_149, c_149)
         if p1_147 then 
             FindFirstChild_17 = Players:FindFirstChild(p1_147);
@@ -28384,7 +28384,7 @@ AddButton_4(R102_Result_10, {
     end
 });
 AddButton_4(R102_Result_10, {
-    ["Name"] = "نسخ سكن لاعب قريب",
+    ["Name"] = "ÙØ³Ø® Ø³ÙÙ ÙØ§Ø¹Ø¨ ÙØ±ÙØ¨",
     ["Callback"] = function(p1_150, p2_150, p3_150, p4_150, a_150, b_150, c_150)
         if r408 then 
 
@@ -28413,7 +28413,7 @@ AddButton_4(R102_Result_10, {
     end
 });
 AddButton_4(R102_Result_10, {
-    ["Name"] = "نسخ لاعب عشوائي",
+    ["Name"] = "ÙØ³Ø® ÙØ§Ø¹Ø¨ Ø¹Ø´ÙØ§Ø¦Ù",
     ["Callback"] = function(a_151, b_151, c_151)
         if r408 then 
 
@@ -28611,7 +28611,7 @@ AddToggle_6(R102_Result_10, {
         local _ = p1_152;
     end,
     ["Default"] = false,
-    ["Name"] = "شعر ملون",
+    ["Name"] = "Ø´Ø¹Ø± ÙÙÙÙ",
     ["Description"] = ""
 });
 AddToggle_6(R102_Result_10, {
@@ -29324,15 +29324,15 @@ AddToggle_6(R102_Result_10, {
         local _ = not p1_153;
     end,
     ["Default"] = false,
-    ["Name"] = "تلوين البشرة",
+    ["Name"] = "ØªÙÙÙÙ Ø§ÙØ¨Ø´Ø±Ø©",
     ["Description"] = "RGB"
 });
 AddButton_4(R102_Result_10, {
     ["Callback"] = function(p1_154, p2_154, p3_154, p4_154, a_154, b_154, c_154)
 
     end,
-    ["Name"] = "👻اختفاء",
-    ["Description"] = "سكن مخفي حقيقي"
+    ["Name"] = "ð»Ø§Ø®ØªÙØ§Ø¡",
+    ["Description"] = "Ø³ÙÙ ÙØ®ÙÙ Ø­ÙÙÙÙ"
 });
 AddToggle_6(R102_Result_10, {
     ["Callback"] = function(p1_154, a_154, b_154, c_154)
@@ -29597,11 +29597,11 @@ AddToggle_6(R102_Result_10, {
         end;
     end,
     ["Default"] = false,
-    ["Name"] = "🔥نار تلقائية في السكن",
+    ["Name"] = "ð¥ÙØ§Ø± ØªÙÙØ§Ø¦ÙØ© ÙÙ Ø§ÙØ³ÙÙ",
     ["Description"] = ""
 });
 AddButton_4(R102_Result_10, {
-    ["Name"] = "تفعيل نار في اليد",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙØ§Ø± ÙÙ Ø§ÙÙØ¯",
     ["Callback"] = function(a_155, b_155, c_155)
         local _ = r408:FindFirstChild("HumanoidRootPart").CFrame;
         r652(-349, 5, 98);
@@ -29616,7 +29616,7 @@ AddButton_4(R102_Result_10, {
     end
 });
 local R102_Result_11 = MakeTab(R90_Result, {
-    ["Title"] = "المؤثرات",
+    ["Title"] = "Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Icon"] = "rbxassetid://10723415903"
 });
 game:GetService("ReplicatedStorage");
@@ -29624,239 +29624,239 @@ local ApplyEmmiter = ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("App
 local AddDropdown_2 = LogService.AddDropdown;
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_156, p2_156, p3_156, p4_156, a_156, b_156, c_156)
-        if ("نقاط برتقالية" == p1_156) then 
+        if ("ÙÙØ§Ø· Ø¨Ø±ØªÙØ§ÙÙØ©" == p1_156) then 
 
         end;
     end,
-    ["Default"] = "نقاط برتقالية",
-    ["Name"] = "نقاط | المؤثرات",
+    ["Default"] = "ÙÙØ§Ø· Ø¨Ø±ØªÙØ§ÙÙØ©",
+    ["Name"] = "ÙÙØ§Ø· | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "نقاط برتقالية",
-        "نقاط صفراء",
-        "نقاط بيضاء",
-        "نقاط خضراء",
-        "نقاط زرقاء",
-        "نقاط بنفسجية",
-        "نقاط وردية",
-        "نقاط حمراء"
+        "ÙÙØ§Ø· Ø¨Ø±ØªÙØ§ÙÙØ©",
+        "ÙÙØ§Ø· ØµÙØ±Ø§Ø¡",
+        "ÙÙØ§Ø· Ø¨ÙØ¶Ø§Ø¡",
+        "ÙÙØ§Ø· Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙÙØ§Ø· Ø²Ø±ÙØ§Ø¡",
+        "ÙÙØ§Ø· Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙÙØ§Ø· ÙØ±Ø¯ÙØ©",
+        "ÙÙØ§Ø· Ø­ÙØ±Ø§Ø¡"
     }
 });
 local AddButton_5 = LogService.AddButton;
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل نقاط",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙÙØ§Ø·",
     ["Callback"] = function(p1_157, a_157, b_157, c_157)
         ApplyEmmiter:InvokeServer("18637252424", "010DotsOrange");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_158, p2_158, p3_158, p4_158, a_158, b_158, c_158)
-        if ("أبيض مجاني" == p1_158) then 
+        if ("Ø£Ø¨ÙØ¶ ÙØ¬Ø§ÙÙ" == p1_158) then 
         end;
     end,
-    ["Default"] = "أبيض مجاني",
-    ["Name"] = "مجاني | المؤثرات",
+    ["Default"] = "Ø£Ø¨ÙØ¶ ÙØ¬Ø§ÙÙ",
+    ["Name"] = "ÙØ¬Ø§ÙÙ | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "أبيض مجاني",
-        "أصفر مجاني",
-        "برتقالي مجاني",
-        "أخضر مجاني",
-        "أزرق مجاني",
-        "بنفسجي مجاني",
-        "وردي مجاني",
-        "أحمر مجاني"
+        "Ø£Ø¨ÙØ¶ ÙØ¬Ø§ÙÙ",
+        "Ø£ØµÙØ± ÙØ¬Ø§ÙÙ",
+        "Ø¨Ø±ØªÙØ§ÙÙ ÙØ¬Ø§ÙÙ",
+        "Ø£Ø®Ø¶Ø± ÙØ¬Ø§ÙÙ",
+        "Ø£Ø²Ø±Ù ÙØ¬Ø§ÙÙ",
+        "Ø¨ÙÙØ³Ø¬Ù ÙØ¬Ø§ÙÙ",
+        "ÙØ±Ø¯Ù ÙØ¬Ø§ÙÙ",
+        "Ø£Ø­ÙØ± ÙØ¬Ø§ÙÙ"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل مجاني",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙØ¬Ø§ÙÙ",
     ["Callback"] = function(p1_159, a_159, b_159, c_159)
         ApplyEmmiter:InvokeServer("18635845425", "0002FreeWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_160, p2_160, p3_160, p4_160, a_160, b_160, c_160)
-        if ("نجوم بيضاء" == p1_160) then 
+        if ("ÙØ¬ÙÙ Ø¨ÙØ¶Ø§Ø¡" == p1_160) then 
         end;
     end,
-    ["Default"] = "نجوم بيضاء",
-    ["Name"] = "نجوم | المؤثرات",
+    ["Default"] = "ÙØ¬ÙÙ Ø¨ÙØ¶Ø§Ø¡",
+    ["Name"] = "ÙØ¬ÙÙ | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "نجوم بيضاء",
-        "نجوم برتقالية",
-        "نجوم خضراء",
-        "نجوم زرقاء",
-        "نجوم بنفسجية",
-        "نجوم وردية",
-        "نجوم حمراء"
+        "ÙØ¬ÙÙ Ø¨ÙØ¶Ø§Ø¡",
+        "ÙØ¬ÙÙ Ø¨Ø±ØªÙØ§ÙÙØ©",
+        "ÙØ¬ÙÙ Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙØ¬ÙÙ Ø²Ø±ÙØ§Ø¡",
+        "ÙØ¬ÙÙ Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙØ¬ÙÙ ÙØ±Ø¯ÙØ©",
+        "ÙØ¬ÙÙ Ø­ÙØ±Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل نجوم",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙØ¬ÙÙ",
     ["Callback"] = function(p1_161, a_161, b_161, c_161)
         ApplyEmmiter:InvokeServer("18637942956", "090StarWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_162, p2_162, p3_162, p4_162, a_162, b_162, c_162)
-        if ("دخان أبيض" == p1_162) then 
+        if ("Ø¯Ø®Ø§Ù Ø£Ø¨ÙØ¶" == p1_162) then 
         end;
     end,
-    ["Default"] = "دخان أبيض",
-    ["Name"] = "دخان | المؤثرات",
+    ["Default"] = "Ø¯Ø®Ø§Ù Ø£Ø¨ÙØ¶",
+    ["Name"] = "Ø¯Ø®Ø§Ù | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "دخان أبيض",
-        "دخان أصفر",
-        "دخان برتقالي",
-        "دخان أخضر",
-        "دخان أزرق",
-        "دخان بنفسجي",
-        "دخان أحمر",
-        "دخان أسود"
+        "Ø¯Ø®Ø§Ù Ø£Ø¨ÙØ¶",
+        "Ø¯Ø®Ø§Ù Ø£ØµÙØ±",
+        "Ø¯Ø®Ø§Ù Ø¨Ø±ØªÙØ§ÙÙ",
+        "Ø¯Ø®Ø§Ù Ø£Ø®Ø¶Ø±",
+        "Ø¯Ø®Ø§Ù Ø£Ø²Ø±Ù",
+        "Ø¯Ø®Ø§Ù Ø¨ÙÙØ³Ø¬Ù",
+        "Ø¯Ø®Ø§Ù Ø£Ø­ÙØ±",
+        "Ø¯Ø®Ø§Ù Ø£Ø³ÙØ¯"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل دخان",
+    ["Name"] = "ØªÙØ¹ÙÙ Ø¯Ø®Ø§Ù",
     ["Callback"] = function(p1_163, a_163, b_163, c_163)
         ApplyEmmiter:InvokeServer("18637791748", "080SmokeWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_164, p2_164, p3_164, p4_164, a_164, b_164, c_164)
-        if ("قلوب صفراء" == p1_164) then 
+        if ("ÙÙÙØ¨ ØµÙØ±Ø§Ø¡" == p1_164) then 
         end;
     end,
-    ["Default"] = "قلوب صفراء",
-    ["Name"] = "قلوب | المؤثرات",
+    ["Default"] = "ÙÙÙØ¨ ØµÙØ±Ø§Ø¡",
+    ["Name"] = "ÙÙÙØ¨ | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "قلوب صفراء",
-        "قلوب خضراء",
-        "قلوب زرقاء",
-        "قلوب بنفسجية",
-        "قلوب وردية",
-        "قلوب حمراء",
-        "قلوب صغيرة صفراء",
-        "قلوب صغيرة خضراء",
-        "قلوب صغيرة زرقاء",
-        "قلوب صغيرة بنفسجية",
-        "قلوب صغيرة وردية",
-        "قلوب صغيرة حمراء"
+        "ÙÙÙØ¨ ØµÙØ±Ø§Ø¡",
+        "ÙÙÙØ¨ Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙÙÙØ¨ Ø²Ø±ÙØ§Ø¡",
+        "ÙÙÙØ¨ Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙÙÙØ¨ ÙØ±Ø¯ÙØ©",
+        "ÙÙÙØ¨ Ø­ÙØ±Ø§Ø¡",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© ØµÙØ±Ø§Ø¡",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© Ø²Ø±ÙØ§Ø¡",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© ÙØ±Ø¯ÙØ©",
+        "ÙÙÙØ¨ ØµØºÙØ±Ø© Ø­ÙØ±Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل قلوب",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙÙÙØ¨",
     ["Callback"] = function(p1_165, a_165, b_165, c_165)
         ApplyEmmiter:InvokeServer("18635672195", "001HeartsYellow");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_166, p2_166, p3_166, p4_166, a_166, b_166, c_166)
-        if ("شرارات بيضاء" == p1_166) then 
+        if ("Ø´Ø±Ø§Ø±Ø§Øª Ø¨ÙØ¶Ø§Ø¡" == p1_166) then 
         end;
     end,
-    ["Default"] = "شرارات بيضاء",
-    ["Name"] = "شرارات | المؤثرات",
+    ["Default"] = "Ø´Ø±Ø§Ø±Ø§Øª Ø¨ÙØ¶Ø§Ø¡",
+    ["Name"] = "Ø´Ø±Ø§Ø±Ø§Øª | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "شرارات بيضاء",
-        "شرارات خضراء",
-        "شرارات زرقاء",
-        "شرارات بنفسجية",
-        "شرارات وردية",
-        "شرارات حمراء"
+        "Ø´Ø±Ø§Ø±Ø§Øª Ø¨ÙØ¶Ø§Ø¡",
+        "Ø´Ø±Ø§Ø±Ø§Øª Ø®Ø¶Ø±Ø§Ø¡",
+        "Ø´Ø±Ø§Ø±Ø§Øª Ø²Ø±ÙØ§Ø¡",
+        "Ø´Ø±Ø§Ø±Ø§Øª Ø¨ÙÙØ³Ø¬ÙØ©",
+        "Ø´Ø±Ø§Ø±Ø§Øª ÙØ±Ø¯ÙØ©",
+        "Ø´Ø±Ø§Ø±Ø§Øª Ø­ÙØ±Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل شرارات",
+    ["Name"] = "ØªÙØ¹ÙÙ Ø´Ø±Ø§Ø±Ø§Øª",
     ["Callback"] = function(p1_167, a_167, b_167, c_167)
         ApplyEmmiter:InvokeServer("18637383085", "050SparksWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_168, p2_168, p3_168, p4_168, a_168, b_168, c_168)
-        if ("نار بيضاء" == p1_168) then 
+        if ("ÙØ§Ø± Ø¨ÙØ¶Ø§Ø¡" == p1_168) then 
         end;
     end,
-    ["Default"] = "نار بيضاء",
-    ["Name"] = "نار | المؤثرات",
+    ["Default"] = "ÙØ§Ø± Ø¨ÙØ¶Ø§Ø¡",
+    ["Name"] = "ÙØ§Ø± | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "نار بيضاء",
-        "نار برتقالية",
-        "نار خضراء",
-        "نار زرقاء",
-        "نار بنفسجية",
-        "نار سوداء"
+        "ÙØ§Ø± Ø¨ÙØ¶Ø§Ø¡",
+        "ÙØ§Ø± Ø¨Ø±ØªÙØ§ÙÙØ©",
+        "ÙØ§Ø± Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙØ§Ø± Ø²Ø±ÙØ§Ø¡",
+        "ÙØ§Ø± Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙØ§Ø± Ø³ÙØ¯Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل نار",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙØ§Ø±",
     ["Callback"] = function(p1_169, a_169, b_169, c_169)
         ApplyEmmiter:InvokeServer("18637074370", "030FireWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_170, p2_170, p3_170, p4_170, a_170, b_170, c_170)
-        if ("فقاعات بيضاء" == p1_170) then 
+        if ("ÙÙØ§Ø¹Ø§Øª Ø¨ÙØ¶Ø§Ø¡" == p1_170) then 
         end;
     end,
-    ["Default"] = "فقاعات بيضاء",
-    ["Name"] = "فقاعات | المؤثرات",
+    ["Default"] = "ÙÙØ§Ø¹Ø§Øª Ø¨ÙØ¶Ø§Ø¡",
+    ["Name"] = "ÙÙØ§Ø¹Ø§Øª | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "فقاعات بيضاء",
-        "فقاعات خضراء",
-        "فقاعات زرقاء",
-        "فقاعات بنفسجية",
-        "فقاعات حمراء"
+        "ÙÙØ§Ø¹Ø§Øª Ø¨ÙØ¶Ø§Ø¡",
+        "ÙÙØ§Ø¹Ø§Øª Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙÙØ§Ø¹Ø§Øª Ø²Ø±ÙØ§Ø¡",
+        "ÙÙØ§Ø¹Ø§Øª Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙÙØ§Ø¹Ø§Øª Ø­ÙØ±Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل فقاعات",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙÙØ§Ø¹Ø§Øª",
     ["Callback"] = function(p1_171, a_171, b_171, c_171)
         ApplyEmmiter:InvokeServer("18637495023", "060BubbleWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_172, p2_172, p3_172, p4_172, a_172, b_172, c_172)
-        if ("وميض أبيض" == p1_172) then 
+        if ("ÙÙÙØ¶ Ø£Ø¨ÙØ¶" == p1_172) then 
         end;
     end,
-    ["Default"] = "وميض أبيض",
-    ["Name"] = "وميض | المؤثرات",
+    ["Default"] = "ÙÙÙØ¶ Ø£Ø¨ÙØ¶",
+    ["Name"] = "ÙÙÙØ¶ | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "وميض أبيض",
-        "وميض أصفر",
-        "وميض أخضر",
-        "وميض بنفسجي",
-        "وميض وردي",
-        "وميض أحمر"
+        "ÙÙÙØ¶ Ø£Ø¨ÙØ¶",
+        "ÙÙÙØ¶ Ø£ØµÙØ±",
+        "ÙÙÙØ¶ Ø£Ø®Ø¶Ø±",
+        "ÙÙÙØ¶ Ø¨ÙÙØ³Ø¬Ù",
+        "ÙÙÙØ¶ ÙØ±Ø¯Ù",
+        "ÙÙÙØ¶ Ø£Ø­ÙØ±"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل وميض",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙÙÙØ¶",
     ["Callback"] = function(p1_173, a_173, b_173, c_173)
         ApplyEmmiter:InvokeServer("18637115654", "020TwinkleWhite");
     end
 });
 AddDropdown_2(R102_Result_11, {
     ["Callback"] = function(p1_174, p2_174, p3_174, p4_174, a_174, b_174, c_174)
-        if ("موسيقى بيضاء" == p1_174) then 
+        if ("ÙÙØ³ÙÙÙ Ø¨ÙØ¶Ø§Ø¡" == p1_174) then 
         end;
     end,
-    ["Default"] = "موسيقى بيضاء",
-    ["Name"] = "موسيقى | المؤثرات",
+    ["Default"] = "ÙÙØ³ÙÙÙ Ø¨ÙØ¶Ø§Ø¡",
+    ["Name"] = "ÙÙØ³ÙÙÙ | Ø§ÙÙØ¤Ø«Ø±Ø§Øª",
     ["Options"] = {
-        "موسيقى بيضاء",
-        "موسيقى خضراء",
-        "موسيقى زرقاء",
-        "موسيقى بنفسجية",
-        "موسيقى حمراء"
+        "ÙÙØ³ÙÙÙ Ø¨ÙØ¶Ø§Ø¡",
+        "ÙÙØ³ÙÙÙ Ø®Ø¶Ø±Ø§Ø¡",
+        "ÙÙØ³ÙÙÙ Ø²Ø±ÙØ§Ø¡",
+        "ÙÙØ³ÙÙÙ Ø¨ÙÙØ³Ø¬ÙØ©",
+        "ÙÙØ³ÙÙÙ Ø­ÙØ±Ø§Ø¡"
     }
 });
 AddButton_5(R102_Result_11, {
-    ["Name"] = "تفعيل موسيقى",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙÙØ³ÙÙÙ",
     ["Callback"] = function(p1_175, a_175, b_175, c_175)
         ApplyEmmiter:InvokeServer("18637675173", "070MusicWhite");
     end
 });
 local R102_Result_12 = MakeTab(R90_Result, {
-    "الانتقالات والسيرفر",
+    "Ø§ÙØ§ÙØªÙØ§ÙØ§Øª ÙØ§ÙØ³ÙØ±ÙØ±",
     "rbxassetid://10723415903"
 });
 game:GetService("TeleportService");
@@ -29867,13 +29867,13 @@ LogService.AddTextBox(R102_Result_12, {
     ["Callback"] = function(p1_176, p2_176, p3_176, a_176, b_176, c_176)
         fenv.selectedJobId = tostring(p1_176);
     end,
-    ["PlaceholderText"] = "ادخل معرف السيرفر",
-    ["Name"] = "الدخول إلى سيرفر",
-    ["Description"] = "اكتب JobId الخاص بالسيرفر"
+    ["PlaceholderText"] = "Ø§Ø¯Ø®Ù ÙØ¹Ø±Ù Ø§ÙØ³ÙØ±ÙØ±",
+    ["Name"] = "Ø§ÙØ¯Ø®ÙÙ Ø¥ÙÙ Ø³ÙØ±ÙØ±",
+    ["Description"] = "Ø§ÙØªØ¨ JobId Ø§ÙØ®Ø§Øµ Ø¨Ø§ÙØ³ÙØ±ÙØ±"
 });
 local AddButton_6 = LogService.AddButton;
 AddButton_6(R102_Result_12, {
-    ["Name"] = "دخول السيرفر",
+    ["Name"] = "Ø¯Ø®ÙÙ Ø§ÙØ³ÙØ±ÙØ±",
     ["Callback"] = function(p1_177, p2_177, p3_177, p4_177, a_177, b_177, c_177)
         if not fenv.selectedJobId then
         else 
@@ -29898,7 +29898,7 @@ TeleportService.TeleportInitFailed:Connect(function(player_1, teleportResult, er
     end;
 end);
 LogService.AddSection(R102_Result_12, {
-    "الاماكن"
+    "Ø§ÙØ§ÙØ§ÙÙ"
 });
 r652 = CFrame.new;
 local R652_Result = r652(192, 4, 272);
@@ -29925,232 +29925,232 @@ local R652_Result_21 = r652(-53.58, 22.15, 265.61);
 local R652_Result_22 = r652(-97.12, 4.65, 254.99);
 fenv.teleportButtons = {
     {
-        "فندق",
+        "ÙÙØ¯Ù",
         R652_Result
     },
     {
-        "ساحة المطعم",
+        "Ø³Ø§Ø­Ø© Ø§ÙÙØ·Ø¹Ù",
         R652_Result_2
     },
     {
-        "مقر سري تحت الارض",
+        "ÙÙØ± Ø³Ø±Ù ØªØ­Øª Ø§ÙØ§Ø±Ø¶",
         R652_Result_3
     },
     {
-        "بيت مهجور",
+        "Ø¨ÙØª ÙÙØ¬ÙØ±",
         R652_Result_4
     },
     {
-        "كهف",
+        "ÙÙÙ",
         R652_Result_5
     },
     {
-        "تحت الماب",
+        "ØªØ­Øª Ø§ÙÙØ§Ø¨",
         R652_Result_6
     },
     {
-        "المدرسة",
+        "Ø§ÙÙØ¯Ø±Ø³Ø©",
         R652_Result_7
     },
     {
-        "المطعم",
+        "Ø§ÙÙØ·Ø¹Ù",
         R652_Result_8
     },
     {
-        "البداية",
+        "Ø§ÙØ¨Ø¯Ø§ÙØ©",
         R652_Result_9
     },
     {
-        "فوق الجسر",
+        "ÙÙÙ Ø§ÙØ¬Ø³Ø±",
         R652_Result_10
     },
     {
-        "مستشفى",
+        "ÙØ³ØªØ´ÙÙ",
         R652_Result_11
     },
     {
-        "مختبر سري",
+        "ÙØ®ØªØ¨Ø± Ø³Ø±Ù",
         R652_Result_12
     },
     {
-        "تحت الماب1",
+        "ØªØ­Øª Ø§ÙÙØ§Ø¨1",
         R652_Result_13
     },
     {
-        "تحت الماب2",
+        "ØªØ­Øª Ø§ÙÙØ§Ø¨2",
         R652_Result_14
     },
     {
-        "الجزيرة",
+        "Ø§ÙØ¬Ø²ÙØ±Ø©",
         R652_Result_15
     },
     {
-        "ساحة الفنادق",
+        "Ø³Ø§Ø­Ø© Ø§ÙÙÙØ§Ø¯Ù",
         R652_Result_16
     },
     {
-        "الجبل الثلجي",
+        "Ø§ÙØ¬Ø¨Ù Ø§ÙØ«ÙØ¬Ù",
         R652_Result_17
     },
     {
-        "البنك",
+        "Ø§ÙØ¨ÙÙ",
         R652_Result_18
     },
     {
-        "محل الملابس",
+        "ÙØ­Ù Ø§ÙÙÙØ§Ø¨Ø³",
         R652_Result_19
     },
     {
-        "متجر الحيوانات",
+        "ÙØªØ¬Ø± Ø§ÙØ­ÙÙØ§ÙØ§Øª",
         R652_Result_20
     },
     {
-        "العيادة",
+        "Ø§ÙØ¹ÙØ§Ø¯Ø©",
         R652_Result_21
     },
     {
-        "الكافتيريا",
+        "Ø§ÙÙØ§ÙØªÙØ±ÙØ§",
         R652_Result_22
     }
 };
 AddButton_6(R102_Result_12, {
-    "فندق",
+    "ÙÙØ¯Ù",
     function(p1_180, p2_180, p3_180, p4_180, a_180, b_180, c_180)
         r21422.CFrame = R652_Result;
     end
 });
 AddButton_6(R102_Result_12, {
-    "ساحة المطعم",
+    "Ø³Ø§Ø­Ø© Ø§ÙÙØ·Ø¹Ù",
     function(p1_181, p2_181, p3_181, p4_181, a_181, b_181, c_181)
         r21422.CFrame = R652_Result_2;
     end
 });
 AddButton_6(R102_Result_12, {
-    "مقر سري تحت الارض",
+    "ÙÙØ± Ø³Ø±Ù ØªØ­Øª Ø§ÙØ§Ø±Ø¶",
     function(p1_182, p2_182, p3_182, p4_182, a_182, b_182, c_182)
         r21422.CFrame = R652_Result_3;
     end
 });
 AddButton_6(R102_Result_12, {
-    "بيت مهجور",
+    "Ø¨ÙØª ÙÙØ¬ÙØ±",
     function(p1_183, p2_183, p3_183, p4_183, a_183, b_183, c_183)
         r21422.CFrame = R652_Result_4;
     end
 });
 AddButton_6(R102_Result_12, {
-    "كهف",
+    "ÙÙÙ",
     function(p1_184, p2_184, p3_184, p4_184, a_184, b_184, c_184)
         r21422.CFrame = R652_Result_5;
     end
 });
 AddButton_6(R102_Result_12, {
-    "تحت الماب",
+    "ØªØ­Øª Ø§ÙÙØ§Ø¨",
     function(p1_185, p2_185, p3_185, p4_185, a_185, b_185, c_185)
         r21422.CFrame = R652_Result_6;
     end
 });
 AddButton_6(R102_Result_12, {
-    "المدرسة",
+    "Ø§ÙÙØ¯Ø±Ø³Ø©",
     function(p1_186, p2_186, p3_186, p4_186, a_186, b_186, c_186)
         r21422.CFrame = R652_Result_7;
     end
 });
 AddButton_6(R102_Result_12, {
-    "المطعم",
+    "Ø§ÙÙØ·Ø¹Ù",
     function(p1_187, p2_187, p3_187, p4_187, a_187, b_187, c_187)
         r21422.CFrame = R652_Result_8;
     end
 });
 AddButton_6(R102_Result_12, {
-    "البداية",
+    "Ø§ÙØ¨Ø¯Ø§ÙØ©",
     function(p1_188, p2_188, p3_188, p4_188, a_188, b_188, c_188)
         r21422.CFrame = R652_Result_9;
     end
 });
 AddButton_6(R102_Result_12, {
-    "فوق الجسر",
+    "ÙÙÙ Ø§ÙØ¬Ø³Ø±",
     function(p1_189, p2_189, p3_189, p4_189, a_189, b_189, c_189)
         r21422.CFrame = R652_Result_10;
     end
 });
 AddButton_6(R102_Result_12, {
-    "مستشفى",
+    "ÙØ³ØªØ´ÙÙ",
     function(p1_190, p2_190, p3_190, p4_190, a_190, b_190, c_190)
         r21422.CFrame = R652_Result_11;
     end
 });
 AddButton_6(R102_Result_12, {
-    "مختبر سري",
+    "ÙØ®ØªØ¨Ø± Ø³Ø±Ù",
     function(p1_191, p2_191, p3_191, p4_191, a_191, b_191, c_191)
         r21422.CFrame = R652_Result_12;
     end
 });
 AddButton_6(R102_Result_12, {
-    "تحت الماب1",
+    "ØªØ­Øª Ø§ÙÙØ§Ø¨1",
     function(p1_192, p2_192, p3_192, p4_192, a_192, b_192, c_192)
         r21422.CFrame = R652_Result_13;
     end
 });
 AddButton_6(R102_Result_12, {
-    "تحت الماب2",
+    "ØªØ­Øª Ø§ÙÙØ§Ø¨2",
     function(p1_193, p2_193, p3_193, p4_193, a_193, b_193, c_193)
         r21422.CFrame = R652_Result_14;
     end
 });
 AddButton_6(R102_Result_12, {
-    "الجزيرة",
+    "Ø§ÙØ¬Ø²ÙØ±Ø©",
     function(p1_194, p2_194, p3_194, p4_194, a_194, b_194, c_194)
         r21422.CFrame = R652_Result_15;
     end
 });
 AddButton_6(R102_Result_12, {
-    "ساحة الفنادق",
+    "Ø³Ø§Ø­Ø© Ø§ÙÙÙØ§Ø¯Ù",
     function(p1_195, p2_195, p3_195, p4_195, a_195, b_195, c_195)
         r21422.CFrame = R652_Result_16;
     end
 });
 AddButton_6(R102_Result_12, {
-    "الجبل الثلجي",
+    "Ø§ÙØ¬Ø¨Ù Ø§ÙØ«ÙØ¬Ù",
     function(p1_196, p2_196, p3_196, p4_196, a_196, b_196, c_196)
         r21422.CFrame = R652_Result_17;
     end
 });
 AddButton_6(R102_Result_12, {
-    "البنك",
+    "Ø§ÙØ¨ÙÙ",
     function(p1_197, p2_197, p3_197, p4_197, a_197, b_197, c_197)
         r21422.CFrame = R652_Result_18;
     end
 });
 AddButton_6(R102_Result_12, {
-    "محل الملابس",
+    "ÙØ­Ù Ø§ÙÙÙØ§Ø¨Ø³",
     function(p1_201, p2_201, p3_201, p4_201, a_201, b_201, c_201)
         r21422.CFrame = R652_Result_19;
     end
 });
 AddButton_6(R102_Result_12, {
-    "متجر الحيوانات",
+    "ÙØªØ¬Ø± Ø§ÙØ­ÙÙØ§ÙØ§Øª",
     function(p1_202, p2_202, p3_202, p4_202, a_202, b_202, c_202)
         r21422.CFrame = R652_Result_20;
     end
 });
 AddButton_6(R102_Result_12, {
-    "العيادة",
+    "Ø§ÙØ¹ÙØ§Ø¯Ø©",
     function(p1_203, p2_203, p3_203, p4_203, a_203, b_203, c_203)
         r21422.CFrame = R652_Result_21;
     end
 });
 AddButton_6(R102_Result_12, {
-    "الكافتيريا",
+    "Ø§ÙÙØ§ÙØªÙØ±ÙØ§",
     function(p1_204, p2_204, p3_204, p4_204, a_204, b_204, c_204)
         r21422.CFrame = R652_Result_22;
     end
 });
 fenv.Section1 = MakeTab(R90_Result, {
-    ["Title"] = "الأغراض",
+    ["Title"] = "Ø§ÙØ£ØºØ±Ø§Ø¶",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection_7 = LogService.AddSection;
-AddSection_7(fenv.Section1, "الأغراض");
+AddSection_7(fenv.Section1, "Ø§ÙØ£ØºØ±Ø§Ø¶");
 fenv.PickTool = function(p1_205, p2_205, p3_205, a_205, b_205, c_205)
     game:GetService("ReplicatedStorage");
     FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", p1_205);
@@ -30161,120 +30161,120 @@ fenv.ClearAllProps = function(p1_206, p2_206, p3_206, p4_206, a_206, b_206, c_20
 end;
 local AddButton_7 = LogService.AddButton;
 AddButton_7(fenv.Section1, {
-    ["Name"] = "اخذ كنبة",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ¨Ø©",
     ["Callback"] = function(p1_207, p2_207, p3_207, p4_207, p5_207, a_207, b_207, c_207)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Couch");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "اخذ كيس ناري",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ³ ÙØ§Ø±Ù",
     ["Callback"] = function(p1_208, p2_208, p3_208, p4_208, p5_208, a_208, b_208, c_208)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "PaperbagFire");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "اخذ ايباد",
+    ["Name"] = "Ø§Ø®Ø° Ø§ÙØ¨Ø§Ø¯",
     ["Callback"] = function(p1_209, p2_209, p3_209, p4_209, p5_209, a_209, b_209, c_209)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Ipad");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "سنايبر",
+    ["Name"] = "Ø³ÙØ§ÙØ¨Ø±",
     ["Callback"] = function(p1_210, p2_210, p3_210, p4_210, p5_210, a_210, b_210, c_210)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Sniper");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "سيف",
+    ["Name"] = "Ø³ÙÙ",
     ["Callback"] = function(p1_211, p2_211, p3_211, p4_211, p5_211, a_211, b_211, c_211)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "SwordWood");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "قوس",
+    ["Name"] = "ÙÙØ³",
     ["Callback"] = function(p1_212, p2_212, p3_212, p4_212, p5_212, a_212, b_212, c_212)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Bow");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "Glouk مسدس",
+    ["Name"] = "Glouk ÙØ³Ø¯Ø³",
     ["Callback"] = function(p1_213, p2_213, p3_213, p4_213, p5_213, a_213, b_213, c_213)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Glock");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "اخذ قنبلة",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ¨ÙØ©",
     ["Callback"] = function(p1_214, p2_214, p3_214, p4_214, p5_214, a_214, b_214, c_214)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Bomb");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "سنايبر ريفيل",
+    ["Name"] = "Ø³ÙØ§ÙØ¨Ø± Ø±ÙÙÙÙ",
     ["Callback"] = function(p1_215, p2_215, p3_215, p4_215, p5_215, a_215, b_215, c_215)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Assault");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "حذف كل الاغراض",
+    ["Name"] = "Ø­Ø°Ù ÙÙ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(a_216, b_216, c_216)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Clea1rTool1s"):FireServer("ClearAllProps");
     end
 });
-AddSection_7(fenv.Section1, "أغراض البنك");
+AddSection_7(fenv.Section1, "Ø£ØºØ±Ø§Ø¶ Ø§ÙØ¨ÙÙ");
 AddButton_7(fenv.Section1, {
-    ["Name"] = "حقيبة بيتكوين",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø¨ÙØªÙÙÙÙ",
     ["Callback"] = function(p1_217, p2_217, p3_217, a_217, b_217, c_217)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagBitcoin");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "حقيبة الماس",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø§ÙÙØ§Ø³",
     ["Callback"] = function(p1_218, p2_218, p3_218, a_218, b_218, c_218)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagDiamonds");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "حقيبة ذهب",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø°ÙØ¨",
     ["Callback"] = function(p1_219, p2_219, p3_219, a_219, b_219, c_219)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagGold");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "بطاقة صفراء",
+    ["Name"] = "Ø¨Ø·Ø§ÙØ© ØµÙØ±Ø§Ø¡",
     ["Callback"] = function(p1_220, p2_220, p3_220, a_220, b_220, c_220)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "BankGateKey");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "بطاقة بيضاء",
+    ["Name"] = "Ø¨Ø·Ø§ÙØ© Ø¨ÙØ¶Ø§Ø¡",
     ["Callback"] = function(p1_221, p2_221, p3_221, a_221, b_221, c_221)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "KeyCardWhite");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "حذف كل الاغراض",
+    ["Name"] = "Ø­Ø°Ù ÙÙ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(a_222, b_222, c_222)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Clea1rTool1s"):FireServer("ClearAllTools");
     end
 });
 AddButton_7(fenv.Section1, {
-    ["Name"] = "انتقال فوري (يعمل بالنقر)",
+    ["Name"] = "Ø§ÙØªÙØ§Ù ÙÙØ±Ù (ÙØ¹ÙÙ Ø¨Ø§ÙÙÙØ±)",
     ["Callback"] = function(p1_223, p2_223, p3_223, p4_223, a_223, b_223, c_223)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom84")
@@ -30282,12 +30282,12 @@ AddButton_7(fenv.Section1, {
     end
 });
 fenv.TabSp = MakeTab(R90_Result, {
-    ["Title"] = "[EXTRA]تدبيل+سبام",
+    ["Title"] = "[EXTRA]ØªØ¯Ø¨ÙÙ+Ø³Ø¨Ø§Ù",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection_8 = LogService.AddSection;
 AddSection_8(fenv.TabSp, {
-    "تدبيل/سبام"
+    "ØªØ¯Ø¨ÙÙ/Ø³Ø¨Ø§Ù"
 });
 local AddToggle_7 = LogService.AddToggle;
 AddToggle_7(fenv.TabSp, {
@@ -30298,7 +30298,7 @@ AddToggle_7(fenv.TabSp, {
             )();
         end;
     end,
-    ["Name"] = "تدبيل قوارب",
+    ["Name"] = "ØªØ¯Ø¨ÙÙ ÙÙØ§Ø±Ø¨",
     ["Default"] = false
 });
 fenv.duplicarAtivo = false;
@@ -30308,11 +30308,11 @@ AddToggle_7(fenv.TabSp, {
         if p1_225 then 
             fenv.duplicarThread = task.spawn(function()
                 local _ = not r408;
-                (nil)("��]��", 7122892213492);
+                (nil)("¡ä]ü»", 7122892213492);
             end);
         end;
     end,
-    ["Name"] = "اخذ قنابل",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ§Ø¨Ù",
     ["Default"] = false
 });
 AddToggle_7(fenv.TabSp, {
@@ -30323,14 +30323,14 @@ AddToggle_7(fenv.TabSp, {
             end);
         end;
     end,
-    ["Name"] = "سبام تفجير قنابل",
+    ["Name"] = "Ø³Ø¨Ø§Ù ØªÙØ¬ÙØ± ÙÙØ§Ø¨Ù",
     ["Default"] = false
 });
 AddSection_8(fenv.TabSp, {
-    "مسك الاغراض"
+    "ÙØ³Ù Ø§ÙØ§ØºØ±Ø§Ø¶"
 });
 LogService.AddButton(fenv.TabSp, {
-    ["Name"] = "مسك جميع الاغراض",
+    ["Name"] = "ÙØ³Ù Ø¬ÙÙØ¹ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(a_227, b_227, c_227)
         Backpack_2 = LocalPlayer.Backpack;
         GetChildren = r21422.GetChildren;
@@ -30343,127 +30343,127 @@ LogService.AddButton(fenv.TabSp, {
     end
 });
 local R102_Result_13 = MakeTab(R90_Result, {
-    ["Title"] = "الأغراض",
+    ["Title"] = "Ø§ÙØ£ØºØ±Ø§Ø¶",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection_9 = LogService.AddSection;
-AddSection_9(R102_Result_13, "الأغراض");
+AddSection_9(R102_Result_13, "Ø§ÙØ£ØºØ±Ø§Ø¶");
 local AddButton_8 = LogService.AddButton;
 AddButton_8(R102_Result_13, {
-    ["Name"] = "اخذ كنبة",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ¨Ø©",
     ["Callback"] = function(p1_228, p2_228, p3_228, p4_228, a_228, b_228, c_228)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Couch");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "اخذ كيس ناري",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ³ ÙØ§Ø±Ù",
     ["Callback"] = function(p1_229, p2_229, p3_229, p4_229, a_229, b_229, c_229)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "PaperbagFire");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "اخذ ايباد",
+    ["Name"] = "Ø§Ø®Ø° Ø§ÙØ¨Ø§Ø¯",
     ["Callback"] = function(p1_230, p2_230, p3_230, p4_230, a_230, b_230, c_230)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Ipad");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "سنايبر",
+    ["Name"] = "Ø³ÙØ§ÙØ¨Ø±",
     ["Callback"] = function(p1_231, p2_231, p3_231, p4_231, a_231, b_231, c_231)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Sniper");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "سيف",
+    ["Name"] = "Ø³ÙÙ",
     ["Callback"] = function(p1_232, p2_232, p3_232, p4_232, a_232, b_232, c_232)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "SwordWood");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "قوس",
+    ["Name"] = "ÙÙØ³",
     ["Callback"] = function(p1_233, p2_233, p3_233, p4_233, a_233, b_233, c_233)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Bow");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "Glouk مسدس",
+    ["Name"] = "Glouk ÙØ³Ø¯Ø³",
     ["Callback"] = function(p1_234, p2_234, p3_234, p4_234, a_234, b_234, c_234)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Glock");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "اخذ قنبلة",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ¨ÙØ©",
     ["Callback"] = function(p1_235, p2_235, p3_235, p4_235, a_235, b_235, c_235)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Bomb");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "سنايبر ريفيل",
+    ["Name"] = "Ø³ÙØ§ÙØ¨Ø± Ø±ÙÙÙÙ",
     ["Callback"] = function(p1_236, p2_236, p3_236, p4_236, a_236, b_236, c_236)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "Assault");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "حذف كل الاغراض",
+    ["Name"] = "Ø­Ø°Ù ÙÙ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(p1_237, p2_237, p3_237, a_237, b_237, c_237)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Clea1rTool1s"):FireServer("ClearAllProps");
     end
 });
-AddSection_9(R102_Result_13, "أغراض البنك");
+AddSection_9(R102_Result_13, "Ø£ØºØ±Ø§Ø¶ Ø§ÙØ¨ÙÙ");
 AddButton_8(R102_Result_13, {
-    ["Name"] = "حقيبة بيتكوين",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø¨ÙØªÙÙÙÙ",
     ["Callback"] = function(p1_238, a_238, b_238, c_238)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagBitcoin");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "حقيبة الماس",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø§ÙÙØ§Ø³",
     ["Callback"] = function(p1_239, a_239, b_239, c_239)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagDiamonds");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "حقيبة ذهب",
+    ["Name"] = "Ø­ÙÙØ¨Ø© Ø°ÙØ¨",
     ["Callback"] = function(p1_240, a_240, b_240, c_240)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "DuffleBagGold");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "بطاقة صفراء",
+    ["Name"] = "Ø¨Ø·Ø§ÙØ© ØµÙØ±Ø§Ø¡",
     ["Callback"] = function(p1_241, a_241, b_241, c_241)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "BankGateKey");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "بطاقة بيضاء",
+    ["Name"] = "Ø¨Ø·Ø§ÙØ© Ø¨ÙØ¶Ø§Ø¡",
     ["Callback"] = function(p1_242, a_242, b_242, c_242)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Too1l"):InvokeServer("PickingTools", "KeyCardWhite");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "حذف كل الاغراض",
+    ["Name"] = "Ø­Ø°Ù ÙÙ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(p1_243, p2_243, a_243, b_243, c_243)
         game:GetService("ReplicatedStorage");
         FindFirstChild_19(r1326, "1Clea1rTool1s"):FireServer("ClearAllTools");
     end
 });
 AddButton_8(R102_Result_13, {
-    ["Name"] = "انتقال فوري (يعمل بالنقر)",
+    ["Name"] = "Ø§ÙØªÙØ§Ù ÙÙØ±Ù (ÙØ¹ÙÙ Ø¨Ø§ÙÙÙØ±)",
     ["Callback"] = function(p1_244, p2_244, p3_244, a_244, b_244, c_244)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom84")
@@ -30471,12 +30471,12 @@ AddButton_8(R102_Result_13, {
     end
 });
 local R102_Result_14 = MakeTab(R90_Result, {
-    ["Title"] = "[EXTRA]تدبيل+سبام",
+    ["Title"] = "[EXTRA]ØªØ¯Ø¨ÙÙ+Ø³Ø¨Ø§Ù",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection_10 = LogService.AddSection;
 AddSection_10(R102_Result_14, {
-    "تدبيل/سبام"
+    "ØªØ¯Ø¨ÙÙ/Ø³Ø¨Ø§Ù"
 });
 local AddToggle_8 = LogService.AddToggle;
 AddToggle_8(R102_Result_14, {
@@ -30488,7 +30488,7 @@ AddToggle_8(R102_Result_14, {
             )();
         end;
     end,
-    ["Name"] = "تدبيل قوارب",
+    ["Name"] = "ØªØ¯Ø¨ÙÙ ÙÙØ§Ø±Ø¨",
     ["Default"] = false
 });
 fenv.duplicarThread = nil;
@@ -30528,7 +30528,7 @@ AddToggle_8(R102_Result_14, {
             end);
         end;
     end,
-    ["Name"] = "اخذ قنابل",
+    ["Name"] = "Ø§Ø®Ø° ÙÙØ§Ø¨Ù",
     ["Default"] = false
 });
 AddToggle_8(R102_Result_14, {
@@ -30558,14 +30558,14 @@ AddToggle_8(R102_Result_14, {
             end);
         end;
     end,
-    ["Name"] = "سبام تفجير قنابل",
+    ["Name"] = "Ø³Ø¨Ø§Ù ØªÙØ¬ÙØ± ÙÙØ§Ø¨Ù",
     ["Default"] = false
 });
 AddSection_10(R102_Result_14, {
-    "مسك الاغراض"
+    "ÙØ³Ù Ø§ÙØ§ØºØ±Ø§Ø¶"
 });
 LogService.AddButton(R102_Result_14, {
-    ["Name"] = "مسك جميع الاغراض",
+    ["Name"] = "ÙØ³Ù Ø¬ÙÙØ¹ Ø§ÙØ§ØºØ±Ø§Ø¶",
     ["Callback"] = function(a_248, b_248, c_248)
         for for_key_44, for_val_44 in ipairs(GetChildren(Backpack_2)) do
             if not for_key_44 then
@@ -30576,7 +30576,7 @@ LogService.AddButton(R102_Result_14, {
     end
 });
 fenv.HouseTab = MakeTab(R90_Result, {
-    "بيت",
+    "Ø¨ÙØª",
     "home"
 });
 fenv.SelectHouse = nil;
@@ -30619,7 +30619,7 @@ for for_key_4, for_val_4 in ipairs(_001_Lots_11.GetChildren(fenv.lots)) do
     end;
 end;
 fenv.HouseDropdown = _001_Lots_11.AddDropdown(fenv.HouseTab, {
-    ["Name"] = "اختيار بيت",
+    ["Name"] = "Ø§Ø®ØªÙØ§Ø± Ø¨ÙØª",
     ["Default"] = "...",
     ["Options"] = GetHouseList(),
     ["Callback"] = function(p1_250, p2_250, p3_250, a_250, b_250, c_250)
@@ -30660,7 +30660,7 @@ fenv.UpdateHouseDropdown = function(a_251, b_251, c_251)
 end;
 local AddButton_9 = _001_Lots_11.AddButton;
 AddButton_9(fenv.HouseTab, {
-    ["Name"] = "تحديث قائمة البيوت",
+    ["Name"] = "ØªØ­Ø¯ÙØ« ÙØ§Ø¦ÙØ© Ø§ÙØ¨ÙÙØª",
     ["Callback"] = function(p1_253, p2_253, p3_253, p4_253, p5_253, a_253, b_253, c_253)
         UpdateHouseDropdown();
         if not fenv.HouseDropdown then
@@ -30691,7 +30691,7 @@ AddButton_9(fenv.HouseTab, {
     end
 });
 AddButton_9(fenv.HouseTab, {
-    ["Name"] = "انتقال للبيت",
+    ["Name"] = "Ø§ÙØªÙØ§Ù ÙÙØ¨ÙØª",
     ["Callback"] = function(p1_256, p2_256, p3_256, a_256, b_256, c_256)
         if fenv.SelectHouse then 
             Workspace_001_Lots = workspace["001_Lots"];
@@ -30700,7 +30700,7 @@ AddButton_9(fenv.HouseTab, {
     end
 });
 AddButton_9(fenv.HouseTab, {
-    ["Name"] = "انتقال للخزنة",
+    ["Name"] = "Ø§ÙØªÙØ§Ù ÙÙØ®Ø²ÙØ©",
     ["Callback"] = function(a_257, b_257, c_257)
         if fenv.SelectHouse then 
             FindFirstChild_19(Workspace_001_Lots, fenv.SelectHouse);
@@ -30715,7 +30715,7 @@ fenv.NoclipDoor = AddToggle_9(fenv.HouseTab, {
             FindFirstChild_19(Workspace_001_Lots, fenv.SelectHouse);
         end;
     end,
-    ["Name"] = "اختراق الباب",
+    ["Name"] = "Ø§Ø®ØªØ±Ø§Ù Ø§ÙØ¨Ø§Ø¨",
     ["Default"] = false
 });
 AddToggle_9(fenv.HouseTab, {
@@ -30728,7 +30728,7 @@ AddToggle_9(fenv.HouseTab, {
             end;
         end);
     end,
-    ["Name"] = "شغل الجرس",
+    ["Name"] = "Ø´ØºÙ Ø§ÙØ¬Ø±Ø³",
     ["Default"] = false
 });
 AddToggle_9(fenv.HouseTab, {
@@ -30740,15 +30740,15 @@ AddToggle_9(fenv.HouseTab, {
             end;
         end);
     end,
-    ["Name"] = "طرق الباب",
+    ["Name"] = "Ø·Ø±Ù Ø§ÙØ¨Ø§Ø¨",
     ["Default"] = false
 });
 fenv.Section = _001_Lots_11.AddSection(fenv.HouseTab, {
-    "سبام بيتك"
+    "Ø³Ø¨Ø§Ù Ø¨ÙØªÙ"
 });
 fenv.loopSpeed = 0.2;
 fenv.speedSlider = _001_Lots_11.AddSlider(fenv.HouseTab, {
-    ["Name"] = "السرعة",
+    ["Name"] = "Ø§ÙØ³Ø±Ø¹Ø©",
     ["MaxValue"] = 1,
     ["Default"] = 0.2,
     ["Increase"] = 0.01,
@@ -31653,7 +31653,7 @@ AddToggle_9(fenv.HouseTab, {
             end);
         end;
     end,
-    ["Name"] = "تلوين البيت",
+    ["Name"] = "ØªÙÙÙÙ Ø§ÙØ¨ÙØª",
     ["Default"] = false
 });
 game:GetService("ReplicatedStorage");
@@ -31667,7 +31667,7 @@ AddToggle_9(fenv.HouseTab, {
     ["Callback"] = function(p1_380, p2_380, p3_380, a_380, b_380, c_380)
 
     end,
-    ["Name"] = "قفل الأبواب",
+    ["Name"] = "ÙÙÙ Ø§ÙØ£Ø¨ÙØ§Ø¨",
     ["Default"] = false
 });
 AddToggle_9(fenv.HouseTab, {
@@ -31682,7 +31682,7 @@ AddToggle_9(fenv.HouseTab, {
             end;
         end);
     end,
-    ["Name"] = "وضع الأطفال",
+    ["Name"] = "ÙØ¶Ø¹ Ø§ÙØ£Ø·ÙØ§Ù",
     ["Default"] = false
 });
 AddToggle_9(fenv.HouseTab, {
@@ -31697,7 +31697,7 @@ AddToggle_9(fenv.HouseTab, {
             end;
         end);
     end,
-    ["Name"] = "الستائر",
+    ["Name"] = "Ø§ÙØ³ØªØ§Ø¦Ø±",
     ["Default"] = false
 });
 AddToggle_9(fenv.HouseTab, {
@@ -31712,11 +31712,11 @@ AddToggle_9(fenv.HouseTab, {
             end;
         end);
     end,
-    ["Name"] = "باب الكراج",
+    ["Name"] = "Ø¨Ø§Ø¨ Ø§ÙÙØ±Ø§Ø¬",
     ["Default"] = false
 });
 fenv.CarTab = MakeTab(R90_Result, {
-    "السيارة",
+    "Ø§ÙØ³ÙØ§Ø±Ø©",
     "rbxassetid://10723415903"
 });
 fenv.spammingHeadLights = false;
@@ -31734,7 +31734,7 @@ fenv.spamPlayHorn = function(a_385, b_385, c_385)
 end;
 local AddSection_11 = _1Player1sHous1e.AddSection;
 AddSection_11(fenv.CarTab, {
-    "السبام"
+    "Ø§ÙØ³Ø¨Ø§Ù"
 });
 local AddToggle_10 = _1Player1sHous1e.AddToggle;
 AddToggle_10(fenv.CarTab, {
@@ -31745,7 +31745,7 @@ AddToggle_10(fenv.CarTab, {
 
         end;
     end,
-    ["Name"] = "تلوين السيارة",
+    ["Name"] = "ØªÙÙÙÙ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Default"] = false
 });
 AddToggle_10(fenv.CarTab, {
@@ -31754,7 +31754,7 @@ AddToggle_10(fenv.CarTab, {
             spawn(spamHeadLights);
         end;
     end,
-    ["Name"] = "سبام اضواء سيارة",
+    ["Name"] = "Ø³Ø¨Ø§Ù Ø§Ø¶ÙØ§Ø¡ Ø³ÙØ§Ø±Ø©",
     ["Default"] = false
 });
 AddToggle_10(fenv.CarTab, {
@@ -31763,7 +31763,7 @@ AddToggle_10(fenv.CarTab, {
             spawn(spamHazardLights);
         end;
     end,
-    ["Name"] = "سبام اشارات السيارة",
+    ["Name"] = "Ø³Ø¨Ø§Ù Ø§Ø´Ø§Ø±Ø§Øª Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Default"] = false
 });
 AddToggle_10(fenv.CarTab, {
@@ -31773,11 +31773,11 @@ AddToggle_10(fenv.CarTab, {
             spawn(spamPlayHorn);
         end;
     end,
-    ["Name"] = "سبام هورن(بوري)",
+    ["Name"] = "Ø³Ø¨Ø§Ù ÙÙØ±Ù(Ø¨ÙØ±Ù)",
     ["Default"] = false
 });
 AddSection_11(fenv.CarTab, {
-    "سرعة السيارة & التيربو"
+    "Ø³Ø±Ø¹Ø© Ø§ÙØ³ÙØ§Ø±Ø© & Ø§ÙØªÙØ±Ø¨Ù"
 });
 fenv.getAllCars = function(p1_391, p2_391, a_391, b_391, c_391)
     Workspace_Vehicles = workspace.Vehicles;
@@ -31841,8 +31841,8 @@ AddTextBox(fenv.CarTab, {
         end;
     end,
     ["PlaceholderText"] = "200",
-    ["Name"] = "سرعة السيارة",
-    ["Description"] = "لسرعات عالية تحتاج قيمباس"
+    ["Name"] = "Ø³Ø±Ø¹Ø© Ø§ÙØ³ÙØ§Ø±Ø©",
+    ["Description"] = "ÙØ³Ø±Ø¹Ø§Øª Ø¹Ø§ÙÙØ© ØªØ­ØªØ§Ø¬ ÙÙÙØ¨Ø§Ø³"
 });
 AddTextBox(fenv.CarTab, {
     ["Callback"] = function(p1_395, p2_395, p3_395, a_395, b_395, c_395)
@@ -31852,7 +31852,7 @@ AddTextBox(fenv.CarTab, {
         end;
     end,
     ["PlaceholderText"] = "11.3",
-    ["Name"] = "رقم التيربو",
+    ["Name"] = "Ø±ÙÙ Ø§ÙØªÙØ±Ø¨Ù",
     ["Description"] = ""
 });
 local AddButton_10 = _1Player1sHous1e.AddButton;
@@ -31860,19 +31860,19 @@ AddButton_10(fenv.CarTab, {
     ["Callback"] = function(p1_396, p2_396, a_396, b_396, c_396)
         local _ = fenv.numValue .. " ...";
     end,
-    ["Name"] = "تفعيل السرعة",
-    ["Description"] = "ماتحتاج قيم باس"
+    ["Name"] = "ØªÙØ¹ÙÙ Ø§ÙØ³Ø±Ø¹Ø©",
+    ["Description"] = "ÙØ§ØªØ­ØªØ§Ø¬ ÙÙÙ Ø¨Ø§Ø³"
 });
 AddButton_10(fenv.CarTab, {
     ["Callback"] = function(p1_397, p2_397, p3_397, p4_397, a_397, b_397, c_397)
         local _ = Tonumber_Result .. " ...";
     end,
-    ["Name"] = "تطبيق التيربو",
+    ["Name"] = "ØªØ·Ø¨ÙÙ Ø§ÙØªÙØ±Ø¨Ù",
     ["Description"] = ""
 });
 print"\26";
 AddSection_11(fenv.CarTab, {
-    "سحب السيارات & قتل السيارات"
+    "Ø³Ø­Ø¨ Ø§ÙØ³ÙØ§Ø±Ø§Øª & ÙØªÙ Ø§ÙØ³ÙØ§Ø±Ø§Øª"
 });
 game:GetService("Players");
 game:GetService("Workspace");
@@ -31911,7 +31911,7 @@ for for_key_5, for_val_5 in ipairs(r974.GetChildren(fenv.VehiclesFolder)) do
 end;
 local AddDropdown_3 = r974.AddDropdown;
 fenv.CarDropdown = AddDropdown_3(fenv.CarTab, {
-    ["Name"] = "اختار سيارة",
+    ["Name"] = "Ø§Ø®ØªØ§Ø± Ø³ÙØ§Ø±Ø©",
     ["Default"] = {},
     ["Options"] = GetCars(),
     ["Callback"] = function(p1_400, p2_400, p3_400, p4_400, p5_400, a_400, b_400, c_400)
@@ -31920,7 +31920,7 @@ fenv.CarDropdown = AddDropdown_3(fenv.CarTab, {
     ["MultSelect"] = false
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "تحديث السيارات",
+    ["Name"] = "ØªØ­Ø¯ÙØ« Ø§ÙØ³ÙØ§Ø±Ø§Øª",
     ["Callback"] = function(p1_401, p2_401, p3_401, p4_401, p5_401, a_401, b_401, c_401)
         for for_key_54, for_val_54 in ipairs(GetChildren_2(fenv.VehiclesFolder)) do
             if for_key_54 then 
@@ -31950,11 +31950,11 @@ AddToggle_10(fenv.CarTab, {
             FindFirstChild_15(fenv.VehiclesFolder, fenv.SelectedCar);
         end;
     end,
-    ["Name"] = "مشاهدة السيارة (Spectate)",
+    ["Name"] = "ÙØ´Ø§ÙØ¯Ø© Ø§ÙØ³ÙØ§Ø±Ø© (Spectate)",
     ["Default"] = false
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "الانتقال إلى السيارة",
+    ["Name"] = "Ø§ÙØ§ÙØªÙØ§Ù Ø¥ÙÙ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Callback"] = function(a_404, b_404, c_404)
         if not fenv.SelectedCar then
         else 
@@ -31968,14 +31968,14 @@ AddDropdown_3(fenv.CarTab, {
         fenv.methodKill = p1_405;
     end,
     ["Default"] = "",
-    ["Name"] = "اختار طريقة فلنق",
+    ["Name"] = "Ø§Ø®ØªØ§Ø± Ø·Ø±ÙÙØ© ÙÙÙÙ",
     ["Options"] = {
-        "باص",
-        "كرة"
+        "Ø¨Ø§Øµ",
+        "ÙØ±Ø©"
     }
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "فلنق السيارة",
+    ["Name"] = "ÙÙÙÙ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Callback"] = function(p1_406, p2_406, p3_406, p4_406, a_406, b_406, c_406)
         if not fenv.SelectedCar then
         else 
@@ -31998,11 +31998,11 @@ AddToggle_10(fenv.CarTab, {
     ["Callback"] = function(p1_408, p2_408, p3_408, p4_408, p5_408, p6_408, a_408, b_408, c_408)
 
     end,
-    ["Name"] = "قتل السيارة",
+    ["Name"] = "ÙØªÙ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Default"] = false
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "سحب السيارة",
+    ["Name"] = "Ø³Ø­Ø¨ Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Callback"] = function(p1_408, p2_408, p3_408, p4_408, p5_408, a_408, b_408, c_408)
         if fenv.SelectedCar then 
             Vehicles_7 = workspace:FindFirstChild("Vehicles");
@@ -32014,10 +32014,10 @@ AddButton_10(fenv.CarTab, {
     end
 });
 AddSection_11(fenv.CarTab, {
-    "سحب وقتل كل السيارات"
+    "Ø³Ø­Ø¨ ÙÙØªÙ ÙÙ Ø§ÙØ³ÙØ§Ø±Ø§Øª"
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "سحب كل السيارات",
+    ["Name"] = "Ø³Ø­Ø¨ ÙÙ Ø§ÙØ³ÙØ§Ø±Ø§Øª",
     ["Callback"] = function(p1_409, p2_409, p3_409, p4_409, a_409, b_409, c_409)
         for for_key_55, for_val_55 in next, Vehicles_7.GetChildren(Workspace_Vehicles) do
             if not for_key_55 then
@@ -32050,14 +32050,14 @@ AddToggle_10(fenv.CarTab, {
             end;
         end);
     end,
-    ["Name"] = "قتل كل السيارات",
+    ["Name"] = "ÙØªÙ ÙÙ Ø§ÙØ³ÙØ§Ø±Ø§Øª",
     ["Default"] = false
 });
 AddSection_11(fenv.CarTab, {
-    "سكربت طيران للسيارات"
+    "Ø³ÙØ±Ø¨Øª Ø·ÙØ±Ø§Ù ÙÙØ³ÙØ§Ø±Ø§Øª"
 });
 AddButton_10(fenv.CarTab, {
-    ["Name"] = "طيران السيارة",
+    ["Name"] = "Ø·ÙØ±Ø§Ù Ø§ÙØ³ÙØ§Ø±Ø©",
     ["Callback"] = function(p1_411, p2_411, a_411, b_411, c_411)
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/kllooep/Fjjzxda6/refs/heads/main/Tahakom76")
@@ -32065,7 +32065,7 @@ AddButton_10(fenv.CarTab, {
     end
 });
 fenv.ChildTab = MakeTab(R90_Result, {
-    ["Title"] = "الاطفال",
+    ["Title"] = "Ø§ÙØ§Ø·ÙØ§Ù",
     ["Icon"] = "rbxassetid://10723415903"
 });
 game:GetService("Players");
@@ -32086,17 +32086,17 @@ end;
 if #Array_16 ~= 0 then 
     r1047 = r974.AddDropdown(fenv.ChildTab, {
         ["Callback"] = function(p1_412, p2_412, p3_412, a_412, b_412, c_412)
-            if (p1_412 == "لا يوجد لاعبين") then 
+            if (p1_412 == "ÙØ§ ÙÙØ¬Ø¯ ÙØ§Ø¹Ø¨ÙÙ") then 
                 getgenv().Selec7tedPlayerNOme = nil;
             end;
         end,
-        ["Default"] = "لا يوجد لاعبين",
-        ["Name"] = "اختيار اللاعب",
+        ["Default"] = "ÙØ§ ÙÙØ¬Ø¯ ÙØ§Ø¹Ø¨ÙÙ",
+        ["Name"] = "Ø§Ø®ØªÙØ§Ø± Ø§ÙÙØ§Ø¹Ø¨",
         ["Options"] = Array_16
     });
     AddButton_11 = r974.AddButton;
     AddButton_11(fenv.ChildTab, {
-        ["Name"] = "تحديث اللاعبين♻️",
+        ["Name"] = "ØªØ­Ø¯ÙØ« Ø§ÙÙØ§Ø¹Ø¨ÙÙâ»ï¸",
         ["Callback"] = function(p1_413, p2_413, p3_413, p4_413, a_413, b_413, c_413)
             for for_key_56, for_val_56 in ipairs(Players:GetPlayers()) do
                 if not for_key_56 then
@@ -32128,11 +32128,11 @@ AddToggle_11(fenv.ChildTab, {
 
         end;
     end,
-    ["Name"] = "المراقبة",
+    ["Name"] = "Ø§ÙÙØ±Ø§ÙØ¨Ø©",
     ["Default"] = false
 });
 AddButton_11(fenv.ChildTab, {
-    ["Name"] = "حذف الطفل🗑️",
+    ["Name"] = "Ø­Ø°Ù Ø§ÙØ·ÙÙðï¸",
     ["Callback"] = function(p1_415, p2_415, a_415, b_415, c_415)
         fenv.args = {
             "DeleteFollowCharacter"
@@ -32147,12 +32147,12 @@ AddToggle_11(fenv.ChildTab, {
             warn"No player selected!";
         end;
     end,
-    ["Name"] = "👶ارسال الطفل",
+    ["Name"] = "ð¶Ø§Ø±Ø³Ø§Ù Ø§ÙØ·ÙÙ",
     ["Default"] = false
 });
 getgenv().BangSpeed = 1;
 r974.AddSlider(fenv.ChildTab, {
-    ["Name"] = "سرعة البانق",
+    ["Name"] = "Ø³Ø±Ø¹Ø© Ø§ÙØ¨Ø§ÙÙ",
     ["MaxValue"] = 2,
     ["Default"] = getgenv().BangSpeed,
     ["Increase"] = 0.1,
@@ -32192,7 +32192,7 @@ fenv.BangChild1 = function(p1_418, p2_418, p3_418, a_418, b_418, c_418)
                 end);
             end;
         end,
-        ["Name"] = "بانق الطفل 1",
+        ["Name"] = "Ø¨Ø§ÙÙ Ø§ÙØ·ÙÙ 1",
         ["Default"] = false
     });
 end;
@@ -32234,7 +32234,7 @@ AddToggle_11(fenv.ChildTab, {
             end);
         end;
     end,
-    ["Name"] = "بانق الطفل 1",
+    ["Name"] = "Ø¨Ø§ÙÙ Ø§ÙØ·ÙÙ 1",
     ["Default"] = false
 });
 fenv.FaceBang1 = function(p1_420, p2_420, p3_420, p4_420, p5_420, a_420, b_420, c_420)
@@ -32268,7 +32268,7 @@ fenv.FaceBang1 = function(p1_420, p2_420, p3_420, p4_420, p5_420, a_420, b_420, 
                 end);
             end;
         end,
-        ["Name"] = "بانق وجه الطفل",
+        ["Name"] = "Ø¨Ø§ÙÙ ÙØ¬Ù Ø§ÙØ·ÙÙ",
         ["Default"] = false
     });
 end;
@@ -32304,20 +32304,20 @@ AddToggle_11(fenv.ChildTab, {
             end);
         end;
     end,
-    ["Name"] = "بانق وجه الطفل",
+    ["Name"] = "Ø¨Ø§ÙÙ ÙØ¬Ù Ø§ÙØ·ÙÙ",
     ["Default"] = false
 });
 fenv.Tablag = MakeTab(R90_Result, {
-    ["Title"] = "لاق السيرفر",
+    ["Title"] = "ÙØ§Ù Ø§ÙØ³ÙØ±ÙØ±",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddSection_12 = r974.AddSection;
 AddSection_12(fenv.Tablag, {
-    ["Name"] = "ايقاف السيرفر"
+    ["Name"] = "Ø§ÙÙØ§Ù Ø§ÙØ³ÙØ±ÙØ±"
 });
 local AddToggle_12 = r974.AddToggle;
 AddToggle_12(fenv.Tablag, {
-    ["Name"] = "ايقاف الانترنت والوقت سريع جدا!",
+    ["Name"] = "Ø§ÙÙØ§Ù Ø§ÙØ§ÙØªØ±ÙØª ÙØ§ÙÙÙØª Ø³Ø±ÙØ¹ Ø¬Ø¯Ø§!",
     ["Callback"] = function(p1_422, p2_422, p3_422, a_422, b_422, c_422)
         if p1_422 then 
             fenv.tools = "FireX";
@@ -32337,7 +32337,7 @@ AddToggle_12(fenv.Tablag, {
     end
 });
 AddToggle_12(fenv.Tablag, {
-    ["Name"] = "اغلاق واطفاء السيرفر",
+    ["Name"] = "Ø§ØºÙØ§Ù ÙØ§Ø·ÙØ§Ø¡ Ø§ÙØ³ÙØ±ÙØ±",
     ["Callback"] = function(p1_423, p2_423, a_423, b_423, c_423)
         if p1_423 then 
 
@@ -32355,7 +32355,7 @@ AddToggle_12(fenv.Tablag, {
     end
 });
 AddSection_12(fenv.Tablag, {
-    ["Name"] = "لاق باص"
+    ["Name"] = "ÙØ§Ù Ø¨Ø§Øµ"
 });
 fenv.runLag = false;
 AddToggle_12(fenv.Tablag, {
@@ -32370,14 +32370,14 @@ AddToggle_12(fenv.Tablag, {
             local _ = not r408;
         end;
     end,
-    ["Name"] = "لاق باص(الافضل)",
+    ["Name"] = "ÙØ§Ù Ø¨Ø§Øµ(Ø§ÙØ§ÙØ¶Ù)",
     ["Default"] = false
 });
 AddSection_12(fenv.Tablag, {
-    ["Name"] = "يرجى التاكد من وجود متجر الهواتف"
+    ["Name"] = "ÙØ±Ø¬Ù Ø§ÙØªØ§ÙØ¯ ÙÙ ÙØ¬ÙØ¯ ÙØªØ¬Ø± Ø§ÙÙÙØ§ØªÙ"
 });
 r974.AddButton(fenv.Tablag, {
-    ["Name"] = "تفعيل متجر الهواتف",
+    ["Name"] = "ØªÙØ¹ÙÙ ÙØªØ¬Ø± Ø§ÙÙÙØ§ØªÙ",
     ["Callback"] = function(p1_428, a_428, b_428, c_428)
         game:GetService("Players");
         game:GetService("Workspace");
@@ -32391,43 +32391,43 @@ AddToggle_12(fenv.Tablag, {
     ["Callback"] = function(p1_429, p2_429, p3_429, p4_429, p5_429, p6_429, a_429, b_429, c_429)
         r23063.Phone = p1_429;
     end,
-    ["Name"] = "لاق الهاتف",
+    ["Name"] = "ÙØ§Ù Ø§ÙÙØ§ØªÙ",
     ["Default"] = false
 });
 AddToggle_12(fenv.Tablag, {
     ["Callback"] = function(p1_430, p2_430, p3_430, p4_430, p5_430, p6_430, a_430, b_430, c_430)
         r23063.Laptop = p1_430;
     end,
-    ["Name"] = "لاق اللابتوب",
+    ["Name"] = "ÙØ§Ù Ø§ÙÙØ§Ø¨ØªÙØ¨",
     ["Default"] = false
 });
 AddToggle_12(fenv.Tablag, {
     ["Callback"] = function(p1_431, a_431, b_431, c_431)
         r23063.FireX = p1_431;
     end,
-    ["Name"] = "FireX لاق",
+    ["Name"] = "FireX ÙØ§Ù",
     ["Default"] = false
 });
 AddToggle_12(fenv.Tablag, {
     ["Callback"] = function(p1_432, p2_432, a_432, b_432, c_432)
         r23063.Bomb = p1_432;
     end,
-    ["Name"] = "لاق قنابل",
+    ["Name"] = "ÙØ§Ù ÙÙØ§Ø¨Ù",
     ["Default"] = false
 });
 AddToggle_12(fenv.Tablag, {
     ["Callback"] = function(p1_433, p2_433, p3_433, p4_433, p5_433, p6_433, a_433, b_433, c_433)
         r23063.Sniper = p1_433;
     end,
-    ["Name"] = "لاق سنايبر",
+    ["Name"] = "ÙØ§Ù Ø³ÙØ§ÙØ¨Ø±",
     ["Default"] = false
 });
 r974.AddParagraph(fenv.Tablag, {
-    ["Title"] = "ملاحظة",
-    ["Text"] = "انتظر 35 ثانية لظهور التأثير"
+    ["Title"] = "ÙÙØ§Ø­Ø¸Ø©",
+    ["Text"] = "Ø§ÙØªØ¸Ø± 35 Ø«Ø§ÙÙØ© ÙØ¸ÙÙØ± Ø§ÙØªØ£Ø«ÙØ±"
 });
 local R102_Result_15 = MakeTab(R90_Result, {
-    ["Title"] = "(EXTRA)الحماية",
+    ["Title"] = "(EXTRA)Ø§ÙØ­ÙØ§ÙØ©",
     ["Icon"] = "rbxassetid://10723415903"
 });
 local AddToggle_13 = r974.AddToggle;
@@ -32437,7 +32437,7 @@ AddToggle_13(R102_Result_15, {
             game.Workspace.FallenPartsDestroyHeight = nan;
         end;
     end,
-    ["Name"] = "مضاد موت(مدمر💀)",
+    ["Name"] = "ÙØ¶Ø§Ø¯ ÙÙØª(ÙØ¯ÙØ±ð)",
     ["Default"] = false
 });
 AddToggle_13(R102_Result_15, {
@@ -32449,7 +32449,7 @@ AddToggle_13(R102_Result_15, {
             )();
         end;
     end,
-    ["Name"] = "(V3)مضاد جلوس",
+    ["Name"] = "(V3)ÙØ¶Ø§Ø¯ Ø¬ÙÙØ³",
     ["Default"] = false
 });
 AddToggle_13(R102_Result_15, {
@@ -32468,7 +32468,7 @@ AddToggle_13(R102_Result_15, {
             end;
         end;
     end,
-    ["Name"] = "🚫مضاد باند(V2)",
+    ["Name"] = "ð«ÙØ¶Ø§Ø¯ Ø¨Ø§ÙØ¯(V2)",
     ["Default"] = false
 });
 _G.HideNukePlayers = false;
@@ -32495,7 +32495,7 @@ AddToggle_13(R102_Result_15, {
             end;
         end;
     end,
-    ["Name"] = "مضاد فلاش العمى او اختراق السماء",
+    ["Name"] = "ÙØ¶Ø§Ø¯ ÙÙØ§Ø´ Ø§ÙØ¹ÙÙ Ø§Ù Ø§Ø®ØªØ±Ø§Ù Ø§ÙØ³ÙØ§Ø¡",
     ["Default"] = false
 });
 PlayerAdded:Connect(function(player_2, p2_438, p3_438, p4_438, p5_438, p6_438, a_438, b_438, c_438)
@@ -32531,16 +32531,16 @@ AddToggle_13(R102_Result_15, {
             game:GetService("RunService");
         end;
         local _ = not r408;
-        Players("��\13��yI\6�", 27570794541606);
+        Players("Åê\13èÛyI\6ß", 27570794541606);
     end,
-    ["Name"] = "مضاد رحمة",
+    ["Name"] = "ÙØ¶Ø§Ø¯ Ø±Ø­ÙØ©",
     ["Default"] = false
 });
 AddToggle_13(R102_Result_15, {
     ["Callback"] = function(p1_441, p2_441, p3_441, p4_441, a_441, b_441, c_441)
 
     end,
-    ["Name"] = "مضاد قلتشات",
+    ["Name"] = "ÙØ¶Ø§Ø¯ ÙÙØªØ´Ø§Øª",
     ["Default"] = false
 });
 AddToggle_13(R102_Result_15, {
@@ -32582,7 +32582,7 @@ AddToggle_13(R102_Result_15, {
             end;
         end;
     end,
-    ["Name"] = "مضاد فلنق",
+    ["Name"] = "ÙØ¶Ø§Ø¯ ÙÙÙÙ",
     ["Default"] = false
 });
 AddToggle_13(R102_Result_15, {
@@ -32726,7 +32726,7 @@ AddToggle_13(R102_Result_15, {
         end);
     end,
     ["Default"] = false,
-    ["Name"] = "مضاد لاق ادوات",
+    ["Name"] = "ÙØ¶Ø§Ø¯ ÙØ§Ù Ø§Ø¯ÙØ§Øª",
     ["Description"] = ""
 });
 AddToggle_13(R102_Result_15, {
@@ -32745,17 +32745,17 @@ AddToggle_13(R102_Result_15, {
         end;
     end,
     ["Default"] = false,
-    ["Name"] = "مضاد ابواب",
+    ["Name"] = "ÙØ¶Ø§Ø¯ Ø§Ø¨ÙØ§Ø¨",
     ["Description"] = ""
 });
 local R102_Result_16 = MakeTab(R90_Result, {
-    ["Title"] = "رول بلاي",
+    ["Title"] = "Ø±ÙÙ Ø¨ÙØ§Ù",
     ["Icon"] = "user"
 });
 local AddTextBox_2 = r974.AddTextBox;
 AddTextBox_2(R102_Result_16, {
-    ["PlaceholderText"] = "اكتب سرعة اللاعب",
-    ["Name"] = "سرعة اللاعب",
+    ["PlaceholderText"] = "Ø§ÙØªØ¨ Ø³Ø±Ø¹Ø© Ø§ÙÙØ§Ø¹Ø¨",
+    ["Name"] = "Ø³Ø±Ø¹Ø© Ø§ÙÙØ§Ø¹Ø¨",
     ["Callback"] = function(p1_446, p2_446, p3_446, p4_446, p5_446, a_446, b_446, c_446)
         Tonumber_Result_2 = tonumber(p1_446);
         if Tonumber_Result_2 then 
@@ -32765,7 +32765,7 @@ AddTextBox_2(R102_Result_16, {
 });
 local AddButton_12 = r974.AddButton;
 AddButton_12(R102_Result_16, {
-    ["Name"] = "تفعيل السرعة",
+    ["Name"] = "ØªÙØ¹ÙÙ Ø§ÙØ³Ø±Ø¹Ø©",
     ["Callback"] = function(p1_447, p2_447, p3_447, p4_447, a_447, b_447, c_447)
         local _ = not r408;
         unpack(r408);
@@ -32773,8 +32773,8 @@ AddButton_12(R102_Result_16, {
     end
 });
 AddTextBox_2(R102_Result_16, {
-    ["PlaceholderText"] = "اكتب قوة القفز",
-    ["Name"] = "قوة القفز",
+    ["PlaceholderText"] = "Ø§ÙØªØ¨ ÙÙØ© Ø§ÙÙÙØ²",
+    ["Name"] = "ÙÙØ© Ø§ÙÙÙØ²",
     ["Callback"] = function(p1_448, p2_448, a_448, b_448, c_448)
         if not tonumber(p1_448) then
         else 
@@ -32783,7 +32783,7 @@ AddTextBox_2(R102_Result_16, {
     end
 });
 AddButton_12(R102_Result_16, {
-    ["Name"] = "تفعيل القفز",
+    ["Name"] = "ØªÙØ¹ÙÙ Ø§ÙÙÙØ²",
     ["Callback"] = function(p1_449, p2_449, p3_449, a_449, b_449, c_449)
         local _ = not r408;
         unpack(r408);
@@ -32791,8 +32791,8 @@ AddButton_12(R102_Result_16, {
     end
 });
 AddTextBox_2(R102_Result_16, {
-    ["PlaceholderText"] = "اكتب الجاذبية",
-    ["Name"] = "الجاذبية",
+    ["PlaceholderText"] = "Ø§ÙØªØ¨ Ø§ÙØ¬Ø§Ø°Ø¨ÙØ©",
+    ["Name"] = "Ø§ÙØ¬Ø§Ø°Ø¨ÙØ©",
     ["Callback"] = function(p1_450, p2_450, p3_450, p4_450, a_450, b_450, c_450)
         Tonumber_Result_3 = tonumber(p1_450);
         if not Tonumber_Result_3 then
@@ -32802,13 +32802,13 @@ AddTextBox_2(R102_Result_16, {
     end
 });
 AddButton_12(R102_Result_16, {
-    ["Name"] = "تفعيل الجاذبية",
+    ["Name"] = "ØªÙØ¹ÙÙ Ø§ÙØ¬Ø§Ø°Ø¨ÙØ©",
     ["Callback"] = function(a_451, b_451, c_451)
         workspace.Gravity = Tonumber_Result_3;
     end
 });
 AddButton_12(R102_Result_16, {
-    ["Name"] = "إعادة كل شيء للوضع الطبيعي",
+    ["Name"] = "Ø¥Ø¹Ø§Ø¯Ø© ÙÙ Ø´ÙØ¡ ÙÙÙØ¶Ø¹ Ø§ÙØ·Ø¨ÙØ¹Ù",
     ["Callback"] = function(p1_452, a_452, b_452, c_452)
         local _ = not r408;
         unpack(r408);
@@ -32816,10 +32816,10 @@ AddButton_12(R102_Result_16, {
     end
 });
 r974.AddSection(R102_Result_16, {
-    "المزيد من المميزات"
+    "Ø§ÙÙØ²ÙØ¯ ÙÙ Ø§ÙÙÙÙØ²Ø§Øª"
 });
 AddButton_12(R102_Result_16, {
-    ["Name"] = "الطيران",
+    ["Name"] = "Ø§ÙØ·ÙØ±Ø§Ù",
     ["Callback"] = function(p1_453, a_453, b_453, c_453)
         loadstring(
             game:HttpGet("https://pastefy.app/h8KwvbDk/raw")
@@ -32848,7 +32848,7 @@ AddToggle_14(R102_Result_16, {
             end);
         end;
     end,
-    ["Name"] = "قفز لانهائي",
+    ["Name"] = "ÙÙØ² ÙØ§ÙÙØ§Ø¦Ù",
     ["Default"] = false
 });
 AddToggle_14(R102_Result_16, {
@@ -32862,12 +32862,12 @@ AddToggle_14(R102_Result_16, {
                 if not LocalPlayer then
                 else 
                     local _ = not r408;
-                    (nil)("�>��g�i\12�`�", 33511946288373);
+                    (nil)("µ>ðg¬i\12`ü", 33511946288373);
                 end;
             end);
         end;
     end,
-    ["Name"] = "Noclip قوي",
+    ["Name"] = "Noclip ÙÙÙ",
     ["Default"] = false
 });
 game:GetService("ReplicatedStorage");
@@ -32892,7 +32892,7 @@ AddToggle_14(R102_Result_16, {
 
         end);
     end,
-    ["Name"] = "تلوين اسم(VIP)",
+    ["Name"] = "ØªÙÙÙÙ Ø§Ø³Ù(VIP)",
     ["Default"] = false
 });
 local AddSlider_2 = r974.AddSlider;
@@ -32922,7 +32922,7 @@ AddToggle_14(R102_Result_16, {
             end;
         end);
     end,
-    ["Name"] = "تلوين بايو(VIP)",
+    ["Name"] = "ØªÙÙÙÙ Ø¨Ø§ÙÙ(VIP)",
     ["Default"] = false
 });
 AddSlider_2(R102_Result_16, {
@@ -40599,14 +40599,14 @@ task.spawn(function()
 end);
 r974.AddToggle(
     MakeTab(R90_Result, {
-        ["Title"] = "كشف Props",
+        ["Title"] = "ÙØ´Ù Props",
         ["Icon"] = "user"
     }),
     {
         ["Callback"] = function(p1_461, p2_461, p3_461, p4_461, a_461, b_461, c_461)
 
         end,
-        ["Name"] = "كشف بروبات",
+        ["Name"] = "ÙØ´Ù Ø¨Ø±ÙØ¨Ø§Øª",
         ["Default"] = false
     }
 );
